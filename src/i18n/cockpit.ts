@@ -1,0 +1,46 @@
+import {SIMULATION_TICKS_PER_SECOND} from '../simulation/runtime/PlaybackClock';
+export const cockpitText = {
+  initialTitle:'校园迎新活动 · 暴雨应急演练',
+  introduction:'观察突发天气如何改变人员流动、签到效率和活动安排，并比较不同决策产生的结果。',
+  ready:'准备就绪',
+  preparing:'正在准备场景',
+  start:'开始应急演练',
+  resume:'继续演练',
+  pause:'暂停演练',
+  reset:'重置演练',
+  pendingEvent:'暴雨导致室外签到区关闭。',
+  preplacement:'人物显示在真实模拟人物 的预置待入场位置；原始到场时间表从点击开始后执行。',
+  initialAdvice:'开始演练后，将根据实际突发事件展示本地规则建议。',
+  pendingState:'预置等待入场',
+  clockNote:`1倍速每秒推进${SIMULATION_TICKS_PER_SECOND}模拟秒`,
+  title: '模拟驾驶舱',
+  local: '本地演示模式',
+  tabs: ['现场状态', '突发事件', 'AI 决策'] as const,
+  status: {
+    running: '正在运行',
+    paused: '已暂停',
+    complete: '演练完成',
+    halted: '应急停止'
+  },
+  assetReady: '人物与环境原图已验证',
+  assetLoading: '正在核验原始素材',
+  assetFailed: '素材加载未通过',
+  boundary: '简化模拟原型 · 非安全认证',
+  fit: '适应整个场景',
+  zoomIn: '放大场景',
+  zoomOut: '缩小场景',
+  inspectHint: '点击人物、区域或签到台查看详情；拖动画布，滚轮缩放。',
+  performance: '渲染与模拟性能',
+  benchmark: '重置演示并测量60秒',
+  benchmarkHelp: '从第95模拟秒开始，200参与者与10工作人员均已到场；实际渲染帧持续采样，不减少人数。',
+  pending: '尚未完成60秒采样',
+  passed: '持续性能达标',
+  failed: '持续性能未达标',
+  staff: '工作人员',
+  participant: '参与者',
+  station: {
+    indoor: '室内签到台',
+    outdoor: '室外签到台',
+    extra: '备用签到台'
+  }
+};

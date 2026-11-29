@@ -1,0 +1,20 @@
+import {beforeEach,afterEach,it,expect,vi} from 'vitest';
+import request from 'supertest';
+import express from 'express';
+import {randomUUID} from 'node:crypto';
+import {createAIRouter} from '../server/ai/routes';
+import {DecisionIntelligenceService} from '../server/ai/DecisionIntelligenceService';
+import {engineeringClient} from './decision-integration-fixtures';
+import {aiInput} from './ai-fixtures';
+
+beforeEach(()=>{vi.stubEnv('OPENAI_NEXT_API_KEY','MOCK_ROUTE_KEY');vi.stubEnv('AI_PROVIDER','openai-next-anthropic');vi.stubEnv('AI_MODEL','claude-sonnet-5-5');vi.stubEnv('AI_BASE_URL','https://api.openai-next.com');vi.stubGlobal('fetch',()=>{throw new Error('External API forbidden');});});
+afterEach(()=>{vi.restoreAllMocks();vi.unstubAllEnvs();vi.unstubAllGlobals();});
+const setup=()=>{const service=new DecisionIntelligenceService(()=>engineeringClient());return {service,app:express().use(express.json({limit:'2mb'})).use('/api/ai',createAIRouter(service))};};
+const input=async()=>({...await aiInput(),simulationId:randomUUID(),snapshotSequence:1,paused:true,snapshotTimestamp:new Date().toISOString()});
+it('returns progress through the actual endpoint after a Mock analysis',async()=>{const {app}=setup(),i={...await input(),requestId:randomUUID()},r=await request(app).post('/api/ai/analyze-event').send(i);expect(r.status).toBe(200);const p=await request(app).get(`/api/ai/requests/${i.requestId}`);expect(p.body.state).toBe('READY_FOR_REVIEW');expect(JSON.stringify(p.body)).not.toContain('MOCK_ROUTE_KEY');});
+it('observes a snapshot without requesting a model',async()=>{const {service,app}=setup(),spy=vi.spyOn(service,'analyze');expect((await request(app).post('/api/ai/snapshots/observe').send(await input())).status).toBe(200);expect(spy).not.toHaveBeenCalled();});
+it('rejects cross-site cancel and rejection requests',async()=>{const {app}=setup();for(const path of [`/requests/${randomUUID()}/cancel`,`/analyses/${randomUUID()}/reject`])expect((await request(app).post('/api/ai'+path).set('Origin','https://foreign.invalid').send({})).status).toBe(403);});
+it('provides actual human rejection and prevents later approval',async()=>{const {app}=setup(),i=await input(),a=(await request(app).post('/api/ai/analyze-event').send(i)).body,bound={...i,contextHash:a.contextHash};const r=await request(app).post(`/api/ai/analyses/${a.analysisId}/reject`).send({...bound,reason:'管理者拒绝。'});expect(r.body.status).toBe('REJECTED');expect((await request(app).post('/api/ai/decisions/second-lane/validate').send({...bound,analysisId:a.analysisId})).status).toBe(409);});
+it('exposes a missing service key as an explicit error when live analysis was requested',async()=>{vi.stubEnv('OPENAI_NEXT_API_KEY','');const {app}=setup(),r=await request(app).post('/api/ai/analyze-event').send({...await input(),requireLive:true});expect(r.status).toBe(503);expect(r.body.error.code).toBe('missing_key');expect(r.body.error.message).toContain('不会用本地预设');});
+it('never serializes an upstream secret-bearing exception',async()=>{const service=new DecisionIntelligenceService(()=>({create:async()=>{throw new Error('MOCK_SECRET_IN_UPSTREAM_BODY');}})),app=express().use(express.json({limit:'2mb'})).use('/api/ai',createAIRouter(service));const r=await request(app).post('/api/ai/analyze-event').send(await input());expect(r.status).toBe(502);expect(JSON.stringify(r.body)).not.toContain('MOCK_SECRET_IN_UPSTREAM_BODY');expect(r.body.error.code).toBe('provider_error');});
+it('checks missing/invalid task identifiers without any model work',async()=>{const {app}=setup();expect((await request(app).get('/api/ai/requests/not-a-uuid')).status).toBe(400);expect((await request(app).get(`/api/ai/requests/${randomUUID()}`)).status).toBe(404);});

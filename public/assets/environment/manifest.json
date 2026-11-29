@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "pack": "Modern Office Tileset 16x16 - free sample",
+  "license": "/assets/environment/modern-office-tileset-16x16-free-sample/LICENSE.txt",
+  "credits": "Rubber Studio",
+  "baseTileSize": 16,
+  "assets": [
+    {
+      "id": "bookshelf",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/bookshelf.png",
+      "width": 32,
+      "height": 48,
+      "kind": "object"
+    },
+    {
+      "id": "box_stack",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/box_stack.png",
+      "width": 16,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "chair_office_down",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/chair_office_down.png",
+      "width": 16,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "chair_office_up",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/chair_office_up.png",
+      "width": 16,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "clock",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/clock.png",
+      "width": 16,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "coffee_table",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/coffee_table.png",
+      "width": 32,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "desk",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/desk.png",
+      "width": 32,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "desk_monitor",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/desk_monitor.png",
+      "width": 32,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "door_wood",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/door_wood.png",
+      "width": 16,
+      "height": 48,
+      "kind": "object"
+    },
+    {
+      "id": "filing_cabinet",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/filing_cabinet.png",
+      "width": 16,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "laptop_open",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/laptop_open.png",
+      "width": 16,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "mug",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/mug.png",
+      "width": 16,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "plant_big",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/plant_big.png",
+      "width": 32,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "plant_small",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/plant_small.png",
+      "width": 16,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "printer",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/printer.png",
+      "width": 16,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "sofa",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/sofa.png",
+      "width": 48,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "trash_bin",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/trash_bin.png",
+      "width": 16,
+      "height": 16,
+      "kind": "object"
+    },
+    {
+      "id": "water_dispenser",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/water_dispenser.png",
+      "width": 16,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "whiteboard",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/whiteboard.png",
+      "width": 32,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "window",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/objects/window.png",
+      "width": 32,
+      "height": 32,
+      "kind": "object"
+    },
+    {
+      "id": "floor_carpet",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/floor_carpet.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "floor_tile",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/floor_tile.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "floor_wood",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/floor_wood.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "wall_cap_center",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/wall_cap_center.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "wall_cap_left",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/wall_cap_left.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "wall_cap_right",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/wall_cap_right.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "wall_cap_top",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/wall_cap_top.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    },
+    {
+      "id": "wall_lower",
+      "url": "/assets/environment/modern-office-tileset-16x16-free-sample/tiles/wall_lower.png",
+      "width": 16,
+      "height": 16,
+      "kind": "tile"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "sourceId": "cn-meteorological-disaster-regulations",
+      "title": "气象灾害防御条例",
+      "issuingOrganization": "国务院",
+      "sourceType": "administrative_regulation",
+      "jurisdiction": "CN",
+      "publishedAt": "2010-01-27",
+      "originalUrl": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+      "filePath": "documents/cn-meteorological-disaster-regulations.md",
+      "sha256": "05edfc3f1e15a1c900871119dc9e8baf79bdc2f144fc46a6c5da3531dc7c0fb3",
+      "contentKind": "original_text",
+      "reviewStatus": "verified",
+      "reviewedBy": "Codex：PDF页面核对、官方副本或全文比对（非外部人工签名）",
+      "reviewedAt": "2026-11-28",
+      "metadata": {
+        "country": "China",
+        "region": null,
+        "issuingAuthority": "国务院",
+        "documentNumber": "国务院令第570号（2017年修订）",
+        "legalStatus": "in_force",
+        "legalForce": "binding",
+        "effectiveAt": "2010-04-01",
+        "expiresAt": null,
+        "lastVerifiedAt": "2026-11-28",
+        "applicability": "directly_applicable",
+        "applicableEventTypes": [
+          "campus_welcome"
+        ],
+        "scenarioTags": [
+          "校园安全",
+          "应急管理",
+          "暴雨"
+        ],
+        "sourceCategory": "china_primary",
+        "originalUrl": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+        "linkStatus": "verified",
+        "linkCheckedAt": "2026-11-28",
+        "scopeNote": "中华人民共和国领域及管辖海域的气象灾害防御；学校教育、防范与响应职责须按对应条款和主体核实。衍生、次生灾害另依相关法律法规。",
+        "applicabilityReason": "地域和主体范围需与本次引用条款核对，全文可检索不等于每一条都直接适用。"
+      },
+      "provenance": {
+        "originalFile": "originals/气象灾害防御条例.pdf",
+        "originalSha256": "55edc42541d382935715867c393edfbfa562d3754433df0ffa95a98ba22791ad",
+        "originalSize": 454356,
+        "pageCount": 15,
+        "revisionDate": "2017-10-07",
+        "verificationStatus": "SOURCE_VERIFIED",
+        "extractionStatus": "CONTENT_VERIFIED",
+        "versionStatus": "CURRENT",
+        "extractionMethod": "pdf_text",
+        "pages": [
+          {
+            "page": 1,
+            "start": 0,
+            "end": 344
+          },
+          {
+            "page": 2,
+            "start": 344,
+            "end": 764
+          },
+          {
+            "page": 3,
+            "start": 764,
+            "end": 1191
+          },
+          {
+            "page": 4,
+            "start": 1191,
+            "end": 1663
+          },
+          {
+            "page": 5,
+            "start": 1663,
+            "end": 2145
+          },
+          {
+            "page": 6,
+            "start": 2145,
+            "end": 2628
+          },
+          {
+            "page": 7,
+            "start": 2628,
+            "end": 3053
+          },
+          {
+            "page": 8,
+            "start": 3053,
+            "end": 3479
+          },
+          {
+            "page": 9,
+            "start": 3479,
+            "end": 3944
+          },
+          {
+            "page": 10,
+            "start": 3944,
+            "end": 4369
+          },
+          {
+            "page": 11,
+            "start": 4369,
+            "end": 4877
+          },
+          {
+            "page": 12,
+            "start": 4877,
+            "end": 5276
+          },
+          {
+            "page": 13,
+            "start": 5276,
+            "end": 5703
+          },
+          {
+            "page": 14,
+            "start": 5703,
+            "end": 6131
+          },
+          {
+            "page": 15,
+            "start": 6131,
+            "end": 6521
+          }
+        ],
+        "originalSourceStatus": "VERIFIED"
+      }
+    },
+    {
+      "sourceId": "cn-university-fire-rule",
+      "title": "高等学校消防安全管理规定",
+      "issuingOrganization": "教育部、公安部",
+      "sourceType": "departmental_policy",
+      "jurisdiction": "CN",
+      "publishedAt": "2009-10-19",
+      "originalUrl": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+      "filePath": "documents/cn-university-fire-rule.md",
+      "sha256": "c4af9bef224d299245590b1aa40999139bd948ac9dc33a2cdda85d0dfcb14996",
+      "contentKind": "original_text",
+      "reviewStatus": "verified",
+      "reviewedBy": "Codex：PDF页面核对、官方副本或全文比对（非外部人工签名）",
+      "reviewedAt": "2026-11-28",
+      "metadata": {
+        "country": "China",
+        "region": null,
+        "issuingAuthority": "教育部、公安部",
+        "documentNumber": "教育部、公安部令第28号",
+        "legalStatus": "in_force",
+        "legalForce": "binding",
+        "effectiveAt": "2010-01-01",
+        "expiresAt": null,
+        "lastVerifiedAt": "2026-11-28",
+        "applicability": "directly_applicable",
+        "applicableEventTypes": [
+          "campus_welcome"
+        ],
+        "scenarioTags": [
+          "校园安全",
+          "应急管理",
+          "暴雨"
+        ],
+        "sourceCategory": "china_primary",
+        "originalUrl": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+        "linkStatus": "verified",
+        "linkCheckedAt": "2026-11-28",
+        "scopeNote": "普通高等学校和成人高等学校消防安全管理，驻校其他单位参照执行；消防疏散、通道要求不能代替完整暴雨应急预案。",
+        "applicabilityReason": "地域和主体范围需与本次引用条款核对，全文可检索不等于每一条都直接适用。"
+      },
+      "provenance": {
+        "originalFile": "originals/P020211208562380319172.pdf",
+        "originalSha256": "b7de139df880ff9dbe165c544a9926066ee134d6ea2604d1f7570bb473a19f26",
+        "originalSize": 231901,
+        "pageCount": 21,
+        "revisionDate": null,
+        "verificationStatus": "SOURCE_VERIFIED",
+        "extractionStatus": "CONTENT_VERIFIED",
+        "versionStatus": "CURRENT",
+        "extractionMethod": "pdf_text",
+        "pages": [
+          {
+            "page": 1,
+            "start": 0,
+            "end": 351
+          },
+          {
+            "page": 2,
+            "start": 351,
+            "end": 761
+          },
+          {
+            "page": 3,
+            "start": 761,
+            "end": 1146
+          },
+          {
+            "page": 4,
+            "start": 1146,
+            "end": 1591
+          },
+          {
+            "page": 5,
+            "start": 1591,
+            "end": 2012
+          },
+          {
+            "page": 6,
+            "start": 2012,
+            "end": 2410
+          },
+          {
+            "page": 7,
+            "start": 2410,
+            "end": 2770
+          },
+          {
+            "page": 8,
+            "start": 2770,
+            "end": 3204
+          },
+          {
+            "page": 9,
+            "start": 3204,
+            "end": 3671
+          },
+          {
+            "page": 10,
+            "start": 3671,
+            "end": 4100
+          },
+          {
+            "page": 11,
+            "start": 4100,
+            "end": 4509
+          },
+          {
+            "page": 12,
+            "start": 4509,
+            "end": 4929
+          },
+          {
+            "page": 13,
+            "start": 4929,
+            "end": 5317
+          },
+          {
+            "page": 14,
+            "start": 5317,
+            "end": 5729
+          },
+          {
+            "page": 15,
+            "start": 5729,
+            "end": 6175
+          },
+          {
+            "page": 16,
+            "start": 6175,
+            "end": 6562
+          },
+          {
+            "page": 17,
+            "start": 6562,
+            "end": 6946
+          },
+          {
+            "page": 18,
+            "start": 6946,
+            "end": 7320
+          },
+          {
+            "page": 19,
+            "start": 7320,
+            "end": 7711
+          },
+          {
+            "page": 20,
+            "start": 7711,
+            "end": 8107
+          },
+          {
+            "page": 21,
+            "start": 8107,
+            "end": 8267
+          }
+        ],
+        "originalSourceStatus": "VERIFIED"
+      }
+    },
+    {
+      "sourceId": "cn-emergency-law-2024",
+      "title": "中华人民共和国突发事件应对法（2024年修订）",
+      "issuingOrganization": "全国人民代表大会常务委员会",
+      "sourceType": "national_law",
+      "jurisdiction": "CN",
+      "publishedAt": "2024-06-28",
+      "originalUrl": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=100335",
+      "filePath": "documents/cn-emergency-law-2024.md",
+      "sha256": "ef64c20e4e2a19e52cd5f3cac5fffd2945d9f5b71e2746441ab0b1291379ebd9",
+      "contentKind": "original_text",
+      "reviewStatus": "verified",
+      "reviewedBy": "Codex：PDF页面核对、官方副本或全文比对（非外部人工签名）",
+      "reviewedAt": "2026-11-28",
+      "metadata": {
+        "country": "China",
+        "region": null,
+        "issuingAuthority": "全国人民代表大会常务委员会",
+        "documentNumber": "中华人民共和国主席令第二十五号",
+        "legalStatus": "in_force",
+        "legalForce": "binding",
+        "effectiveAt": "2024-11-01",
+        "expiresAt": null,
+        "lastVerifiedAt": "2026-11-28",
+        "applicability": "directly_applicable",
+        "applicableEventTypes": [
+          "campus_welcome"
+        ],
+        "scenarioTags": [
+          "校园安全",
+          "应急管理",
+          "暴雨"
+        ],
+        "sourceCategory": "china_primary",
+        "originalUrl": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=100335",
+        "linkStatus": "verified",
+        "linkCheckedAt": "2026-11-28",
+        "scopeNote": "全国突发事件应对法律框架；按照条款区分政府、单位和个人的职责，不能由该法推算场地容量。PDF末页另一份修订说明未导入。",
+        "applicabilityReason": "地域和主体范围需与本次引用条款核对，全文可检索不等于每一条都直接适用。"
+      },
+      "provenance": {
+        "originalFile": "originals/P020250416512548949754.pdf",
+        "originalSha256": "e4c214d0c10dd202812c420498f85b50f017d6b7165cc0f4c588500696cd0465",
+        "originalSize": 851603,
+        "pageCount": 14,
+        "revisionDate": "2024-06-28",
+        "verificationStatus": "SOURCE_VERIFIED",
+        "extractionStatus": "CONTENT_VERIFIED",
+        "versionStatus": "CURRENT",
+        "extractionMethod": "pdf_text",
+        "pages": [
+          {
+            "page": 1,
+            "start": 0,
+            "end": 653
+          },
+          {
+            "page": 2,
+            "start": 653,
+            "end": 2057
+          },
+          {
+            "page": 3,
+            "start": 2057,
+            "end": 3435
+          },
+          {
+            "page": 4,
+            "start": 3435,
+            "end": 4775
+          },
+          {
+            "page": 5,
+            "start": 4775,
+            "end": 6151
+          },
+          {
+            "page": 6,
+            "start": 6151,
+            "end": 7522
+          },
+          {
+            "page": 7,
+            "start": 7522,
+            "end": 8859
+          },
+          {
+            "page": 8,
+            "start": 8859,
+            "end": 10187
+          },
+          {
+            "page": 9,
+            "start": 10187,
+            "end": 11494
+          },
+          {
+            "page": 10,
+            "start": 11494,
+            "end": 12754
+          },
+          {
+            "page": 11,
+            "start": 12754,
+            "end": 14140
+          },
+          {
+            "page": 12,
+            "start": 14140,
+            "end": 15474
+          },
+          {
+            "page": 13,
+            "start": 15474,
+            "end": 16786
+          },
+          {
+            "page": 14,
+            "start": 16786,
+            "end": 17010
+          }
+        ],
+        "originalSourceStatus": "SOURCE_UNVERIFIED"
+      }
+    },
+    {
+      "sourceId": "cn-national-emergency-plan-2025",
+      "title": "国家突发事件总体应急预案（2025年）",
+      "issuingOrganization": "中共中央、国务院",
+      "sourceType": "official_guidance",
+      "jurisdiction": "CN",
+      "publishedAt": "2025-02-25",
+      "originalUrl": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+      "filePath": "documents/cn-national-emergency-plan-2025.md",
+      "sha256": "628e14806a6ac5cd0143c300b6213c3657165e6c1fe74b57412201bf48e9668e",
+      "contentKind": "verified_transcription",
+      "reviewStatus": "verified",
+      "reviewedBy": "Codex：PDF页面核对、官方副本或全文比对（非外部人工签名）",
+      "reviewedAt": "2026-11-28",
+      "metadata": {
+        "country": "China",
+        "region": null,
+        "issuingAuthority": "中共中央、国务院",
+        "documentNumber": null,
+        "legalStatus": "unknown",
+        "legalForce": "administrative_guidance",
+        "effectiveAt": null,
+        "expiresAt": null,
+        "lastVerifiedAt": "2026-11-28",
+        "applicability": "indirect_reference",
+        "applicableEventTypes": [
+          "campus_welcome"
+        ],
+        "scenarioTags": [
+          "校园安全",
+          "应急管理",
+          "暴雨"
+        ],
+        "sourceCategory": "china_primary",
+        "originalUrl": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+        "linkStatus": "verified",
+        "linkCheckedAt": "2026-11-28",
+        "scopeNote": "适用于党中央、国务院应对特别重大突发事件工作，指导全国突发事件应对。对二百人校园迎新仅作组织协调与资源保障间接参考，不将国家层面的职责直接套用给活动负责人。",
+        "applicabilityReason": "地域和主体范围需与本次引用条款核对，全文可检索不等于每一条都直接适用。"
+      },
+      "provenance": {
+        "originalFile": "originals/gwygb202508.pdf",
+        "originalSha256": "ae9f0fbe88af0b4a36c56058cc3efc16d265d0afabda8be9b196bbe47b9d96b7",
+        "originalSize": 38465577,
+        "pageCount": 45,
+        "revisionDate": null,
+        "verificationStatus": "SOURCE_VERIFIED",
+        "extractionStatus": "CONTENT_VERIFIED",
+        "versionStatus": "CURRENT",
+        "extractionMethod": "windows_ocr",
+        "pages": [
+          {
+            "page": 5,
+            "start": 0,
+            "end": 1073
+          },
+          {
+            "page": 6,
+            "start": 1073,
+            "end": 2368
+          },
+          {
+            "page": 7,
+            "start": 2368,
+            "end": 3734
+          },
+          {
+            "page": 8,
+            "start": 3734,
+            "end": 5080
+          },
+          {
+            "page": 9,
+            "start": 5080,
+            "end": 6435
+          },
+          {
+            "page": 10,
+            "start": 6435,
+            "end": 7805
+          },
+          {
+            "page": 11,
+            "start": 7805,
+            "end": 8728
+          }
+        ],
+        "originalSourceStatus": "VERIFIED"
+      }
+    }
+  ]
+}

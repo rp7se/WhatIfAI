@@ -1,0 +1,1294 @@
+{
+  "reviewedAt": "2026-11-29",
+  "region": {
+    "country": "中国",
+    "province": "河北省",
+    "city": "邯郸市"
+  },
+  "realAPICallsThisRound": 0,
+  "sources": [
+    {
+      "sourceId": "hd-weather-defense-2026",
+      "documentTitle": "邯郸市气象灾害防御条例",
+      "issuingAuthority": "邯郸市人大常委会",
+      "documentType": "地方性法规",
+      "documentNumber": null,
+      "officialSourceUrl": "https://www.hdrd.gov.cn/h-nd-9591.html",
+      "originalFilePath": null,
+      "publishedAt": "2026-08-12",
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": "邯郸市"
+      },
+      "applicableScope": "邯郸市气象灾害防御；须取得现行全文核实学校与政府职责",
+      "legalStatus": "METADATA_ONLY",
+      "version": "2026年第二次修正文本（待取得原件）",
+      "sha256": null,
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [
+        {
+          "adopted": "2012-10-22",
+          "approved": "2013-09-27"
+        },
+        {
+          "adopted": "2015-06-26",
+          "approved": "2015-09-25"
+        },
+        {
+          "adopted": "2025-12-30",
+          "approved": "2026-03-26",
+          "sourceUrl": "https://www.hdrd.gov.cn/h-nd-9288.html"
+        }
+      ],
+      "verificationNotes": "官方检索记录可见修正沿革及部分条文；本机TLS证书过期，移动域名证书不匹配，HTTP超时。未取得原始完整网页，不以检索摘要代替正文；现行全文及条号准入测试仅有Mock，不声称实际导入。",
+      "officialPageFound": true,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": false,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "requestedArticleAudit": "第十四、十五、十六、十七、二十三、二十四条尚不能以本地原件逐条验收；没有条款映射。"
+    },
+    {
+      "sourceId": "hd-warning-dissemination-2026",
+      "documentTitle": "邯郸市气象灾害预警信号发布与传播办法",
+      "issuingAuthority": "邯郸市人民政府",
+      "documentType": "行政规范性文件",
+      "documentNumber": "邯政规〔2026〕1号",
+      "officialSourceUrl": "https://sft.hebei.gov.cn/system/2026/07/13/030389203.shtml",
+      "originalFilePath": "knowledge/originals/remediation-filing.html",
+      "publishedAt": "2026-05-16",
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": "邯郸市"
+      },
+      "applicableScope": null,
+      "legalStatus": "METADATA_ONLY",
+      "version": null,
+      "sha256": "7de0086a377687146f9d85359e7826c89743179d81193812526c86a9ba71fb67",
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "官方备案目录确认标题、文号、公布日及冀司备审〔2026〕61号。未找到政府完整原文；生效日期、有效期、替代关系和学校具体职责均未核实。",
+      "officialPageFound": true,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": true,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "carrier": "filing_directory_not_full_text"
+    },
+    {
+      "sourceId": "hd-weather-defense-notice-2026",
+      "documentTitle": "关于进一步加强气象灾害防御工作的通知",
+      "issuingAuthority": "邯郸市人民政府办公室",
+      "documentType": "行政规范性文件",
+      "documentNumber": "邯政办规〔2026〕3号",
+      "officialSourceUrl": "https://sft.hebei.gov.cn/system/2026/07/13/030389203.shtml",
+      "originalFilePath": "knowledge/originals/remediation-filing.html",
+      "publishedAt": "2026-05-20",
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": "邯郸市"
+      },
+      "applicableScope": null,
+      "legalStatus": "METADATA_ONLY",
+      "version": null,
+      "sha256": "7de0086a377687146f9d85359e7826c89743179d81193812526c86a9ba71fb67",
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "官方备案目录确认标题、文号、公布日及冀司备审〔2026〕63号。未取得完整原文，不能确定责任细目、学校适用性、有效期或替代关系；不是地方性法规。",
+      "officialPageFound": true,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": true,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "carrier": "filing_directory_not_full_text"
+    },
+    {
+      "sourceId": "hb-rainstorm-defense-current",
+      "documentTitle": "河北省暴雨灾害防御办法",
+      "issuingAuthority": "河北省人民政府",
+      "documentType": "省政府规章",
+      "documentNumber": "河北省人民政府令〔2023〕第1号（修改依据）",
+      "officialSourceUrl": "https://sft.hebei.gov.cn/system/2023/01/30/030209938.shtml",
+      "originalFilePath": null,
+      "publishedAt": null,
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": null
+      },
+      "applicableScope": "河北省；整编正文和现行效力待核实",
+      "legalStatus": "METADATA_ONLY",
+      "version": null,
+      "sha256": null,
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [
+        {
+          "date": "2023-01-20",
+          "originalFilePath": "knowledge/originals/remediation-hebei_amend.html",
+          "sha256": "74963e8856e42f68bedc369062293bdad8637614a22480c4d224cfb3f9f9529b"
+        }
+      ],
+      "verificationNotes": "已保存2023年废止和修改决定原文（第十一项），含原则、预警分级、响应等级、部门职责修订。未取得完整整编全文；没有自行拼接旧规章为现行文件。",
+      "officialPageFound": true,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": false,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false
+    },
+    {
+      "sourceId": "hd-school-safety-existing",
+      "documentTitle": "邯郸市学校安全管理条例（既有文本）",
+      "issuingAuthority": "邯郸市人大常委会",
+      "documentType": "地方性法规",
+      "documentNumber": null,
+      "officialSourceUrl": "https://m.hdrd.gov.cn/nd.jsp?id=9586&mid=5",
+      "originalFilePath": null,
+      "publishedAt": null,
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": "邯郸市"
+      },
+      "applicableScope": null,
+      "legalStatus": "METADATA_ONLY",
+      "version": null,
+      "sha256": null,
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "找到官方旧文本入口，但下载被TLS/超时阻塞，且正文索引含旧法名称；尚未核实当前效力。新草案审议不证明旧条例已废止，也不证明草案已施行。",
+      "officialPageFound": true,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": false,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false
+    },
+    {
+      "sourceId": "hd-school-safety-draft-2026",
+      "documentTitle": "邯郸市学校安全管理条例（草案）立法动态",
+      "issuingAuthority": "邯郸市人大常委会",
+      "documentType": "草案审议动态",
+      "documentNumber": null,
+      "officialSourceUrl": "https://www.hdrd.gov.cn/h-nd-9897.html",
+      "originalFilePath": null,
+      "publishedAt": null,
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": "邯郸市"
+      },
+      "applicableScope": null,
+      "legalStatus": "DRAFT_ONLY",
+      "version": "截至2026-11-29的审查结果",
+      "sha256": null,
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "官方检索记录显示十一月十八日会议仅审议该草案；表决通过名单未包括该条例。未查到后续通过、批准、公布证据。无草案正文，不作现行依据。",
+      "officialPageFound": true,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": false,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false
+    },
+    {
+      "sourceId": "school-emergency-plan",
+      "documentTitle": "具体学校应急预案及管理制度",
+      "issuingAuthority": null,
+      "documentType": "学校内部预案",
+      "documentNumber": null,
+      "officialSourceUrl": null,
+      "originalFilePath": null,
+      "publishedAt": null,
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": "邯郸市"
+      },
+      "applicableScope": null,
+      "legalStatus": "NOT_FOUND",
+      "version": null,
+      "sha256": null,
+      "pageMapping": [],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "尚未指定区县和学校，未收到学校自身应急预案、预警签收记录、设施容量和人员到岗记录。不得根据邯郸地区名称虚构。",
+      "officialPageFound": false,
+      "officialFileFound": false,
+      "fullTextObtained": false,
+      "hashVerified": false,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false
+    },
+    {
+      "sourceId": "cn-meteorological-disaster-regulations",
+      "documentTitle": "气象灾害防御条例",
+      "issuingAuthority": "国务院",
+      "documentType": "行政法规或部门规章",
+      "documentNumber": "国务院令第570号（2017年修订）",
+      "officialSourceUrl": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+      "originalFilePath": "knowledge/originals/气象灾害防御条例.pdf",
+      "publishedAt": "2010-01-27",
+      "effectiveFrom": "2010-04-01",
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": null,
+        "city": null
+      },
+      "applicableScope": "中华人民共和国领域及管辖海域的气象灾害防御；学校教育、防范与响应职责须按对应条款和主体核实。衍生、次生灾害另依相关法律法规。",
+      "legalStatus": "VERIFIED_CURRENT",
+      "version": "2017-10-07",
+      "sha256": "55edc42541d382935715867c393edfbfa562d3754433df0ffa95a98ba22791ad",
+      "pageMapping": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 344
+        },
+        {
+          "page": 2,
+          "start": 344,
+          "end": 764
+        },
+        {
+          "page": 3,
+          "start": 764,
+          "end": 1191
+        },
+        {
+          "page": 4,
+          "start": 1191,
+          "end": 1663
+        },
+        {
+          "page": 5,
+          "start": 1663,
+          "end": 2145
+        },
+        {
+          "page": 6,
+          "start": 2145,
+          "end": 2628
+        },
+        {
+          "page": 7,
+          "start": 2628,
+          "end": 3053
+        },
+        {
+          "page": 8,
+          "start": 3053,
+          "end": 3479
+        },
+        {
+          "page": 9,
+          "start": 3479,
+          "end": 3944
+        },
+        {
+          "page": 10,
+          "start": 3944,
+          "end": 4369
+        },
+        {
+          "page": 11,
+          "start": 4369,
+          "end": 4877
+        },
+        {
+          "page": 12,
+          "start": 4877,
+          "end": 5276
+        },
+        {
+          "page": 13,
+          "start": 5276,
+          "end": 5703
+        },
+        {
+          "page": 14,
+          "start": 5703,
+          "end": 6131
+        },
+        {
+          "page": 15,
+          "start": 6131,
+          "end": 6521
+        }
+      ],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "中华人民共和国领域及管辖海域的气象灾害防御；学校教育、防范与响应职责须按对应条款和主体核实。衍生、次生灾害另依相关法律法规。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": true,
+      "decisionAdmitted": true,
+      "bodyFilePath": "knowledge/documents/cn-meteorological-disaster-regulations.md",
+      "bodySha256": "05edfc3f1e15a1c900871119dc9e8baf79bdc2f144fc46a6c5da3531dc7c0fb3",
+      "carrier": "official_pdf"
+    },
+    {
+      "sourceId": "cn-university-fire-rule",
+      "documentTitle": "高等学校消防安全管理规定",
+      "issuingAuthority": "教育部、公安部",
+      "documentType": "部门规章",
+      "documentNumber": "教育部、公安部令第28号",
+      "officialSourceUrl": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+      "originalFilePath": "knowledge/originals/P020211208562380319172.pdf",
+      "publishedAt": "2009-10-19",
+      "effectiveFrom": "2010-01-01",
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": null,
+        "city": null
+      },
+      "applicableScope": "普通高等学校和成人高等学校消防安全管理，驻校其他单位参照执行；消防疏散、通道要求不能代替完整暴雨应急预案。",
+      "legalStatus": "VERIFIED_CURRENT",
+      "version": "未确认",
+      "sha256": "b7de139df880ff9dbe165c544a9926066ee134d6ea2604d1f7570bb473a19f26",
+      "pageMapping": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 351
+        },
+        {
+          "page": 2,
+          "start": 351,
+          "end": 761
+        },
+        {
+          "page": 3,
+          "start": 761,
+          "end": 1146
+        },
+        {
+          "page": 4,
+          "start": 1146,
+          "end": 1591
+        },
+        {
+          "page": 5,
+          "start": 1591,
+          "end": 2012
+        },
+        {
+          "page": 6,
+          "start": 2012,
+          "end": 2410
+        },
+        {
+          "page": 7,
+          "start": 2410,
+          "end": 2770
+        },
+        {
+          "page": 8,
+          "start": 2770,
+          "end": 3204
+        },
+        {
+          "page": 9,
+          "start": 3204,
+          "end": 3671
+        },
+        {
+          "page": 10,
+          "start": 3671,
+          "end": 4100
+        },
+        {
+          "page": 11,
+          "start": 4100,
+          "end": 4509
+        },
+        {
+          "page": 12,
+          "start": 4509,
+          "end": 4929
+        },
+        {
+          "page": 13,
+          "start": 4929,
+          "end": 5317
+        },
+        {
+          "page": 14,
+          "start": 5317,
+          "end": 5729
+        },
+        {
+          "page": 15,
+          "start": 5729,
+          "end": 6175
+        },
+        {
+          "page": 16,
+          "start": 6175,
+          "end": 6562
+        },
+        {
+          "page": 17,
+          "start": 6562,
+          "end": 6946
+        },
+        {
+          "page": 18,
+          "start": 6946,
+          "end": 7320
+        },
+        {
+          "page": 19,
+          "start": 7320,
+          "end": 7711
+        },
+        {
+          "page": 20,
+          "start": 7711,
+          "end": 8107
+        },
+        {
+          "page": 21,
+          "start": 8107,
+          "end": 8267
+        }
+      ],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "普通高等学校和成人高等学校消防安全管理，驻校其他单位参照执行；消防疏散、通道要求不能代替完整暴雨应急预案。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": true,
+      "decisionAdmitted": true,
+      "bodyFilePath": "knowledge/documents/cn-university-fire-rule.md",
+      "bodySha256": "c4af9bef224d299245590b1aa40999139bd948ac9dc33a2cdda85d0dfcb14996",
+      "carrier": "official_pdf"
+    },
+    {
+      "sourceId": "cn-emergency-law-2024",
+      "documentTitle": "中华人民共和国突发事件应对法（2024年修订）",
+      "issuingAuthority": "全国人民代表大会常务委员会",
+      "documentType": "法律或修改决定",
+      "documentNumber": "中华人民共和国主席令第二十五号",
+      "officialSourceUrl": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=100335",
+      "originalFilePath": "knowledge/originals/P020250416512548949754.pdf",
+      "publishedAt": "2024-06-28",
+      "effectiveFrom": "2024-11-01",
+      "effectiveUntil": "2026-11-06",
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": null,
+        "city": null
+      },
+      "applicableScope": "2024版历史全文；2026年11月6日修正决定修改第二十九条，本PDF不作为当前完整法律依据。原件官方下载出处仍待核实。",
+      "legalStatus": "VERIFIED_HISTORICAL",
+      "version": "2024-06-28",
+      "sha256": "e4c214d0c10dd202812c420498f85b50f017d6b7165cc0f4c588500696cd0465",
+      "pageMapping": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 653
+        },
+        {
+          "page": 2,
+          "start": 653,
+          "end": 2057
+        },
+        {
+          "page": 3,
+          "start": 2057,
+          "end": 3435
+        },
+        {
+          "page": 4,
+          "start": 3435,
+          "end": 4775
+        },
+        {
+          "page": 5,
+          "start": 4775,
+          "end": 6151
+        },
+        {
+          "page": 6,
+          "start": 6151,
+          "end": 7522
+        },
+        {
+          "page": 7,
+          "start": 7522,
+          "end": 8859
+        },
+        {
+          "page": 8,
+          "start": 8859,
+          "end": 10187
+        },
+        {
+          "page": 9,
+          "start": 10187,
+          "end": 11494
+        },
+        {
+          "page": 10,
+          "start": 11494,
+          "end": 12754
+        },
+        {
+          "page": 11,
+          "start": 12754,
+          "end": 14140
+        },
+        {
+          "page": 12,
+          "start": 14140,
+          "end": 15474
+        },
+        {
+          "page": 13,
+          "start": 15474,
+          "end": 16786
+        },
+        {
+          "page": 14,
+          "start": 16786,
+          "end": 17010
+        }
+      ],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "2024原文及PDF保留不改；2026修改决定已独立关联。历史完整文本被取代不等同于整部法律失效；UI使用历史版本语义。原始PDF精确下载来源仍未追溯。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "bodyFilePath": "knowledge/documents/cn-emergency-law-2024.md",
+      "bodySha256": "ef64c20e4e2a19e52cd5f3cac5fffd2945d9f5b71e2746441ab0b1291379ebd9",
+      "carrier": "official_pdf"
+    },
+    {
+      "sourceId": "cn-national-emergency-plan-2025",
+      "documentTitle": "国家突发事件总体应急预案（2025年）",
+      "issuingAuthority": "中共中央、国务院",
+      "documentType": "国家预案（指导性）",
+      "documentNumber": null,
+      "officialSourceUrl": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+      "originalFilePath": "knowledge/originals/gwygb202508.pdf",
+      "publishedAt": "2025-02-25",
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": null,
+        "city": null
+      },
+      "applicableScope": "适用于党中央、国务院应对特别重大突发事件工作，指导全国突发事件应对。对二百人校园迎新仅作组织协调与资源保障间接参考，不将国家层面的职责直接套用给活动负责人。",
+      "legalStatus": "VERIFIED_CURRENT",
+      "version": "未确认",
+      "sha256": "ae9f0fbe88af0b4a36c56058cc3efc16d265d0afabda8be9b196bbe47b9d96b7",
+      "pageMapping": [
+        {
+          "page": 5,
+          "start": 0,
+          "end": 1073
+        },
+        {
+          "page": 6,
+          "start": 1073,
+          "end": 2368
+        },
+        {
+          "page": 7,
+          "start": 2368,
+          "end": 3734
+        },
+        {
+          "page": 8,
+          "start": 3734,
+          "end": 5080
+        },
+        {
+          "page": 9,
+          "start": 5080,
+          "end": 6435
+        },
+        {
+          "page": 10,
+          "start": 6435,
+          "end": 7805
+        },
+        {
+          "page": 11,
+          "start": 7805,
+          "end": 8728
+        }
+      ],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "应急管理部正式预案栏目仅为跳转入口，已另循其链接保存中国政府网正式公开主要内容全文及国家保密局转载原文；中央、国务院印发，公开主要内容，公开文本前言明确国发〔2005〕11号同时废止，但未见精确签发日及独立施行日期条款，不以网页日期充当签发日或生效日。仅间接组织协调参考，不替代校园预案。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": true,
+      "decisionAdmitted": true,
+      "bodyFilePath": "knowledge/documents/cn-national-emergency-plan-2025.md",
+      "bodySha256": "628e14806a6ac5cd0143c300b6213c3657165e6c1fe74b57412201bf48e9668e",
+      "carrier": "official_pdf"
+    },
+    {
+      "sourceId": "cn-weather-warning-rule",
+      "documentTitle": "气象灾害预警信号发布与传播管理办法（含防御指南附件）",
+      "issuingAuthority": "中国气象局",
+      "documentType": "部门规章",
+      "documentNumber": "中国气象局令第16号",
+      "officialSourceUrl": "https://www.cma.gov.cn/zfxxgk/gknr/flfgbz/gz/202005/P020220628619411458474.pdf",
+      "originalFilePath": "knowledge/originals/cma-weather-warning-16.pdf",
+      "publishedAt": "2007-06-12",
+      "effectiveFrom": "2007-06-12",
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": null,
+        "city": null
+      },
+      "applicableScope": "全国预警信号发布传播及附件防御指引；须由授权气象台站发布预警，地方标准可能不同。演练降雨不代表官方预警。当前最新效力仍待专门登记证明。",
+      "legalStatus": "VERIFIED_VERSION_ONLY",
+      "version": "未确认",
+      "sha256": "d81f2c980d2a8973fb223737b05b9b532982abddf93c1a27e9cb2741838a7f1d",
+      "pageMapping": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 396
+        },
+        {
+          "page": 2,
+          "start": 396,
+          "end": 825
+        },
+        {
+          "page": 3,
+          "start": 825,
+          "end": 1322
+        },
+        {
+          "page": 4,
+          "start": 1322,
+          "end": 1735
+        },
+        {
+          "page": 5,
+          "start": 1735,
+          "end": 2124
+        },
+        {
+          "page": 6,
+          "start": 2124,
+          "end": 2497
+        },
+        {
+          "page": 7,
+          "start": 2497,
+          "end": 2878
+        },
+        {
+          "page": 8,
+          "start": 2878,
+          "end": 3260
+        },
+        {
+          "page": 9,
+          "start": 3260,
+          "end": 3601
+        },
+        {
+          "page": 10,
+          "start": 3601,
+          "end": 3967
+        },
+        {
+          "page": 11,
+          "start": 3967,
+          "end": 4313
+        },
+        {
+          "page": 12,
+          "start": 4313,
+          "end": 4656
+        },
+        {
+          "page": 13,
+          "start": 4656,
+          "end": 5023
+        },
+        {
+          "page": 14,
+          "start": 5023,
+          "end": 5395
+        },
+        {
+          "page": 15,
+          "start": 5395,
+          "end": 5706
+        },
+        {
+          "page": 16,
+          "start": 5706,
+          "end": 6042
+        },
+        {
+          "page": 17,
+          "start": 6042,
+          "end": 6436
+        },
+        {
+          "page": 18,
+          "start": 6436,
+          "end": 6832
+        },
+        {
+          "page": 19,
+          "start": 6832,
+          "end": 7200
+        },
+        {
+          "page": 20,
+          "start": 7200,
+          "end": 7584
+        },
+        {
+          "page": 21,
+          "start": 7584,
+          "end": 7888
+        },
+        {
+          "page": 22,
+          "start": 7888,
+          "end": 8207
+        },
+        {
+          "page": 23,
+          "start": 8207,
+          "end": 8550
+        },
+        {
+          "page": 24,
+          "start": 8550,
+          "end": 8851
+        },
+        {
+          "page": 25,
+          "start": 8851,
+          "end": 9190
+        },
+        {
+          "page": 26,
+          "start": 9190,
+          "end": 9524
+        },
+        {
+          "page": 27,
+          "start": 9524,
+          "end": 9873
+        },
+        {
+          "page": 28,
+          "start": 9873,
+          "end": 10221
+        },
+        {
+          "page": 29,
+          "start": 10221,
+          "end": 10546
+        },
+        {
+          "page": 30,
+          "start": 10546,
+          "end": 10924
+        },
+        {
+          "page": 31,
+          "start": 10924,
+          "end": 11225
+        },
+        {
+          "page": 32,
+          "start": 11225,
+          "end": 11541
+        },
+        {
+          "page": 33,
+          "start": 11541,
+          "end": 11730
+        }
+      ],
+      "articleMapping": [],
+      "amendmentHistory": [],
+      "verificationNotes": "全国预警信号发布传播及附件防御指引；须由授权气象台站发布预警，地方标准可能不同。演练降雨不代表官方预警。当前最新效力仍待专门登记证明。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "bodyFilePath": "knowledge/documents/cn-weather-warning-rule.md",
+      "bodySha256": "b58ace3f74a9df292f17535ff754c71ef01b0f3a1aec287a054eaf4eb39d9118",
+      "carrier": "official_pdf"
+    },
+    {
+      "sourceId": "hb-meteorological-information-2024",
+      "documentTitle": "河北省气象信息服务办法",
+      "issuingAuthority": "河北省人民政府",
+      "documentType": "省政府规章",
+      "documentNumber": "河北省人民政府令〔2024〕第2号",
+      "officialSourceUrl": "https://hebei.weather.com.cn/hbsy/tqyw/10/3930573.shtml",
+      "originalFilePath": "knowledge/originals/remediation-hebei_info.html",
+      "publishedAt": "2024-09-12",
+      "effectiveFrom": "2024-11-01",
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": "河北省",
+        "city": null
+      },
+      "applicableScope": "官方气象网站转载完整二十七条；属于省政府规章，非地方性法规。已核对公布版本，尚未完成现行规章效力登记及后续修改排查；仅供资料审查，不进入有效决策集合。",
+      "legalStatus": "VERIFIED_VERSION_ONLY",
+      "version": "官方网页公布版本",
+      "sha256": "8a10f3e122911e736cb26f5123a2801cef0acab02d88d95e11f90a6874bb6abf",
+      "pageMapping": [],
+      "articleMapping": [
+        {
+          "label": "第一条",
+          "start": 0,
+          "end": 102
+        },
+        {
+          "label": "第二条",
+          "start": 102,
+          "end": 140
+        },
+        {
+          "label": "第三条",
+          "start": 140,
+          "end": 260
+        },
+        {
+          "label": "第四条",
+          "start": 260,
+          "end": 336
+        },
+        {
+          "label": "第五条",
+          "start": 336,
+          "end": 542
+        },
+        {
+          "label": "第六条",
+          "start": 542,
+          "end": 621
+        },
+        {
+          "label": "第七条",
+          "start": 621,
+          "end": 869
+        },
+        {
+          "label": "第八条",
+          "start": 869,
+          "end": 1008
+        },
+        {
+          "label": "第九条",
+          "start": 1008,
+          "end": 1127
+        },
+        {
+          "label": "第十条",
+          "start": 1127,
+          "end": 1258
+        },
+        {
+          "label": "第十一条",
+          "start": 1258,
+          "end": 1581
+        },
+        {
+          "label": "第十二条",
+          "start": 1581,
+          "end": 1783
+        },
+        {
+          "label": "第十三条",
+          "start": 1783,
+          "end": 1909
+        },
+        {
+          "label": "第十四条",
+          "start": 1909,
+          "end": 1979
+        },
+        {
+          "label": "第十五条",
+          "start": 1979,
+          "end": 2228
+        },
+        {
+          "label": "第十六条",
+          "start": 2228,
+          "end": 2292
+        },
+        {
+          "label": "第十七条",
+          "start": 2292,
+          "end": 2393
+        },
+        {
+          "label": "第十八条",
+          "start": 2393,
+          "end": 2487
+        },
+        {
+          "label": "第十九条",
+          "start": 2487,
+          "end": 2613
+        },
+        {
+          "label": "第二十条",
+          "start": 2613,
+          "end": 2699
+        },
+        {
+          "label": "第二十一条",
+          "start": 2699,
+          "end": 2777
+        },
+        {
+          "label": "第二十二条",
+          "start": 2777,
+          "end": 2852
+        },
+        {
+          "label": "第二十三条",
+          "start": 2852,
+          "end": 2928
+        },
+        {
+          "label": "第二十四条",
+          "start": 2928,
+          "end": 3022
+        },
+        {
+          "label": "第二十五条",
+          "start": 3022,
+          "end": 3221
+        },
+        {
+          "label": "第二十六条",
+          "start": 3221,
+          "end": 3260
+        },
+        {
+          "label": "第二十七条",
+          "start": 3260,
+          "end": 3287
+        }
+      ],
+      "amendmentHistory": [],
+      "verificationNotes": "官方气象网站转载完整二十七条；属于省政府规章，非地方性法规。已核对公布版本，尚未完成现行规章效力登记及后续修改排查；仅供资料审查，不进入有效决策集合。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "bodyFilePath": "knowledge/documents/hb-meteorological-information-2024.md",
+      "bodySha256": "175dcc94673291972ac728d950d6ef5d95cb4b958ee7967f7f4dcae66c383dca",
+      "carrier": "official_html"
+    },
+    {
+      "sourceId": "cn-emergency-law-amendment-2026",
+      "documentTitle": "全国人民代表大会常务委员会关于修改《中华人民共和国突发事件应对法》等十五部法律的决定",
+      "issuingAuthority": "全国人民代表大会常务委员会",
+      "documentType": "法律或修改决定",
+      "documentNumber": null,
+      "officialSourceUrl": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202611/t20261108_541570.html",
+      "originalFilePath": "knowledge/originals/remediation-law_amend.html",
+      "publishedAt": "2026-11-06",
+      "effectiveFrom": "2026-11-06",
+      "effectiveUntil": null,
+      "lastVerifiedAt": "2026-11-29",
+      "jurisdiction": {
+        "country": "中国",
+        "province": null,
+        "city": null
+      },
+      "applicableScope": "官方公布的独立修改决定，第一项修改突发事件应对法第二十九条，其余为其他法律。关联旧2024正文但未将其自行整编为现行全文；不替代修正后完整法律，不进入有效决策集合。",
+      "legalStatus": "VERIFIED_VERSION_ONLY",
+      "version": "官方网页公布版本",
+      "sha256": "a74c84a0fb5475b4b95441b17d63e6f12c2f331697cba4305e281f08d238549f",
+      "pageMapping": [],
+      "articleMapping": [
+        {
+          "label": "修改决定全文",
+          "start": 0,
+          "end": 2397
+        }
+      ],
+      "amendmentHistory": [
+        {
+          "relatedSourceId": "cn-emergency-law-2024",
+          "article": "第二十九条",
+          "old": "县级以上人民政府有关部门",
+          "new": "省级以上人民政府有关部门",
+          "effectiveFrom": "2026-11-06"
+        }
+      ],
+      "verificationNotes": "已保存独立修改决定完整原文；未取得2026整编法律全文。第十五项之后明确自公布之日起施行。正文准入不扩大为完整法律准入。",
+      "officialPageFound": true,
+      "officialFileFound": true,
+      "fullTextObtained": true,
+      "hashVerified": true,
+      "currentValidityConfirmed": false,
+      "decisionAdmitted": false,
+      "bodyFilePath": "knowledge/documents/cn-emergency-law-amendment-2026.md",
+      "bodySha256": "4f9b02fd3fed82241fc6f234983d872d48f510efea8d0644f0417d0a4cd4d460",
+      "carrier": "official_html"
+    }
+  ],
+  "officialCaptures": [
+    {
+      "id": "hebei_info",
+      "url": "https://hebei.weather.com.cn/hbsy/tqyw/10/3930573.shtml",
+      "filePath": "knowledge/originals/remediation-hebei_info.html",
+      "sha256": "8a10f3e122911e736cb26f5123a2801cef0acab02d88d95e11f90a6874bb6abf",
+      "bytes": 23761,
+      "fetchedAt": "2026-11-29T06:36:27.144542Z"
+    },
+    {
+      "id": "law_amend",
+      "url": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202611/t20261108_541570.html",
+      "filePath": "knowledge/originals/remediation-law_amend.html",
+      "sha256": "a74c84a0fb5475b4b95441b17d63e6f12c2f331697cba4305e281f08d238549f",
+      "bytes": 68802,
+      "fetchedAt": "2026-11-29T06:36:27.087243Z"
+    },
+    {
+      "id": "filing",
+      "url": "https://sft.hebei.gov.cn/system/2026/07/13/030389203.shtml",
+      "filePath": "knowledge/originals/remediation-filing.html",
+      "sha256": "7de0086a377687146f9d85359e7826c89743179d81193812526c86a9ba71fb67",
+      "bytes": 41616,
+      "fetchedAt": "2026-11-29T06:36:27.137275Z"
+    },
+    {
+      "id": "hebei_amend",
+      "url": "https://sft.hebei.gov.cn/system/2023/01/30/030209938.shtml",
+      "filePath": "knowledge/originals/remediation-hebei_amend.html",
+      "sha256": "74963e8856e42f68bedc369062293bdad8637614a22480c4d224cfb3f9f9529b",
+      "bytes": 174621,
+      "fetchedAt": "2026-11-29T06:36:27.199509Z"
+    },
+    {
+      "id": "national_plan",
+      "url": "https://www.mem.gov.cn/fw/yjya/gjztyjya/202502/t20250226_531745.shtml",
+      "filePath": "knowledge/originals/remediation-national_plan.html",
+      "sha256": "b515a2843ba415e52ff5f04051d0b079f3631ddaa1a9ce28da6a1da635cd0ce4",
+      "bytes": 26226,
+      "fetchedAt": "2026-11-29T06:42:09.451975Z"
+    },
+    {
+      "id": "national_plan_full",
+      "url": "https://www.gov.cn/zhengce/202502/content_7005635.htm",
+      "filePath": "knowledge/originals/remediation-national_plan_full.html",
+      "sha256": "61077d6f72564c0c1856051ec69cfdfcfa4834829e7335e1482544cc07f6bd24",
+      "bytes": 51649,
+      "fetchedAt": "2026-11-29T06:57:49.842003Z"
+    },
+    {
+      "id": "national_plan_republication",
+      "url": "https://www.gjbmj.gov.cn/n1/2025/0226/c409080-40426173.html",
+      "filePath": "knowledge/originals/remediation-national_plan_republication.html",
+      "sha256": "445458ef6aa2ba0e9c7660826b2d0b59316d5ece6476a940766be742ef719830",
+      "bytes": 32023,
+      "fetchedAt": "2026-11-29T06:57:50.135206Z"
+    }
+  ],
+  "previousTwelveIndexes": [
+    {
+      "sourceId": "cn-large-event-regulation",
+      "title": "大型群众性活动安全管理条例",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204",
+      "officialTextFound": true,
+      "reason": "第二条列举面向公众且预计参加人数达一千人以上活动；当前二百人普通校园迎新未达门槛。不因资料数量导入不相关全文。"
+    },
+    {
+      "sourceId": "cn-public-gathering-notice",
+      "title": "关于进一步加强公共场所人员聚集安全管理的通知（官方发布说明）",
+      "reviewStatus": "ORIGINAL_NOTICE_NOT_FOUND",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.mem.gov.cn/xw/yjglbgzdt/202301/t20230120_440951.shtml",
+      "officialTextFound": false,
+      "reason": "2023-01-20页面是应急管理部部署说明，未取得通知原件及文号；不把新闻说明转换成通知原文。"
+    },
+    {
+      "sourceId": "cn-weather-warning-rule",
+      "title": "气象灾害预警信号发布与传播管理办法",
+      "reviewStatus": "SOURCE_VERIFIED_VALIDITY_PENDING",
+      "storageStatus": "ORIGINAL_IMPORTED",
+      "officialUrl": "https://www.cma.gov.cn/zfxxgk/gknr/flfgbz/gz/202005/P020220628619411458474.pdf",
+      "officialTextFound": true,
+      "publishedAt": "2007-06-12",
+      "effectiveAt": "2007-06-12",
+      "sha256": "d81f2c980d2a8973fb223737b05b9b532982abddf93c1a27e9cb2741838a7f1d",
+      "pages": 33,
+      "reason": "已导入官方数字PDF全部正文与附件，页码映射完整；未取得充分的现行效力登记证明，保持UNKNOWN，不用于本次有效决策依据。"
+    },
+    {
+      "sourceId": "cn-rain-warning-guide",
+      "title": "暴雨预警信号及防御指南",
+      "reviewStatus": "SAME_DOCUMENT_ALIAS",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.cma.gov.cn/zfxxgk/gknr/flfgbz/gz/202005/P020220628619411458474.pdf#page=8",
+      "officialTextFound": true,
+      "coveredBy": "cn-weather-warning-rule",
+      "physicalPages": [
+        8,
+        9,
+        10
+      ],
+      "reason": "与预警办法为同一原件的附件片段；通过已导入全文及页码追溯，不重复建立独立证据以虚增来源数。"
+    },
+    {
+      "sourceId": "cn-sports-safety-standard",
+      "title": "群众性体育赛事活动安全评估工作指南",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://std.samr.gov.cn/gb/search/gbDetailed?id=234D7936AA8EE194E06397BE0A0AA0A9",
+      "officialTextFound": false,
+      "publishedAt": "2024-09-29",
+      "effectiveAt": "2025-01-01",
+      "reason": "平台证明GB/T44694-2024为现行推荐性标准，但当前不是群众体育赛事；未将标准元数据当成全文或强制要求。"
+    },
+    {
+      "sourceId": "sh-public-gathering-rule",
+      "title": "上海市公共场所人群聚集安全管理办法",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.shanghai.gov.cn/xxzfgzwj/20210608/cb64538755d24ecabc2b490336e39998.html",
+      "officialTextFound": true,
+      "publishedAt": "2015-05-15",
+      "effectiveAt": "2015-07-01",
+      "reason": "第二条限定上海市行政区域；当前未指定上海。保留地方索引和全文链接，不当成全国依据。"
+    },
+    {
+      "sourceId": "sh-emergency-plan-management",
+      "title": "上海市突发事件应急预案管理实施办法（2025修订）",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.shanghai.gov.cn/nw12344/20250221/7948546a25ea4a64a81b77ca8d85d4cd.html",
+      "officialTextFound": true,
+      "publishedAt": "2025-02-21",
+      "signedAt": "2025-01-31",
+      "reason": "沪府办发〔2025〕2号，官方页面另标印发日期2025-02-05；不同日期不混同。2014版同时废止，当前未指定上海，不导入与本场景不适用全文。"
+    },
+    {
+      "sourceId": "sh-relocation-plan",
+      "title": "上海市突发事件人员转移安置和应急避难场所启用预案（2024）",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.shanghai.gov.cn/yjya/20251225/ca2d7609dd0e4b8fa962f66f597e5fb7.html",
+      "officialTextFound": true,
+      "publishedAt": null,
+      "reason": "适用范围明确上海市行政区域内转移安置；网页路径日期和标题年份不冒充已核实签发日期。当前未指定上海。"
+    },
+    {
+      "sourceId": "gd-weather-defense-rule",
+      "title": "广东省气象灾害防御条例（2020修正）",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2521518.html",
+      "officialTextFound": true,
+      "publishedAt": "2014-11-26",
+      "revisionDate": "2020-09-29",
+      "reason": "官方页面含修正记录，2023-08-24是转载页面时间；适用广东省，当前未指定广东。"
+    },
+    {
+      "sourceId": "jiangmen-weather-defense-rule",
+      "title": "江门市气象灾害防御条例",
+      "reviewStatus": "NOT_APPLICABLE",
+      "storageStatus": "METADATA_ONLY",
+      "officialUrl": "https://www.jiangmen.gov.cn/home/tzgg/content/post_3535193.html",
+      "officialTextFound": true,
+      "publishedAt": "2026-08-12",
+      "effectiveAt": "2026-09-01",
+      "reason": "公告第72号记载通过、批准和施行日期；第二条限江门市及管辖海域，当前未指定江门。"
+    }
+  ],
+  "counts": {
+    "previousBodyRecords": 5,
+    "newFullTextRecords": 2,
+    "newHandanFullTextRecords": 0,
+    "newHebeiFullTextRecords": 1,
+    "newNationalFullTextRecords": 1,
+    "newAdmittedSources": 0,
+    "totalBodyRecords": 7,
+    "totalAdmittedSources": 3
+  },
+  "limitations": [
+    "邯郸原文取得受官方站点连接和证书阻塞；不绕过TLS验证。",
+    "河北暴雨办法完整修订文本仍缺失；气象信息办法现行效力登记待人工补齐。",
+    "本轮未查询服务商账户日志，也未调用真实模型。"
+  ]
+}
