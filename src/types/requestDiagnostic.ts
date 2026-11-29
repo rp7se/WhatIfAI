@@ -1,0 +1,1 @@
+export type RequestDiagnostic={errorType?:string;schemaErrorPaths?:string;status:'success'|'failed';provider:string;model:string|null;httpStatus:number|null;durationMs:number;inputTokens:number|null;outputTokens:number|null;totalTokens:number|null;responseId:string|null;schema:string;evidence:string;decision:string};

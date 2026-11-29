@@ -1,3 +1,4 @@
+import type {RequestDiagnostic} from '../types/requestDiagnostic';
 import { useEffect,useRef,useState } from 'react';
 import type { useSimulation } from './useSimulation';
 import type { DecisionAnalysis,DecisionOption,AIValidationResult,AIApplyReceipt,AIErrorBody,EvidenceItem,EvidenceBundle,AnalysisProgress,ExecutionFailureReceipt } from '../types/intelligence';
@@ -12,6 +13,7 @@ export function intelligenceFailureMessage(error:unknown){
 }
 
 export function useDecisionIntelligence(sim:ReturnType<typeof useSimulation>,scenarioId:string,region:EvidenceRegion|null=null){
+  const [requestDiagnostic,setRequestDiagnostic]=useState<RequestDiagnostic|null>(null);
   const [analysis,setAnalysis]=useState<DecisionAnalysis|null>(null),[busy,setBusy]=useState<'analyze'|'validate'|'apply'|null>(null),[error,setError]=useState(''),[approval,setApproval]=useState<{option:DecisionOption;validation:AIValidationResult}|null>(null),[receipt,setReceipt]=useState<AIApplyReceipt|null>(null);
   const generation=useRef(0),lock=useRef(false),controller=useRef<AbortController|null>(null),base=useRef<{text:string;time:number;commands:number}|null>(null);
   const [cachedEvidence,setCachedEvidence]=useState<EvidenceBundle|null>(null);
@@ -55,7 +57,8 @@ export function useDecisionIntelligence(sim:ReturnType<typeof useSimulation>,sce
   };
   const post=async<T,>(path:string,body:unknown,signal:AbortSignal):Promise<T>=>{
     const r=await fetch(`/api/ai/${path}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal});
-    const value=await r.json() as T&AIErrorBody;
+    const value=await r.json() as T&AIErrorBody&{requestDiagnostic?:RequestDiagnostic};
+    if(value.requestDiagnostic)setRequestDiagnostic(value.requestDiagnostic);
     if(!r.ok)throw Object.assign(new Error(value.error?.message||'AI 服务请求失败，请稍后重试。'),{code:value.error?.code,executionFailure:value.executionFailure,cachedEvidence:value.error?.code==='LIVE_SEARCH_UNAVAILABLE'?value.cachedEvidence:undefined});
     return value;
   };
@@ -75,6 +78,7 @@ export function useDecisionIntelligence(sim:ReturnType<typeof useSimulation>,sce
   const analyze=async(localDemo=false)=>{
     if(!sim.started){setError(aiText.initial);return;}
     const task=begin('analyze');if(!task)return;
+    setRequestDiagnostic(null);
     setLocalDemoRequested(localDemo);if(localDemo)setEvidenceMode('local');
     setApproval(null);setReceipt(null);setAnalysis(null);setExecutionFailure(null);
     setRejected(false);const id=crypto.randomUUID();requestId.current=id;setProgress({requestId:id,state:'ANALYSIS_PENDING',steps:[],analysisId:null,errorCode:null});
@@ -120,5 +124,5 @@ export function useDecisionIntelligence(sim:ReturnType<typeof useSimulation>,sce
   };
   const cancelAnalysis=()=>{if(busy!=='analyze')return;controller.current?.abort();generation.current++;stopPoll();lock.current=false;setBusy(null);setProgress(previous=>previous?{...previous,state:'CANCELLED',steps:previous.steps.map(s=>s.status==='running'?{...s,status:'failed'}:s)}:previous);if(requestId.current)void fetch(`/api/ai/requests/${requestId.current}/cancel`,{method:'POST'}).catch(()=>{});};
   const rejectAnalysis=async()=>{if(!analysis||rejected||receipt)return;const task=begin('validate');if(!task)return;try{const captured=await capture();await post(`analyses/${analysis.analysisId}/reject`,{...captured.input,contextHash:analysis.contextHash,reason:aiText.engineering.rejectReason},task.signal);if(task.id!==generation.current)return;setRejected(true);setApproval(null);setProgress(previous=>previous?{...previous,state:'REJECTED'}:previous);}catch(e){failed(e,task.id);}finally{finish(task.id);}};
-  return {analysis,busy,error,cachedEvidence,approval,receipt,executionFailure,stale,evidenceArchive,eventDescription,setEventDescription,evidenceMode,setEvidenceMode,progress,localDemoRequested,providerConfigured,rejected,cancelAnalysis,rejectAnalysis,analyze,validate,confirm,cancelApproval:()=>{if(!lock.current)setApproval(null);}};
+  return {requestDiagnostic,analysis,busy,error,cachedEvidence,approval,receipt,executionFailure,stale,evidenceArchive,eventDescription,setEventDescription,evidenceMode,setEvidenceMode,progress,localDemoRequested,providerConfigured,rejected,cancelAnalysis,rejectAnalysis,analyze,validate,confirm,cancelApproval:()=>{if(!lock.current)setApproval(null);}};
 }

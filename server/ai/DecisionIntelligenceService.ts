@@ -154,7 +154,11 @@ export class DecisionIntelligenceService{
           result.eventDescription=context.userEventDescription;
           if(corpus&&(await this.localKnowledge.load()).inventory.revision!==corpus.inventory.revision)throw new AIServiceError('stale_snapshot','分析期间知识库正文已变化，请重新检索并分析。',409);
           this.currentSnapshot(input);
-        }catch(error){this.usageLog.push({...usageRecord(received,began),outcome:'failed'});if(this.usageLog.length>100)this.usageLog.shift();throw error;}
+        }catch(error){
+          if(error instanceof AIServiceError){const usage=usageRecord(received,began),last=received.at(-1),steps=this.lifecycle.get(input.requestId)?.steps??[];
+            error.requestDiagnostic={errorType:error.code,schemaErrorPaths:error.schemaIssues?.map(i=>`${i.path} (${i.code})`).join('; '),status:'failed',provider:config.provider,model:usage.model,httpStatus:last?.transportDiagnostic?.httpStatus??error.transportDiagnostic?.httpStatus??null,durationMs:usage.durationMs,inputTokens:usage.inputTokens,outputTokens:usage.outputTokens,totalTokens:usage.totalTokens,responseId:usage.responseIds.at(-1)??null,schema:steps.some(s=>s.step==='options'&&s.status==='completed')?'PASS':received.length?'FAIL':'NOT_REACHED',evidence:'NOT_CONFIRMED',decision:'NOT_CONFIRMED'};
+          }
+          this.usageLog.push({...usageRecord(received,began),outcome:'failed'});if(this.usageLog.length>100)this.usageLog.shift();throw error;}
       }
       this.analyses.set(result.analysisId,result);this.analysisRegions.set(result.analysisId,canonicalJSON(input.region??null));this.cache.set(key,result);
       if(result.evidenceBundle.origin==='local_knowledge')this.analysisKnowledgeVersions.set(result.analysisId,result.evidenceBundle.knowledgeInventory!.revision);

@@ -3,7 +3,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import type { Message,MessageCreateParamsNonStreaming,MessageParam } from '@anthropic-ai/sdk/resources/messages';
 import { DEFAULT_AI_MODEL,DEFAULT_AI_PROVIDER,DEFAULT_AI_BASE_URL } from '../../src/config/ai';
 import { AIServiceError,type AIProvider,type ProviderRequest,type ProviderStatus,type ResponseClient,type ResponseEnvelope } from './AIProvider';
-import { aiConfig,configFingerprint,type AIConfig } from './config';
+import { aiConfig,aiRequestTimeoutMs,configFingerprint,type AIConfig } from './config';
 import { providerSchema } from './providerSchema';
 import { inspectSearchMessages,searchVerified,type SearchDiagnostics } from './SearchDiagnostics';
 import { withoutSmokeQueryText,type SearchDiagnosticOptions } from './SearchToolDiagnostics';
@@ -49,7 +49,7 @@ export class OpenAINextAnthropicProvider implements AIProvider,ResponseClient {
       throw new AIServiceError('model_unavailable','本次接入仅支持指定的 OpenAI Next 地址及 claude-sonnet-5-5，请检查服务端 AI_PROVIDER、AI_MODEL 和 AI_BASE_URL。',503);
     if(!Number.isInteger(maxContinuations)||maxContinuations<0||maxContinuations>2)throw new AIServiceError('invalid_context','请求续接上限无效。',400);
     if(!Number.isInteger(retryLimit)||retryLimit<0||retryLimit>1)throw new AIServiceError('invalid_context','重试次数配置无效。',400);
-    this.client=new Anthropic({apiKey:null,authToken:config.apiKey,baseURL:config.baseURL,defaultHeaders:{'anthropic-version':'2023-06-01'},timeout:45000,maxRetries:retryLimit,logLevel:'off',fetch:observedFetch(fetcher??globalThis.fetch,[config.apiKey])});
+    this.client=new Anthropic({apiKey:null,authToken:config.apiKey,baseURL:config.baseURL,defaultHeaders:{'anthropic-version':'2023-06-01'},timeout:aiRequestTimeoutMs(),maxRetries:retryLimit,logLevel:'off',fetch:observedFetch(fetcher??globalThis.fetch,[config.apiKey])});
   }
   getStatus(){return providerStatus(this.config);}
   create(params:ProviderRequest,options:{signal:AbortSignal}){

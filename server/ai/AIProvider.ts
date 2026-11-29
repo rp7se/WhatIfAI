@@ -13,6 +13,8 @@ export interface AIProvider {
 }
 export type ProviderStatus={configured:boolean;provider:string;model:string;baseURL:string;mode:'LIVE_AI'|'LOCAL_DEMO';providerReachable:boolean|null;availability:'local_only'|'not_verified'|'verified'|'unavailable';search:{modelCapability:'documented_protocol_only'|'verified';gatewayCapability:'not_verified'|'verified'|'unavailable';lastRequestSucceeded:boolean|null;state?:SearchState}};
 export class AIServiceError extends Error {
+  schemaIssues?:{path:string;code:string}[];
+  requestDiagnostic?:import('../../src/types/requestDiagnostic').RequestDiagnostic;
   transportDiagnostic?:import('./TransportDiagnostic').TransportDiagnostic;
   executionFailure?:import('../../src/types/intelligence').ExecutionFailureReceipt;
   cachedEvidence?:EvidenceBundle;

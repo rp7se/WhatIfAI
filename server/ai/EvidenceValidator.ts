@@ -1,3 +1,4 @@
+import {matchesCitationClause} from './CitationClause';
 import { EvidenceItemSchema,type EvidenceItem,type URLCitation } from '../../src/types/intelligence';
 import { AIServiceError } from './AIProvider';
 import { CHINA_OFFICIAL_DOMAINS,LOCAL_DOMAINS,INTERNATIONAL_DOMAINS,RESEARCH_SOURCE_DOMAINS,sourceMetadata } from './chinaEvidencePolicy';
@@ -77,7 +78,7 @@ export class EvidenceValidator{
       const hit=hits.find(h=>h.sourceId===c.sourceId),source=corpus.documents.find(d=>d.sourceId===c.sourceId);
       if(!hit||!source||evidenceAdmission(hit).status!=='VERIFIED'||ids.has(c.citationId)||c.documentId!==hit.sourceId||c.chunkId!==chunkIdentity(hit)||c.sha256!==hit.sha256||c.evidenceType!==hit.sourceType)throw new AIServiceError('invalid_output','引用的资料、片段、哈希、版本或审核状态不匹配。');
       const range=quoteRange(hit,c.quote);
-      if(!range||!(source.webProvenance?c.pageNumber===null&&source.webProvenance.articles.some(a=>range.start>=a.start&&range.end<=a.end&&a.label===c.clause):c.pageNumber!==null&&excerptPages(hit,range.start,range.end)?.includes(c.pageNumber))||c.clause!==excerptSection(source.body,range.start,range.end))throw new AIServiceError('invalid_output','引用原文、PDF页码或条款与该片段不一致。');
+      if(!range||!(source.webProvenance?c.pageNumber===null&&source.webProvenance.articles.some(a=>range.start>=a.start&&range.end<=a.end&&a.label===c.clause):c.pageNumber!==null&&excerptPages(hit,range.start,range.end)?.includes(c.pageNumber))||!matchesCitationClause(source.body,range.start,range.end,c.clause))throw new AIServiceError('invalid_output',`引用原文、PDF页码或条款与该片段不一致。来源 ${c.sourceId}，引用 ${c.citationId}，页码 ${c.pageNumber??'网页'}，条款 ${c.clause}。`);
       ids.add(c.citationId);
     }
   }

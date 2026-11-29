@@ -1,3 +1,5 @@
+import {decisionEvidenceInput} from './DecisionInput';
+import {parseDecisionJSON} from './DecisionJSON';
 import { z } from 'zod';
 import { randomUUID } from 'node:crypto';
 import { AnalysisDraftSchema,LocalAnalysisDraftSchema,DecisionDraftV2Schema,type DecisionAnalysis,type EvidenceBundle,type AnalysisProgress } from '../../src/types/intelligence';
@@ -21,7 +23,7 @@ export class DecisionSynthesisService{
     const response=await responseCall(client,{
       max_output_tokens:6500,
       instructions:DecisionSystemPrompt,
-      input:JSON.stringify({context,evidenceBundle:bundle,verifiedCitationCandidates:detailed?citationCandidates(bundle.localEvidence??[],localCorpus!):[],objective,registeredActions:DecisionActionRegistry,constraints:[...context.existingAssumptions,'中国大陆场景先审查中国资料。地方文件须匹配行政区；HSE、国际研究、政策指导及推荐性标准不是中国全国法定义务。二百人不认定大型活动条例必然适用；体育标准不直接用于普通迎新。legalStatus为unknown的文件不能称现行有效。',...(local?['本次证据仅来自本地已审核正文，不使用网页搜索。sourceId 为本次 localEvidence.sourceId；evidenceIds 使用这些 sourceId，每个被引用 sourceId 都须在 evidenceCitations 中提供 excerpt 内逐字可找到的 quote，不添加 URL 或伪造来源。','mainRisks 解释主要风险；monitoringIndicators 指明持续监测内容；chainEvents 给出尚未验证的潜在连锁事件；confidence 说明推理可信度。每个方案均解释预期作用、人员设备前提、替代方案取舍与潜在负面影响。有条件时至少给出一个可行备选；条件不足须明确说明，不得编造可行性。']:[])],unknowns:context.unknownValues}),
+      input:JSON.stringify({context,evidenceBundle:decisionEvidenceInput(bundle),verifiedCitationCandidates:detailed?citationCandidates(bundle.localEvidence??[],localCorpus!):[],objective,registeredActions:DecisionActionRegistry,constraints:[...context.existingAssumptions,'中国大陆场景先审查中国资料。地方文件须匹配行政区；HSE、国际研究、政策指导及推荐性标准不是中国全国法定义务。二百人不认定大型活动条例必然适用；体育标准不直接用于普通迎新。legalStatus为unknown的文件不能称现行有效。',...(local?['本次证据仅来自本地已审核正文，不使用网页搜索。sourceId 为本次 localEvidence.sourceId；evidenceIds 使用这些 sourceId，每个被引用 sourceId 都须在 evidenceCitations 中提供 excerpt 内逐字可找到的 quote，不添加 URL 或伪造来源。','mainRisks 解释主要风险；monitoringIndicators 指明持续监测内容；chainEvents 给出尚未验证的潜在连锁事件；confidence 说明推理可信度。每个方案均解释预期作用、人员设备前提、替代方案取舍与潜在负面影响。有条件时至少给出一个可行备选；条件不足须明确说明，不得编造可行性。']:[])],unknowns:context.unknownValues}),
       text:{format:{type:'json_schema',name:'whatif_decision_analysis',strict:true,schema:z.toJSONSchema(contract)}},
     },signal);
     const {text}=readResponse(response);
@@ -30,12 +32,15 @@ export class DecisionSynthesisService{
     let draft:z.infer<typeof AnalysisDraftSchema>,localReasoning:LocalReasoning|undefined;
     let engineering:z.infer<typeof DecisionDraftV2Schema>|undefined;
     try{
-      if(detailed){engineering=DecisionDraftV2Schema.parse(JSON.parse(text));const {mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations,decisionReasoning:_,...base}=engineering;draft=base;localReasoning={mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations};}
-      else if(local){const {mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations,...base}=LocalAnalysisDraftSchema.parse(JSON.parse(text));draft=base;localReasoning={mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations};}
-      else draft=AnalysisDraftSchema.parse(JSON.parse(text));
+      if(detailed){engineering=DecisionDraftV2Schema.parse(parseDecisionJSON(text));const {mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations,decisionReasoning:_,...base}=engineering;draft=base;localReasoning={mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations};}
+      else if(local){const {mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations,...base}=LocalAnalysisDraftSchema.parse(parseDecisionJSON(text));draft=base;localReasoning={mainRisks,monitoringIndicators,chainEvents,confidence,evidenceCitations};}
+      else draft=AnalysisDraftSchema.parse(parseDecisionJSON(text));
     }catch(error){
+      if(error instanceof AIServiceError)throw error;
       if(error instanceof z.ZodError&&error.issues.some(i=>i.path.includes('actionType')||i.path.includes('actionParameters')))throw new AIServiceError('invalid_output','模型返回不支持的动作类型或越界参数，未接受该方案。');
-      throw new AIServiceError('invalid_output',error instanceof SyntaxError?'模型返回的内容不是有效决策 JSON，未应用任何操作。':'结构化决策字段或必填信息未通过严格校验，未应用任何操作。');
+      const failure=new AIServiceError('invalid_output',error instanceof SyntaxError?'模型返回的内容不是有效决策 JSON，未应用任何操作。':'结构化决策字段或必填信息未通过严格校验，未应用任何操作。');
+      if(error instanceof z.ZodError)failure.schemaIssues=error.issues.map(issue=>({path:issue.path.join('.'),code:issue.code}));
+      throw failure;
     }
     onStep?.('options','completed');onStep?.('validation','running');
     if(engineering){evidenceValidator.detailedReferences(engineering.evidenceCitations,bundle.localEvidence??[],localCorpus!);validateDecisionReasoning(engineering,context as DecisionContext,bundle);}

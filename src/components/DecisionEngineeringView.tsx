@@ -2,11 +2,11 @@ import {useState} from 'react';
 import type {AnalysisProgress,DecisionAnalysis,AIApplyReceipt,ExecutionFailureReceipt} from '../types/intelligence';
 import {aiText as t} from '../i18n/intelligence';
 
-export function DecisionProgress({progress,localDemo=false}:{progress:AnalysisProgress|null|undefined;localDemo?:boolean}){
+export function DecisionProgress({progress,localDemo=false,modelLabel}:{progress:AnalysisProgress|null|undefined;localDemo?:boolean;modelLabel?:string}){
   if(!progress)return null;
   return <section aria-label={t.engineering.progress}><strong>{t.engineering.lifecycle[progress.state]}</strong><ol>{(Object.keys(t.engineering.steps) as AnalysisProgress['steps'][number]['step'][]).map(step=>{
     const status=progress.steps.find(s=>s.step===step)?.status;
-    return <li key={step}>{step==='claude'&&localDemo?'外部模型':t.engineering.steps[step]}：{step==='claude'&&localDemo?'本地演示未调用':step==='review'&&status==='completed'&&progress.state==='READY_FOR_REVIEW'?'已具备审核条件，尚未批准':status?t.engineering.stepStatus[status]:t.engineering.notStarted}</li>;
+    return <li key={step}>{step==='claude'&&localDemo?'外部模型':step==='claude'&&modelLabel?modelLabel:t.engineering.steps[step]}：{step==='claude'&&localDemo?'本地演示未调用':step==='review'&&status==='completed'&&progress.state==='READY_FOR_REVIEW'?'已具备审核条件，尚未批准':status?t.engineering.stepStatus[status]:t.engineering.notStarted}</li>;
   })}</ol></section>;
 }
 export function DecisionEngineeringView({analysis:a}:{analysis:DecisionAnalysis}){

@@ -30,14 +30,15 @@ export function AIIntelligencePanel({showTrigger=true,disabled=false}:{showTrigg
   const w=useWorkspace(),ai=w.intelligence,a=ai.analysis,inRouter=useInRouterContext();
   const canAnalyze=w.sim.started&&!w.sim.snapshot.halted&&!w.sim.snapshot.complete&&w.sim.snapshot.causalEvents.some(e=>e.eventType!=='WORLD_INITIALIZED');
   return <section className="ai-intelligence" aria-label="证据与决策分析">
-    <div className="ai-mode"><strong>{a?analysisModeLabel(a):t.pending}</strong>{a&&<small>{a.usage.cached?'已复用分析缓存 · ':''}{dateTime(a.generatedAt)}</small>}</div>
+    <div className="ai-mode"><strong>{a?analysisModeLabel(a):ai.busy==='analyze'?'正在分析':ai.progress?.state==='CANCELLED'?'分析已取消':ai.error?'分析失败 · '+ai.error:ai.progress?'分析已请求，等待结果':t.pending}</strong>{a&&<small>{a.usage.cached?'已复用分析缓存 · ':''}{dateTime(a.generatedAt)}</small>}</div>
     <label className="form-field"><span>{t.eventDescription}</span><textarea rows={2} maxLength={1400} placeholder={t.eventPlaceholder} value={ai.eventDescription} disabled={!!ai.busy} onChange={e=>ai.setEventDescription(e.target.value)}/></label>
     <label className="form-field"><span>{t.evidenceMode}</span><select value={ai.evidenceMode} disabled={!!ai.busy} onChange={e=>ai.setEvidenceMode(e.target.value as 'local'|'native_search')}><option value="local">{t.localKnowledgeMode}</option><option value="native_search">{t.nativeSearchMode}</option></select></label>
     <p className="muted small">{t.localBoundary}</p>
     {showTrigger&&<button className="button primary" disabled={!canAnalyze||!!ai.busy||disabled} onClick={()=>void ai.analyze(ai.providerConfigured===false)}>{ai.providerConfigured===false?'开始本地演示分析':t.analyze}</button>}
     {!canAnalyze&&<p className="muted small">{t.initial}</p>}
     {ai.busy&&<p role="status" className="ai-progress">{ai.busy==='analyze'?t.analyzing:ai.busy==='validate'?t.validating:t.applying}</p>}
-    <DecisionProgress progress={ai.progress} localDemo={a?.mode==='LOCAL_DEMO'||ai.localDemoRequested}/>
+    {ai.requestDiagnostic&&<details open><summary>本次真实请求诊断（不代表业务成功）</summary><dl>{Object.entries(ai.requestDiagnostic).map(([key,value])=><div key={key}><dt>{key}</dt><dd>{value??'未知'}</dd></div>)}</dl></details>}
+    <DecisionProgress modelLabel="GPT 分析" progress={ai.progress} localDemo={a?.mode==='LOCAL_DEMO'||ai.localDemoRequested}/>
     {ai.busy==='analyze'&&<button className="button secondary" onClick={ai.cancelAnalysis}>{t.engineering.cancel}</button>}
     {ai.error&&<div role="alert" className="ai-error"><p>{ai.error}</p><p>请求失败或过期时不会自动改用本地结果冒充实时分析。</p><button className="button secondary small-button" disabled={!!ai.busy||!canAnalyze||disabled} onClick={()=>void ai.analyze()}>{t.retry}</button></div>}
     {a?.evidenceBundle.nativeSearchState==='EMPTY_RESULTS'&&<p role="status">原生搜索为空（EMPTY_RESULTS），没有可验证搜索来源，不能视为证据验证通过。</p>}

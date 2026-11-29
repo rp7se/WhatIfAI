@@ -1,0 +1,10 @@
+import {expect,it} from 'vitest';
+import {readFileSync} from 'node:fs';
+import {z} from 'zod';
+import {parseDecisionJSON,outputContract} from '../server/ai/DecisionJSON';
+import {DecisionDraftV2Schema} from '../src/types/intelligence';
+it.each(['{"a":null}','```json\n{"a":null}\n```','```\n{"a":null}\n```'])('accepts entire JSON envelope %s',text=>expect(parseDecisionJSON(text)).toEqual({a:null}));
+it.each(['说明 {"a":1}','{"a":1} 后记','```json\n{"a":1}\n``` 后记','{"a":','```json\n{}\n```\n```json\n{}\n```'])('rejects prose or incomplete envelope %s',text=>expect(()=>parseDecisionJSON(text)).toThrow());
+it('does not repair fields or relax the authoritative schema',()=>{const v=parseDecisionJSON('```json\n{"status":"invented","extra":true}\n```');expect(v).toEqual({status:'invented',extra:true});expect(DecisionDraftV2Schema.safeParse(v).success).toBe(false);});
+it('derives prompt contract from the exact business schema',()=>{const schema=z.toJSONSchema(DecisionDraftV2Schema);expect(outputContract(schema)).toContain(JSON.stringify(schema));expect(outputContract(schema)).toContain('不使用 Markdown');});
+it('retains historical real invalid response as offline rejection',()=>{const {text}=JSON.parse(readFileSync('tests/fixtures/phase31-invalid-response.json','utf8'));expect(DecisionDraftV2Schema.safeParse(parseDecisionJSON(text)).success).toBe(false);});

@@ -1,3 +1,4 @@
+import {productionGPTClient} from './ai/OpenAICompatibleProvider';
 import express from "express";
 import { aiConfig } from './ai/config';
 import path from "node:path";
@@ -13,7 +14,7 @@ import {DecisionIntelligenceService} from './ai/DecisionIntelligenceService';
 import {handanKnowledge} from './ai/handanKnowledge';
 export const app = express();
 app.disable("x-powered-by");
-app.use('/api/ai',express.json({limit:'2mb'}),createAIRouter(new DecisionIntelligenceService(undefined,{localKnowledge:handanKnowledge()})));
+app.use('/api/ai',express.json({limit:'2mb'}),createAIRouter(new DecisionIntelligenceService(productionGPTClient,{localKnowledge:handanKnowledge()})));
 app.use(express.json({ limit: "64kb" }));
 app.get("/api/health", (_req, res) =>
   res.json({
@@ -48,7 +49,7 @@ app.post("/api/analyze", async (req, res) => {
     base.notice =
       sources.notice +
       analysisMessages.demo.slice(analysisMessages.demo.indexOf("。") + 1);
-    const result = await enhanceWithOpenAI(input.data, base);
+    const result = await enhanceWithOpenAI(input.data, base,productionGPTClient);
     res.json(result);
   } catch {
     res.status(503).json({

@@ -1,0 +1,3548 @@
+{
+  "input": {
+    "context": {
+      "jurisdiction": "CN",
+      "country": "China",
+      "displayName": "中国大陆",
+      "region": {
+        "code": "CN-13-04",
+        "name": "河北省邯郸市",
+        "level": "city"
+      },
+      "eventType": "campus_welcome",
+      "scenarioId": "campus",
+      "snapshotVersion": "bfaac61cab313bb14fc27616ca5728e83a301a16107579635e7faa4713567381",
+      "simulationTime": 42,
+      "randomSeed": 314159,
+      "userEventDescription": "",
+      "currentEvent": {
+        "eventId": "cause-6",
+        "eventType": "CATERING_DELAY",
+        "occurredAt": 40,
+        "affectedEntities": [
+          "catering"
+        ],
+        "affectedZones": [
+          "Catering"
+        ],
+        "causedBy": []
+      },
+      "activeEvents": [
+        {
+          "eventId": "cause-2",
+          "eventType": "ENTRANCE_BOTTLENECK",
+          "occurredAt": 17,
+          "affectedEntities": [
+            "P010",
+            "P042",
+            "P056",
+            "P086",
+            "P098",
+            "P105",
+            "P121",
+            "P155",
+            "P159",
+            "P186"
+          ],
+          "affectedZones": [
+            "Outdoor",
+            "Check-in"
+          ],
+          "causedBy": []
+        },
+        {
+          "eventId": "cause-3",
+          "eventType": "RAIN_START",
+          "occurredAt": 25,
+          "affectedEntities": [],
+          "affectedZones": [
+            "Outdoor"
+          ],
+          "causedBy": []
+        },
+        {
+          "eventId": "cause-4",
+          "eventType": "OUTDOOR_CHECKIN_CLOSED",
+          "occurredAt": 25,
+          "affectedEntities": [
+            "outdoor"
+          ],
+          "affectedZones": [
+            "Outdoor"
+          ],
+          "causedBy": [
+            "cause-3"
+          ]
+        },
+        {
+          "eventId": "cause-5",
+          "eventType": "ARRIVAL_REDIRECTED",
+          "occurredAt": 25,
+          "affectedEntities": [
+            "P007",
+            "P060",
+            "P134",
+            "P165",
+            "P032",
+            "P017",
+            "P113",
+            "P020",
+            "P096",
+            "P033",
+            "P082",
+            "P051",
+            "P018",
+            "P035",
+            "P076",
+            "P083",
+            "P021",
+            "P147",
+            "P152",
+            "P108",
+            "P178",
+            "P157",
+            "P004",
+            "P116",
+            "P045",
+            "P166"
+          ],
+          "affectedZones": [
+            "Outdoor",
+            "Check-in"
+          ],
+          "causedBy": [
+            "cause-4"
+          ]
+        },
+        {
+          "eventId": "cause-6",
+          "eventType": "CATERING_DELAY",
+          "occurredAt": 40,
+          "affectedEntities": [
+            "catering"
+          ],
+          "affectedZones": [
+            "Catering"
+          ],
+          "causedBy": []
+        }
+      ],
+      "totalParticipants": 200,
+      "arrivedParticipants": 93,
+      "waitingParticipants": 25,
+      "completedParticipants": 1,
+      "totalStaff": 10,
+      "metricUnits": {
+        "averageWait": "seconds",
+        "scheduleDelay": "seconds",
+        "simulationTime": "seconds",
+        "zoneOccupancyRate": "percent",
+        "zoneArea": "model_square_meters"
+      },
+      "availableStaff": 3,
+      "assignedStaff": [
+        {
+          "agentId": "S1",
+          "station": "control",
+          "position": {
+            "x": 30,
+            "y": 3
+          },
+          "destination": {
+            "x": 30,
+            "y": 3
+          },
+          "qualified": false
+        },
+        {
+          "agentId": "S2",
+          "station": "security",
+          "position": {
+            "x": 16,
+            "y": 17
+          },
+          "destination": {
+            "x": 16,
+            "y": 17
+          },
+          "qualified": false
+        },
+        {
+          "agentId": "S3",
+          "station": "security",
+          "position": {
+            "x": 16,
+            "y": 18
+          },
+          "destination": {
+            "x": 16,
+            "y": 18
+          },
+          "qualified": false
+        },
+        {
+          "agentId": "S4",
+          "station": "indoor",
+          "position": {
+            "x": 22,
+            "y": 12
+          },
+          "destination": {
+            "x": 22,
+            "y": 12
+          },
+          "qualified": true
+        },
+        {
+          "agentId": "S5",
+          "station": "indoor",
+          "position": {
+            "x": 21,
+            "y": 12
+          },
+          "destination": {
+            "x": 21,
+            "y": 12
+          },
+          "qualified": true
+        },
+        {
+          "agentId": "S6",
+          "station": "outdoor",
+          "position": {
+            "x": 8,
+            "y": 11
+          },
+          "destination": {
+            "x": 8,
+            "y": 11
+          },
+          "qualified": true
+        },
+        {
+          "agentId": "S7",
+          "station": "outdoor",
+          "position": {
+            "x": 7,
+            "y": 11
+          },
+          "destination": {
+            "x": 7,
+            "y": 11
+          },
+          "qualified": true
+        },
+        {
+          "agentId": "S8",
+          "station": "hall",
+          "position": {
+            "x": 31,
+            "y": 8
+          },
+          "destination": {
+            "x": 31,
+            "y": 8
+          },
+          "qualified": true
+        },
+        {
+          "agentId": "S9",
+          "station": "hall",
+          "position": {
+            "x": 31,
+            "y": 9
+          },
+          "destination": {
+            "x": 31,
+            "y": 9
+          },
+          "qualified": true
+        },
+        {
+          "agentId": "S10",
+          "station": "spare",
+          "position": {
+            "x": 30,
+            "y": 4
+          },
+          "destination": {
+            "x": 30,
+            "y": 4
+          },
+          "qualified": true
+        }
+      ],
+      "staffPositions": [
+        {
+          "id": "S1",
+          "role": "manager",
+          "position": {
+            "x": 30,
+            "y": 3
+          },
+          "state": "station",
+          "station": "control",
+          "qualifiedForCheckIn": false,
+          "destination": {
+            "x": 30,
+            "y": 3
+          }
+        },
+        {
+          "id": "S2",
+          "role": "security",
+          "position": {
+            "x": 16,
+            "y": 17
+          },
+          "state": "station",
+          "station": "security",
+          "qualifiedForCheckIn": false,
+          "destination": {
+            "x": 16,
+            "y": 17
+          }
+        },
+        {
+          "id": "S3",
+          "role": "security",
+          "position": {
+            "x": 16,
+            "y": 18
+          },
+          "state": "station",
+          "station": "security",
+          "qualifiedForCheckIn": false,
+          "destination": {
+            "x": 16,
+            "y": 18
+          }
+        },
+        {
+          "id": "S4",
+          "role": "staff",
+          "position": {
+            "x": 22,
+            "y": 12
+          },
+          "state": "station",
+          "station": "indoor",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 22,
+            "y": 12
+          }
+        },
+        {
+          "id": "S5",
+          "role": "staff",
+          "position": {
+            "x": 21,
+            "y": 12
+          },
+          "state": "station",
+          "station": "indoor",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 21,
+            "y": 12
+          }
+        },
+        {
+          "id": "S6",
+          "role": "staff",
+          "position": {
+            "x": 8,
+            "y": 11
+          },
+          "state": "station",
+          "station": "outdoor",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 8,
+            "y": 11
+          }
+        },
+        {
+          "id": "S7",
+          "role": "staff",
+          "position": {
+            "x": 7,
+            "y": 11
+          },
+          "state": "station",
+          "station": "outdoor",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 7,
+            "y": 11
+          }
+        },
+        {
+          "id": "S8",
+          "role": "staff",
+          "position": {
+            "x": 31,
+            "y": 8
+          },
+          "state": "station",
+          "station": "hall",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 31,
+            "y": 8
+          }
+        },
+        {
+          "id": "S9",
+          "role": "staff",
+          "position": {
+            "x": 31,
+            "y": 9
+          },
+          "state": "station",
+          "station": "hall",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 31,
+            "y": 9
+          }
+        },
+        {
+          "id": "S10",
+          "role": "staff",
+          "position": {
+            "x": 30,
+            "y": 4
+          },
+          "state": "station",
+          "station": "spare",
+          "qualifiedForCheckIn": true,
+          "destination": {
+            "x": 30,
+            "y": 4
+          }
+        }
+      ],
+      "resources": {
+        "budget": 10000,
+        "reserveSpaceAvailable": true,
+        "reserveEquipmentAvailable": true
+      },
+      "zones": [
+        {
+          "id": "Outdoor",
+          "label": "室外等候区",
+          "areaSquareMeters": 417,
+          "capacity": null,
+          "reserved": false
+        },
+        {
+          "id": "Check-in",
+          "label": "室内签到区",
+          "areaSquareMeters": 298,
+          "capacity": null,
+          "reserved": false
+        },
+        {
+          "id": "Main hall",
+          "label": "主会场",
+          "areaSquareMeters": 415,
+          "capacity": null,
+          "reserved": false
+        },
+        {
+          "id": "Catering",
+          "label": "餐饮区",
+          "areaSquareMeters": 56,
+          "capacity": null,
+          "reserved": false
+        },
+        {
+          "id": "Emergency access",
+          "label": "应急通道",
+          "areaSquareMeters": 126,
+          "capacity": null,
+          "reserved": true
+        }
+      ],
+      "zoneOccupancy": {
+        "Outdoor": 66,
+        "Check-in": 33,
+        "Main hall": 4,
+        "Catering": 0,
+        "Emergency access": 0
+      },
+      "checkInStations": [
+        {
+          "id": "indoor",
+          "position": {
+            "x": 22,
+            "y": 14
+          },
+          "staffPosition": {
+            "x": 21,
+            "y": 12
+          },
+          "enabled": true,
+          "ready": true,
+          "equipmentAvailable": true,
+          "serviceSeconds": 12,
+          "queue": [
+            "P155",
+            "P056",
+            "P054",
+            "P111",
+            "P159",
+            "P010",
+            "P186",
+            "P105",
+            "P164",
+            "P049",
+            "P124",
+            "P040",
+            "P042",
+            "P098",
+            "P121",
+            "P198",
+            "P080",
+            "P127",
+            "P086",
+            "P149",
+            "P077",
+            "P119",
+            "P099",
+            "P112",
+            "P016",
+            "P071",
+            "P007",
+            "P060",
+            "P134",
+            "P165",
+            "P032",
+            "P017",
+            "P113",
+            "P020",
+            "P096",
+            "P033",
+            "P082",
+            "P051",
+            "P018",
+            "P035",
+            "P076",
+            "P083",
+            "P021",
+            "P147",
+            "P152",
+            "P108",
+            "P178",
+            "P157",
+            "P004",
+            "P116",
+            "P045",
+            "P166",
+            "P005",
+            "P093",
+            "P150",
+            "P068",
+            "P079",
+            "P158",
+            "P190",
+            "P030",
+            "P110",
+            "P014",
+            "P136",
+            "P074",
+            "P031",
+            "P070",
+            "P034",
+            "P089",
+            "P081",
+            "P140",
+            "P133",
+            "P200",
+            "P050",
+            "P106",
+            "P120",
+            "P097",
+            "P122",
+            "P073",
+            "P115",
+            "P195",
+            "P011",
+            "P069",
+            "P126",
+            "P170",
+            "P102",
+            "P015",
+            "P046",
+            "P160",
+            "P066",
+            "P146",
+            "P175",
+            "P179"
+          ],
+          "servingAgent": "P155",
+          "progress": 6
+        },
+        {
+          "id": "outdoor",
+          "position": {
+            "x": 8,
+            "y": 13
+          },
+          "staffPosition": {
+            "x": 7,
+            "y": 11
+          },
+          "enabled": false,
+          "ready": true,
+          "equipmentAvailable": true,
+          "serviceSeconds": 12,
+          "queue": [],
+          "servingAgent": null,
+          "progress": 0
+        },
+        {
+          "id": "extra",
+          "position": {
+            "x": 27,
+            "y": 14
+          },
+          "staffPosition": {
+            "x": 26,
+            "y": 12
+          },
+          "enabled": false,
+          "ready": false,
+          "equipmentAvailable": true,
+          "serviceSeconds": 12,
+          "queue": [],
+          "servingAgent": null,
+          "progress": 0
+        }
+      ],
+      "queueMetrics": {
+        "waiting": 25,
+        "awaitingCheckIn": 92,
+        "movingToQueue": 66,
+        "inService": 1,
+        "averageWait": 0,
+        "maxQueue": 25
+      },
+      "entranceStatus": [
+        {
+          "id": "main-entry",
+          "cells": [
+            {
+              "x": 15,
+              "y": 16
+            },
+            {
+              "x": 15,
+              "y": 17
+            },
+            {
+              "x": 15,
+              "y": 18
+            },
+            {
+              "x": 15,
+              "y": 19
+            },
+            {
+              "x": 15,
+              "y": 20
+            },
+            {
+              "x": 15,
+              "y": 21
+            }
+          ],
+          "widthMeters": 6,
+          "passableCells": 6
+        }
+      ],
+      "exitStatus": [
+        {
+          "id": "emergency-exit",
+          "position": {
+            "x": 46,
+            "y": 28
+          },
+          "reserved": true,
+          "passable": false
+        }
+      ],
+      "obstacles": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 6,
+          "y": 0
+        },
+        {
+          "x": 7,
+          "y": 0
+        },
+        {
+          "x": 8,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 10,
+          "y": 0
+        },
+        {
+          "x": 11,
+          "y": 0
+        },
+        {
+          "x": 12,
+          "y": 0
+        },
+        {
+          "x": 13,
+          "y": 0
+        },
+        {
+          "x": 14,
+          "y": 0
+        },
+        {
+          "x": 15,
+          "y": 0
+        },
+        {
+          "x": 16,
+          "y": 0
+        },
+        {
+          "x": 17,
+          "y": 0
+        },
+        {
+          "x": 18,
+          "y": 0
+        },
+        {
+          "x": 19,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 0
+        },
+        {
+          "x": 21,
+          "y": 0
+        },
+        {
+          "x": 22,
+          "y": 0
+        },
+        {
+          "x": 23,
+          "y": 0
+        },
+        {
+          "x": 24,
+          "y": 0
+        },
+        {
+          "x": 25,
+          "y": 0
+        },
+        {
+          "x": 26,
+          "y": 0
+        },
+        {
+          "x": 27,
+          "y": 0
+        },
+        {
+          "x": 28,
+          "y": 0
+        },
+        {
+          "x": 29,
+          "y": 0
+        },
+        {
+          "x": 30,
+          "y": 0
+        },
+        {
+          "x": 31,
+          "y": 0
+        },
+        {
+          "x": 32,
+          "y": 0
+        },
+        {
+          "x": 33,
+          "y": 0
+        },
+        {
+          "x": 34,
+          "y": 0
+        },
+        {
+          "x": 35,
+          "y": 0
+        },
+        {
+          "x": 36,
+          "y": 0
+        },
+        {
+          "x": 37,
+          "y": 0
+        },
+        {
+          "x": 38,
+          "y": 0
+        },
+        {
+          "x": 39,
+          "y": 0
+        },
+        {
+          "x": 40,
+          "y": 0
+        },
+        {
+          "x": 41,
+          "y": 0
+        },
+        {
+          "x": 42,
+          "y": 0
+        },
+        {
+          "x": 43,
+          "y": 0
+        },
+        {
+          "x": 44,
+          "y": 0
+        },
+        {
+          "x": 45,
+          "y": 0
+        },
+        {
+          "x": 46,
+          "y": 0
+        },
+        {
+          "x": 47,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 15,
+          "y": 1
+        },
+        {
+          "x": 47,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 2
+        },
+        {
+          "x": 47,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 15,
+          "y": 3
+        },
+        {
+          "x": 47,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 4
+        },
+        {
+          "x": 15,
+          "y": 4
+        },
+        {
+          "x": 18,
+          "y": 4
+        },
+        {
+          "x": 19,
+          "y": 4
+        },
+        {
+          "x": 20,
+          "y": 4
+        },
+        {
+          "x": 21,
+          "y": 4
+        },
+        {
+          "x": 22,
+          "y": 4
+        },
+        {
+          "x": 23,
+          "y": 4
+        },
+        {
+          "x": 24,
+          "y": 4
+        },
+        {
+          "x": 25,
+          "y": 4
+        },
+        {
+          "x": 26,
+          "y": 4
+        },
+        {
+          "x": 27,
+          "y": 4
+        },
+        {
+          "x": 47,
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 15,
+          "y": 5
+        },
+        {
+          "x": 34,
+          "y": 5
+        },
+        {
+          "x": 35,
+          "y": 5
+        },
+        {
+          "x": 36,
+          "y": 5
+        },
+        {
+          "x": 37,
+          "y": 5
+        },
+        {
+          "x": 38,
+          "y": 5
+        },
+        {
+          "x": 39,
+          "y": 5
+        },
+        {
+          "x": 40,
+          "y": 5
+        },
+        {
+          "x": 41,
+          "y": 5
+        },
+        {
+          "x": 42,
+          "y": 5
+        },
+        {
+          "x": 43,
+          "y": 5
+        },
+        {
+          "x": 44,
+          "y": 5
+        },
+        {
+          "x": 47,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 15,
+          "y": 6
+        },
+        {
+          "x": 47,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 15,
+          "y": 7
+        },
+        {
+          "x": 47,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 8
+        },
+        {
+          "x": 15,
+          "y": 8
+        },
+        {
+          "x": 47,
+          "y": 8
+        },
+        {
+          "x": 0,
+          "y": 9
+        },
+        {
+          "x": 15,
+          "y": 9
+        },
+        {
+          "x": 33,
+          "y": 9
+        },
+        {
+          "x": 37,
+          "y": 9
+        },
+        {
+          "x": 41,
+          "y": 9
+        },
+        {
+          "x": 45,
+          "y": 9
+        },
+        {
+          "x": 47,
+          "y": 9
+        },
+        {
+          "x": 0,
+          "y": 10
+        },
+        {
+          "x": 15,
+          "y": 10
+        },
+        {
+          "x": 47,
+          "y": 10
+        },
+        {
+          "x": 0,
+          "y": 11
+        },
+        {
+          "x": 15,
+          "y": 11
+        },
+        {
+          "x": 47,
+          "y": 11
+        },
+        {
+          "x": 0,
+          "y": 12
+        },
+        {
+          "x": 7,
+          "y": 12
+        },
+        {
+          "x": 8,
+          "y": 12
+        },
+        {
+          "x": 9,
+          "y": 12
+        },
+        {
+          "x": 15,
+          "y": 12
+        },
+        {
+          "x": 33,
+          "y": 12
+        },
+        {
+          "x": 37,
+          "y": 12
+        },
+        {
+          "x": 41,
+          "y": 12
+        },
+        {
+          "x": 45,
+          "y": 12
+        },
+        {
+          "x": 47,
+          "y": 12
+        },
+        {
+          "x": 0,
+          "y": 13
+        },
+        {
+          "x": 15,
+          "y": 13
+        },
+        {
+          "x": 21,
+          "y": 13
+        },
+        {
+          "x": 22,
+          "y": 13
+        },
+        {
+          "x": 23,
+          "y": 13
+        },
+        {
+          "x": 26,
+          "y": 13
+        },
+        {
+          "x": 27,
+          "y": 13
+        },
+        {
+          "x": 28,
+          "y": 13
+        },
+        {
+          "x": 47,
+          "y": 13
+        },
+        {
+          "x": 0,
+          "y": 14
+        },
+        {
+          "x": 15,
+          "y": 14
+        },
+        {
+          "x": 47,
+          "y": 14
+        },
+        {
+          "x": 0,
+          "y": 15
+        },
+        {
+          "x": 15,
+          "y": 15
+        },
+        {
+          "x": 33,
+          "y": 15
+        },
+        {
+          "x": 37,
+          "y": 15
+        },
+        {
+          "x": 41,
+          "y": 15
+        },
+        {
+          "x": 45,
+          "y": 15
+        },
+        {
+          "x": 47,
+          "y": 15
+        },
+        {
+          "x": 0,
+          "y": 16
+        },
+        {
+          "x": 47,
+          "y": 16
+        },
+        {
+          "x": 0,
+          "y": 17
+        },
+        {
+          "x": 47,
+          "y": 17
+        },
+        {
+          "x": 0,
+          "y": 18
+        },
+        {
+          "x": 33,
+          "y": 18
+        },
+        {
+          "x": 37,
+          "y": 18
+        },
+        {
+          "x": 41,
+          "y": 18
+        },
+        {
+          "x": 45,
+          "y": 18
+        },
+        {
+          "x": 47,
+          "y": 18
+        },
+        {
+          "x": 0,
+          "y": 19
+        },
+        {
+          "x": 47,
+          "y": 19
+        },
+        {
+          "x": 0,
+          "y": 20
+        },
+        {
+          "x": 47,
+          "y": 20
+        },
+        {
+          "x": 0,
+          "y": 21
+        },
+        {
+          "x": 47,
+          "y": 21
+        },
+        {
+          "x": 0,
+          "y": 22
+        },
+        {
+          "x": 15,
+          "y": 22
+        },
+        {
+          "x": 47,
+          "y": 22
+        },
+        {
+          "x": 0,
+          "y": 23
+        },
+        {
+          "x": 15,
+          "y": 23
+        },
+        {
+          "x": 47,
+          "y": 23
+        },
+        {
+          "x": 0,
+          "y": 24
+        },
+        {
+          "x": 15,
+          "y": 24
+        },
+        {
+          "x": 47,
+          "y": 24
+        },
+        {
+          "x": 0,
+          "y": 25
+        },
+        {
+          "x": 15,
+          "y": 25
+        },
+        {
+          "x": 47,
+          "y": 25
+        },
+        {
+          "x": 0,
+          "y": 26
+        },
+        {
+          "x": 15,
+          "y": 26
+        },
+        {
+          "x": 47,
+          "y": 26
+        },
+        {
+          "x": 0,
+          "y": 27
+        },
+        {
+          "x": 15,
+          "y": 27
+        },
+        {
+          "x": 16,
+          "y": 27
+        },
+        {
+          "x": 17,
+          "y": 27
+        },
+        {
+          "x": 18,
+          "y": 27
+        },
+        {
+          "x": 19,
+          "y": 27
+        },
+        {
+          "x": 20,
+          "y": 27
+        },
+        {
+          "x": 21,
+          "y": 27
+        },
+        {
+          "x": 22,
+          "y": 27
+        },
+        {
+          "x": 23,
+          "y": 27
+        },
+        {
+          "x": 24,
+          "y": 27
+        },
+        {
+          "x": 25,
+          "y": 27
+        },
+        {
+          "x": 26,
+          "y": 27
+        },
+        {
+          "x": 27,
+          "y": 27
+        },
+        {
+          "x": 28,
+          "y": 27
+        },
+        {
+          "x": 29,
+          "y": 27
+        },
+        {
+          "x": 30,
+          "y": 27
+        },
+        {
+          "x": 31,
+          "y": 27
+        },
+        {
+          "x": 32,
+          "y": 27
+        },
+        {
+          "x": 33,
+          "y": 27
+        },
+        {
+          "x": 34,
+          "y": 27
+        },
+        {
+          "x": 35,
+          "y": 27
+        },
+        {
+          "x": 36,
+          "y": 27
+        },
+        {
+          "x": 37,
+          "y": 27
+        },
+        {
+          "x": 38,
+          "y": 27
+        },
+        {
+          "x": 39,
+          "y": 27
+        },
+        {
+          "x": 40,
+          "y": 27
+        },
+        {
+          "x": 41,
+          "y": 27
+        },
+        {
+          "x": 42,
+          "y": 27
+        },
+        {
+          "x": 43,
+          "y": 27
+        },
+        {
+          "x": 44,
+          "y": 27
+        },
+        {
+          "x": 45,
+          "y": 27
+        },
+        {
+          "x": 46,
+          "y": 27
+        },
+        {
+          "x": 47,
+          "y": 27
+        },
+        {
+          "x": 0,
+          "y": 28
+        },
+        {
+          "x": 15,
+          "y": 28
+        },
+        {
+          "x": 16,
+          "y": 28
+        },
+        {
+          "x": 17,
+          "y": 28
+        },
+        {
+          "x": 18,
+          "y": 28
+        },
+        {
+          "x": 19,
+          "y": 28
+        },
+        {
+          "x": 20,
+          "y": 28
+        },
+        {
+          "x": 21,
+          "y": 28
+        },
+        {
+          "x": 22,
+          "y": 28
+        },
+        {
+          "x": 23,
+          "y": 28
+        },
+        {
+          "x": 24,
+          "y": 28
+        },
+        {
+          "x": 25,
+          "y": 28
+        },
+        {
+          "x": 26,
+          "y": 28
+        },
+        {
+          "x": 27,
+          "y": 28
+        },
+        {
+          "x": 28,
+          "y": 28
+        },
+        {
+          "x": 29,
+          "y": 28
+        },
+        {
+          "x": 30,
+          "y": 28
+        },
+        {
+          "x": 31,
+          "y": 28
+        },
+        {
+          "x": 32,
+          "y": 28
+        },
+        {
+          "x": 33,
+          "y": 28
+        },
+        {
+          "x": 34,
+          "y": 28
+        },
+        {
+          "x": 35,
+          "y": 28
+        },
+        {
+          "x": 36,
+          "y": 28
+        },
+        {
+          "x": 37,
+          "y": 28
+        },
+        {
+          "x": 38,
+          "y": 28
+        },
+        {
+          "x": 39,
+          "y": 28
+        },
+        {
+          "x": 40,
+          "y": 28
+        },
+        {
+          "x": 41,
+          "y": 28
+        },
+        {
+          "x": 42,
+          "y": 28
+        },
+        {
+          "x": 43,
+          "y": 28
+        },
+        {
+          "x": 44,
+          "y": 28
+        },
+        {
+          "x": 45,
+          "y": 28
+        },
+        {
+          "x": 46,
+          "y": 28
+        },
+        {
+          "x": 47,
+          "y": 28
+        },
+        {
+          "x": 0,
+          "y": 29
+        },
+        {
+          "x": 15,
+          "y": 29
+        },
+        {
+          "x": 16,
+          "y": 29
+        },
+        {
+          "x": 17,
+          "y": 29
+        },
+        {
+          "x": 18,
+          "y": 29
+        },
+        {
+          "x": 19,
+          "y": 29
+        },
+        {
+          "x": 20,
+          "y": 29
+        },
+        {
+          "x": 21,
+          "y": 29
+        },
+        {
+          "x": 22,
+          "y": 29
+        },
+        {
+          "x": 23,
+          "y": 29
+        },
+        {
+          "x": 24,
+          "y": 29
+        },
+        {
+          "x": 25,
+          "y": 29
+        },
+        {
+          "x": 26,
+          "y": 29
+        },
+        {
+          "x": 27,
+          "y": 29
+        },
+        {
+          "x": 28,
+          "y": 29
+        },
+        {
+          "x": 29,
+          "y": 29
+        },
+        {
+          "x": 30,
+          "y": 29
+        },
+        {
+          "x": 31,
+          "y": 29
+        },
+        {
+          "x": 32,
+          "y": 29
+        },
+        {
+          "x": 33,
+          "y": 29
+        },
+        {
+          "x": 34,
+          "y": 29
+        },
+        {
+          "x": 35,
+          "y": 29
+        },
+        {
+          "x": 36,
+          "y": 29
+        },
+        {
+          "x": 37,
+          "y": 29
+        },
+        {
+          "x": 38,
+          "y": 29
+        },
+        {
+          "x": 39,
+          "y": 29
+        },
+        {
+          "x": 40,
+          "y": 29
+        },
+        {
+          "x": 41,
+          "y": 29
+        },
+        {
+          "x": 42,
+          "y": 29
+        },
+        {
+          "x": 43,
+          "y": 29
+        },
+        {
+          "x": 44,
+          "y": 29
+        },
+        {
+          "x": 45,
+          "y": 29
+        },
+        {
+          "x": 46,
+          "y": 29
+        },
+        {
+          "x": 47,
+          "y": 29
+        },
+        {
+          "x": 0,
+          "y": 30
+        },
+        {
+          "x": 15,
+          "y": 30
+        },
+        {
+          "x": 16,
+          "y": 30
+        },
+        {
+          "x": 17,
+          "y": 30
+        },
+        {
+          "x": 18,
+          "y": 30
+        },
+        {
+          "x": 19,
+          "y": 30
+        },
+        {
+          "x": 20,
+          "y": 30
+        },
+        {
+          "x": 21,
+          "y": 30
+        },
+        {
+          "x": 22,
+          "y": 30
+        },
+        {
+          "x": 23,
+          "y": 30
+        },
+        {
+          "x": 24,
+          "y": 30
+        },
+        {
+          "x": 25,
+          "y": 30
+        },
+        {
+          "x": 26,
+          "y": 30
+        },
+        {
+          "x": 27,
+          "y": 30
+        },
+        {
+          "x": 28,
+          "y": 30
+        },
+        {
+          "x": 29,
+          "y": 30
+        },
+        {
+          "x": 30,
+          "y": 30
+        },
+        {
+          "x": 31,
+          "y": 30
+        },
+        {
+          "x": 32,
+          "y": 30
+        },
+        {
+          "x": 33,
+          "y": 30
+        },
+        {
+          "x": 34,
+          "y": 30
+        },
+        {
+          "x": 35,
+          "y": 30
+        },
+        {
+          "x": 36,
+          "y": 30
+        },
+        {
+          "x": 37,
+          "y": 30
+        },
+        {
+          "x": 38,
+          "y": 30
+        },
+        {
+          "x": 39,
+          "y": 30
+        },
+        {
+          "x": 40,
+          "y": 30
+        },
+        {
+          "x": 41,
+          "y": 30
+        },
+        {
+          "x": 42,
+          "y": 30
+        },
+        {
+          "x": 43,
+          "y": 30
+        },
+        {
+          "x": 44,
+          "y": 30
+        },
+        {
+          "x": 45,
+          "y": 30
+        },
+        {
+          "x": 46,
+          "y": 30
+        },
+        {
+          "x": 47,
+          "y": 30
+        },
+        {
+          "x": 0,
+          "y": 31
+        },
+        {
+          "x": 1,
+          "y": 31
+        },
+        {
+          "x": 2,
+          "y": 31
+        },
+        {
+          "x": 3,
+          "y": 31
+        },
+        {
+          "x": 4,
+          "y": 31
+        },
+        {
+          "x": 5,
+          "y": 31
+        },
+        {
+          "x": 6,
+          "y": 31
+        },
+        {
+          "x": 7,
+          "y": 31
+        },
+        {
+          "x": 8,
+          "y": 31
+        },
+        {
+          "x": 9,
+          "y": 31
+        },
+        {
+          "x": 10,
+          "y": 31
+        },
+        {
+          "x": 11,
+          "y": 31
+        },
+        {
+          "x": 12,
+          "y": 31
+        },
+        {
+          "x": 13,
+          "y": 31
+        },
+        {
+          "x": 14,
+          "y": 31
+        },
+        {
+          "x": 15,
+          "y": 31
+        },
+        {
+          "x": 16,
+          "y": 31
+        },
+        {
+          "x": 17,
+          "y": 31
+        },
+        {
+          "x": 18,
+          "y": 31
+        },
+        {
+          "x": 19,
+          "y": 31
+        },
+        {
+          "x": 20,
+          "y": 31
+        },
+        {
+          "x": 21,
+          "y": 31
+        },
+        {
+          "x": 22,
+          "y": 31
+        },
+        {
+          "x": 23,
+          "y": 31
+        },
+        {
+          "x": 24,
+          "y": 31
+        },
+        {
+          "x": 25,
+          "y": 31
+        },
+        {
+          "x": 26,
+          "y": 31
+        },
+        {
+          "x": 27,
+          "y": 31
+        },
+        {
+          "x": 28,
+          "y": 31
+        },
+        {
+          "x": 29,
+          "y": 31
+        },
+        {
+          "x": 30,
+          "y": 31
+        },
+        {
+          "x": 31,
+          "y": 31
+        },
+        {
+          "x": 32,
+          "y": 31
+        },
+        {
+          "x": 33,
+          "y": 31
+        },
+        {
+          "x": 34,
+          "y": 31
+        },
+        {
+          "x": 35,
+          "y": 31
+        },
+        {
+          "x": 36,
+          "y": 31
+        },
+        {
+          "x": 37,
+          "y": 31
+        },
+        {
+          "x": 38,
+          "y": 31
+        },
+        {
+          "x": 39,
+          "y": 31
+        },
+        {
+          "x": 40,
+          "y": 31
+        },
+        {
+          "x": 41,
+          "y": 31
+        },
+        {
+          "x": 42,
+          "y": 31
+        },
+        {
+          "x": 43,
+          "y": 31
+        },
+        {
+          "x": 44,
+          "y": 31
+        },
+        {
+          "x": 45,
+          "y": 31
+        },
+        {
+          "x": 46,
+          "y": 31
+        },
+        {
+          "x": 47,
+          "y": 31
+        }
+      ],
+      "closedZones": null,
+      "closedServiceStations": [
+        "outdoor",
+        "extra"
+      ],
+      "currentDecisionState": {
+        "decisions": [],
+        "actions": []
+      },
+      "existingAssumptions": [
+        "固定网格用于简化演练，每格按一平方米建模，非实地测绘。",
+        "资格及设备可用性来自当前场景配置，实际活动需要现场复核。",
+        "室外签到服务关闭不等于整个室外区域禁止通行。"
+      ],
+      "unknownValues": [
+        {
+          "field": "localJurisdiction",
+          "label": "省市及地方规定",
+          "value": null,
+          "reason": "已指定河北省邯郸市，地方文件仍须逐项核实现行效力和适用范围。"
+        },
+        {
+          "field": "verifiedVenueCapacity",
+          "label": "认证场地容量",
+          "value": null,
+          "reason": "没有经过安全认证的实际场地容量。"
+        },
+        {
+          "field": "weatherForecast",
+          "label": "实时天气预报",
+          "value": null,
+          "reason": "天气来自本地演练脚本，不是实时预报。"
+        },
+        {
+          "field": "closedZones",
+          "label": "整个区域关闭状态",
+          "value": null,
+          "reason": "引擎提供服务点开闭状态，未建模整个区域关闭。"
+        }
+      ],
+      "observedFacts": [
+        "模拟时间为 42 秒；参与者 200 名，已到场 93 名，已签到 1 名。",
+        "当前实际排队 25 人，工作人员 10 名。",
+        "室外签到已关闭；平均等待时间0 秒。",
+        "当前事件：餐饮供应延迟。"
+      ],
+      "schemaVersion": 2,
+      "simulationId": "26247649-23d7-42b7-98ca-b2ceb97b82b0",
+      "snapshotTimestamp": "2026-11-29T21:28:10.826Z",
+      "eventId": "cause-6",
+      "evidenceVersion": "dffff833f454f5522e5ec8c803db862668f1e7cf7a84c1b7724300e930798c08",
+      "playback": {
+        "paused": true,
+        "source": "client_control"
+      },
+      "people": {
+        "total": 200,
+        "arrived": 93,
+        "notArrived": 107,
+        "checkedIn": 1,
+        "notCheckedIn": 199,
+        "arrivedNotCheckedIn": 92,
+        "queued": 25,
+        "moving": 67,
+        "departed": "unavailable",
+        "staff": 10,
+        "totalAgents": 210
+      },
+      "areaStates": [
+        {
+          "id": "Outdoor",
+          "name": "室外等候区",
+          "type": "unavailable",
+          "population": 66,
+          "participantPopulation": 64,
+          "capacity": "unavailable",
+          "remainingCapacity": "unavailable",
+          "open": "unavailable",
+          "restrictions": "整体区域开闭未建模；服务点开闭另列",
+          "emergencyArea": false,
+          "capacityKind": "simulation_model_only"
+        },
+        {
+          "id": "Check-in",
+          "name": "室内签到区",
+          "type": "unavailable",
+          "population": 33,
+          "participantPopulation": 29,
+          "capacity": "unavailable",
+          "remainingCapacity": "unavailable",
+          "open": "unavailable",
+          "restrictions": "整体区域开闭未建模；服务点开闭另列",
+          "emergencyArea": false,
+          "capacityKind": "simulation_model_only"
+        },
+        {
+          "id": "Main hall",
+          "name": "主会场",
+          "type": "unavailable",
+          "population": 4,
+          "participantPopulation": 0,
+          "capacity": "unavailable",
+          "remainingCapacity": "unavailable",
+          "open": "unavailable",
+          "restrictions": "整体区域开闭未建模；服务点开闭另列",
+          "emergencyArea": false,
+          "capacityKind": "simulation_model_only"
+        },
+        {
+          "id": "Catering",
+          "name": "餐饮区",
+          "type": "unavailable",
+          "population": 0,
+          "participantPopulation": 0,
+          "capacity": "unavailable",
+          "remainingCapacity": "unavailable",
+          "open": "unavailable",
+          "restrictions": "整体区域开闭未建模；服务点开闭另列",
+          "emergencyArea": false,
+          "capacityKind": "simulation_model_only"
+        },
+        {
+          "id": "Emergency access",
+          "name": "应急通道",
+          "type": "unavailable",
+          "population": 0,
+          "participantPopulation": 0,
+          "capacity": "unavailable",
+          "remainingCapacity": "unavailable",
+          "open": "unavailable",
+          "restrictions": "保留区域，遵循引擎通行限制",
+          "emergencyArea": true,
+          "capacityKind": "simulation_model_only"
+        }
+      ],
+      "staffState": [
+        {
+          "id": "S1",
+          "role": "manager",
+          "position": {
+            "x": 30,
+            "y": 3
+          },
+          "destination": {
+            "x": 30,
+            "y": 3
+          },
+          "task": "control",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": false
+        },
+        {
+          "id": "S2",
+          "role": "security",
+          "position": {
+            "x": 16,
+            "y": 17
+          },
+          "destination": {
+            "x": 16,
+            "y": 17
+          },
+          "task": "security",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": false
+        },
+        {
+          "id": "S3",
+          "role": "security",
+          "position": {
+            "x": 16,
+            "y": 18
+          },
+          "destination": {
+            "x": 16,
+            "y": 18
+          },
+          "task": "security",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": false
+        },
+        {
+          "id": "S4",
+          "role": "staff",
+          "position": {
+            "x": 22,
+            "y": 12
+          },
+          "destination": {
+            "x": 22,
+            "y": 12
+          },
+          "task": "indoor",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": true
+        },
+        {
+          "id": "S5",
+          "role": "staff",
+          "position": {
+            "x": 21,
+            "y": 12
+          },
+          "destination": {
+            "x": 21,
+            "y": 12
+          },
+          "task": "indoor",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": true
+        },
+        {
+          "id": "S6",
+          "role": "staff",
+          "position": {
+            "x": 8,
+            "y": 11
+          },
+          "destination": {
+            "x": 8,
+            "y": 11
+          },
+          "task": "outdoor",
+          "state": "station",
+          "dispatchable": true,
+          "resourceConflict": false,
+          "qualification": true
+        },
+        {
+          "id": "S7",
+          "role": "staff",
+          "position": {
+            "x": 7,
+            "y": 11
+          },
+          "destination": {
+            "x": 7,
+            "y": 11
+          },
+          "task": "outdoor",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": true
+        },
+        {
+          "id": "S8",
+          "role": "staff",
+          "position": {
+            "x": 31,
+            "y": 8
+          },
+          "destination": {
+            "x": 31,
+            "y": 8
+          },
+          "task": "hall",
+          "state": "station",
+          "dispatchable": true,
+          "resourceConflict": false,
+          "qualification": true
+        },
+        {
+          "id": "S9",
+          "role": "staff",
+          "position": {
+            "x": 31,
+            "y": 9
+          },
+          "destination": {
+            "x": 31,
+            "y": 9
+          },
+          "task": "hall",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": true
+        },
+        {
+          "id": "S10",
+          "role": "staff",
+          "position": {
+            "x": 30,
+            "y": 4
+          },
+          "destination": {
+            "x": 30,
+            "y": 4
+          },
+          "task": "spare",
+          "state": "station",
+          "dispatchable": false,
+          "resourceConflict": false,
+          "qualification": true
+        }
+      ],
+      "serviceState": [
+        {
+          "id": "indoor",
+          "position": {
+            "x": 22,
+            "y": 14
+          },
+          "staffPosition": {
+            "x": 21,
+            "y": 12
+          },
+          "enabled": true,
+          "ready": true,
+          "equipmentAvailable": true,
+          "serviceSeconds": 12,
+          "queue": [
+            "P155",
+            "P056",
+            "P054",
+            "P111",
+            "P159",
+            "P010",
+            "P186",
+            "P105",
+            "P164",
+            "P049",
+            "P124",
+            "P040",
+            "P042",
+            "P098",
+            "P121",
+            "P198",
+            "P080",
+            "P127",
+            "P086",
+            "P149",
+            "P077",
+            "P119",
+            "P099",
+            "P112",
+            "P016",
+            "P071",
+            "P007",
+            "P060",
+            "P134",
+            "P165",
+            "P032",
+            "P017",
+            "P113",
+            "P020",
+            "P096",
+            "P033",
+            "P082",
+            "P051",
+            "P018",
+            "P035",
+            "P076",
+            "P083",
+            "P021",
+            "P147",
+            "P152",
+            "P108",
+            "P178",
+            "P157",
+            "P004",
+            "P116",
+            "P045",
+            "P166",
+            "P005",
+            "P093",
+            "P150",
+            "P068",
+            "P079",
+            "P158",
+            "P190",
+            "P030",
+            "P110",
+            "P014",
+            "P136",
+            "P074",
+            "P031",
+            "P070",
+            "P034",
+            "P089",
+            "P081",
+            "P140",
+            "P133",
+            "P200",
+            "P050",
+            "P106",
+            "P120",
+            "P097",
+            "P122",
+            "P073",
+            "P115",
+            "P195",
+            "P011",
+            "P069",
+            "P126",
+            "P170",
+            "P102",
+            "P015",
+            "P046",
+            "P160",
+            "P066",
+            "P146",
+            "P175",
+            "P179"
+          ],
+          "servingAgent": "P155",
+          "progress": 6,
+          "queueCount": 92,
+          "serviceCapacity": {
+            "value": 5,
+            "unit": "model_people_per_minute",
+            "basis": "配置服务时间；不是实地测定容量"
+          },
+          "reserve": false
+        },
+        {
+          "id": "outdoor",
+          "position": {
+            "x": 8,
+            "y": 13
+          },
+          "staffPosition": {
+            "x": 7,
+            "y": 11
+          },
+          "enabled": false,
+          "ready": true,
+          "equipmentAvailable": true,
+          "serviceSeconds": 12,
+          "queue": [],
+          "servingAgent": null,
+          "progress": 0,
+          "queueCount": 0,
+          "serviceCapacity": {
+            "value": 0,
+            "unit": "model_people_per_minute",
+            "basis": "配置服务时间；不是实地测定容量"
+          },
+          "reserve": false
+        },
+        {
+          "id": "extra",
+          "position": {
+            "x": 27,
+            "y": 14
+          },
+          "staffPosition": {
+            "x": 26,
+            "y": 12
+          },
+          "enabled": false,
+          "ready": false,
+          "equipmentAvailable": true,
+          "serviceSeconds": 12,
+          "queue": [],
+          "servingAgent": null,
+          "progress": 0,
+          "queueCount": 0,
+          "serviceCapacity": {
+            "value": 0,
+            "unit": "model_people_per_minute",
+            "basis": "配置服务时间；不是实地测定容量"
+          },
+          "reserve": true
+        }
+      ],
+      "activityState": "active",
+      "weather": {
+        "rain": true,
+        "source": "local_rehearsal_script"
+      },
+      "appliedMeasures": [],
+      "capabilities": [
+        {
+          "actionType": "add-lane",
+          "description": "启用已安装的备用签到台",
+          "parameters": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          },
+          "parameterRange": "现有引擎仅支持固定操作，不接受模型指定人数、坐标、容量或任意指令。",
+          "preconditions": [
+            {
+              "id": "normal",
+              "description": "演练正在正常运行",
+              "satisfied": true,
+              "missingReason": "本次演练已完成或处于紧急停止。"
+            },
+            {
+              "id": "unique",
+              "description": "当前方案尚未执行",
+              "satisfied": true,
+              "missingReason": "本次演练已执行该方案。"
+            },
+            {
+              "id": "rain",
+              "description": "室外签到已关闭",
+              "satisfied": true,
+              "missingReason": "尚未发生室外签到关闭。"
+            },
+            {
+              "id": "space",
+              "description": "备用签到空间可用",
+              "satisfied": true,
+              "missingReason": "缺少可用的备用签到空间。"
+            },
+            {
+              "id": "equipment",
+              "description": "备用签到设备可用",
+              "satisfied": true,
+              "missingReason": "缺少可用的备用签到设备。"
+            },
+            {
+              "id": "desk",
+              "description": "备用签到台已安装",
+              "satisfied": true,
+              "missingReason": "场景未配置备用签到台。"
+            },
+            {
+              "id": "qualified",
+              "description": "具备签到资格的工作人员可调配",
+              "satisfied": true,
+              "missingReason": "没有具备签到资格且可调配的工作人员。"
+            },
+            {
+              "id": "exit",
+              "description": "新岗位与签到台不占用应急通道",
+              "satisfied": true,
+              "missingReason": "备用签到台或岗位占用了保留应急通道。"
+            },
+            {
+              "id": "route",
+              "description": "备用台与工作人员岗位具有可通行路线",
+              "satisfied": true,
+              "missingReason": "备用台或岗位被阻塞，无法形成可通行连接路线。"
+            },
+            {
+              "id": "budget",
+              "description": "剩余预算不少于 350",
+              "satisfied": true,
+              "missingReason": "剩余预算不足 350。"
+            },
+            {
+              "id": "actual-desk",
+              "description": "备用签到台真实存在且尚未启用",
+              "satisfied": true,
+              "missingReason": "备用签到台不存在或已经启用。"
+            },
+            {
+              "id": "free-worker",
+              "description": "可调配人员真实存在且未在其他任务途中",
+              "satisfied": true,
+              "missingReason": "没有可用的合格工作人员，或人员已在执行其他任务。"
+            }
+          ],
+          "staffIds": [
+            "S6"
+          ],
+          "conflicts": [
+            "同一分析仅允许一次人工批准和一次操作；岗位占用、设备与预算条件执行前重新核验。"
+          ],
+          "execution": "SimulationEngine.requestAction → 人工确认 → confirmAction",
+          "failureConditions": [
+            "快照变化",
+            "操作已应用",
+            "现有前提检查不满足"
+          ]
+        },
+        {
+          "actionType": "stagger",
+          "description": "调整尚未到场人员的释放时间",
+          "parameters": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          },
+          "parameterRange": "现有引擎仅支持固定操作，不接受模型指定人数、坐标、容量或任意指令。",
+          "preconditions": [
+            {
+              "id": "normal",
+              "description": "演练正在正常运行",
+              "satisfied": true,
+              "missingReason": "本次演练已完成或处于紧急停止。"
+            },
+            {
+              "id": "unique",
+              "description": "当前方案尚未执行",
+              "satisfied": true,
+              "missingReason": "本次演练已执行该方案。"
+            },
+            {
+              "id": "future",
+              "description": "仍有尚未到场人员",
+              "satisfied": true,
+              "missingReason": "所有参与者均已到场，分批安排不能改变现有队列。"
+            }
+          ],
+          "staffIds": [],
+          "conflicts": [
+            "同一分析仅允许一次人工批准和一次操作；岗位占用、设备与预算条件执行前重新核验。"
+          ],
+          "execution": "SimulationEngine.requestAction → 人工确认 → confirmAction",
+          "failureConditions": [
+            "快照变化",
+            "操作已应用",
+            "现有前提检查不满足"
+          ]
+        },
+        {
+          "actionType": "reassign",
+          "description": "调配原主会场工作人员至入口引导",
+          "parameters": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          },
+          "parameterRange": "现有引擎仅支持固定操作，不接受模型指定人数、坐标、容量或任意指令。",
+          "preconditions": [
+            {
+              "id": "normal",
+              "description": "演练正在正常运行",
+              "satisfied": true,
+              "missingReason": "本次演练已完成或处于紧急停止。"
+            },
+            {
+              "id": "unique",
+              "description": "当前方案尚未执行",
+              "satisfied": true,
+              "missingReason": "本次演练已执行该方案。"
+            },
+            {
+              "id": "hall",
+              "description": "存在可调配的主会场工作人员",
+              "satisfied": true,
+              "missingReason": "没有可调配的主会场工作人员。"
+            },
+            {
+              "id": "actual-worker",
+              "description": "原引擎选择的主会场人员真实存在且可调配",
+              "satisfied": true,
+              "missingReason": "没有可调配的主会场工作人员，或人员已被其他任务占用。"
+            },
+            {
+              "id": "chosen-worker-route",
+              "description": "实际被选人员可以到达入口引导岗位",
+              "satisfied": true,
+              "missingReason": "拟调配人员无法到达入口引导岗位。"
+            },
+            {
+              "id": "valid-destination",
+              "description": "入口引导岗位存在且通行",
+              "satisfied": true,
+              "missingReason": "入口引导区域不存在或不可通行。"
+            },
+            {
+              "id": "hall-coverage",
+              "description": "调配后原主会场仍有在岗人员",
+              "satisfied": true,
+              "missingReason": "调配会导致原主会场无人留守。"
+            }
+          ],
+          "staffIds": [
+            "S8"
+          ],
+          "conflicts": [
+            "同一分析仅允许一次人工批准和一次操作；岗位占用、设备与预算条件执行前重新核验。"
+          ],
+          "execution": "SimulationEngine.requestAction → 人工确认 → confirmAction",
+          "failureConditions": [
+            "快照变化",
+            "操作已应用",
+            "现有前提检查不满足"
+          ]
+        },
+        {
+          "actionType": "reorder",
+          "description": "调整活动流程顺序",
+          "parameters": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          },
+          "parameterRange": "现有引擎仅支持固定操作，不接受模型指定人数、坐标、容量或任意指令。",
+          "preconditions": [
+            {
+              "id": "normal",
+              "description": "演练正在正常运行",
+              "satisfied": true,
+              "missingReason": "本次演练已完成或处于紧急停止。"
+            },
+            {
+              "id": "unique",
+              "description": "当前方案尚未执行",
+              "satisfied": true,
+              "missingReason": "本次演练已执行该方案。"
+            }
+          ],
+          "staffIds": [],
+          "conflicts": [
+            "同一分析仅允许一次人工批准和一次操作；岗位占用、设备与预算条件执行前重新核验。"
+          ],
+          "execution": "SimulationEngine.requestAction → 人工确认 → confirmAction",
+          "failureConditions": [
+            "快照变化",
+            "操作已应用",
+            "现有前提检查不满足"
+          ]
+        }
+      ],
+      "userEvent": {
+        "originalDescription": "",
+        "structured": "unavailable",
+        "source": "manager_report_not_engine_fact"
+      },
+      "warningReception": {
+        "officialWarning": "unavailable",
+        "staffReceived": "unavailable",
+        "transmissionDelay": "unavailable",
+        "schoolEmergencyPlan": "unavailable"
+      },
+      "unavailableFields": [
+        "schoolEmergencyPlan",
+        "officialWarning",
+        "staffWarningReception",
+        "warningTransmissionDelay",
+        "realWaitingTime",
+        "realEvacuationSuccessRate",
+        "realCasualties",
+        "realAccidentProbability",
+        "departed",
+        "zoneType",
+        "zoneOpen",
+        "verifiedVenueCapacity",
+        "realWeather",
+        "userEventStructured"
+      ],
+      "contextHash": "6dc1054c5bae50ae8419816e0e0117043625b80b7c476ab501a634c6d69148bc"
+    },
+    "evidenceBundle": {
+      "origin": "local_knowledge",
+      "localEvidence": [
+        {
+          "sourceId": "cn-university-fire-rule",
+          "title": "高等学校消防安全管理规定",
+          "issuingOrganization": "教育部、公安部",
+          "sourceType": "departmental_policy",
+          "jurisdiction": "CN",
+          "publishedAt": "2009-10-19",
+          "originalUrl": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+          "filePath": "documents/cn-university-fire-rule.md",
+          "sha256": "c4af9bef224d299245590b1aa40999139bd948ac9dc33a2cdda85d0dfcb14996",
+          "contentKind": "original_text",
+          "reviewStatus": "verified",
+          "reviewedBy": "Codex：PDF页面核对、官方副本或全文比对（非外部人工签名）",
+          "reviewedAt": "2026-11-28",
+          "metadata": {
+            "country": "China",
+            "region": null,
+            "issuingAuthority": "教育部、公安部",
+            "documentNumber": "教育部、公安部令第28号",
+            "legalStatus": "in_force",
+            "legalForce": "binding",
+            "effectiveAt": "2010-01-01",
+            "expiresAt": null,
+            "lastVerifiedAt": "2026-11-28",
+            "applicability": "directly_applicable",
+            "applicableEventTypes": [
+              "campus_welcome"
+            ],
+            "scenarioTags": [
+              "校园安全",
+              "应急管理",
+              "暴雨"
+            ],
+            "sourceCategory": "china_primary",
+            "originalUrl": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+            "linkStatus": "verified",
+            "linkCheckedAt": "2026-11-28",
+            "scopeNote": "普通高等学校和成人高等学校消防安全管理，驻校其他单位参照执行；消防疏散、通道要求不能代替完整暴雨应急预案。",
+            "applicabilityReason": "地域和主体范围需与本次引用条款核对，全文可检索不等于每一条都直接适用。"
+          },
+          "provenance": {
+            "originalFile": "originals/P020211208562380319172.pdf",
+            "originalSha256": "b7de139df880ff9dbe165c544a9926066ee134d6ea2604d1f7570bb473a19f26",
+            "originalSize": 231901,
+            "pageCount": 21,
+            "revisionDate": null,
+            "verificationStatus": "SOURCE_VERIFIED",
+            "extractionStatus": "CONTENT_VERIFIED",
+            "versionStatus": "CURRENT",
+            "extractionMethod": "pdf_text",
+            "originalSourceStatus": "VERIFIED",
+            "pages": [
+              {
+                "page": 1,
+                "start": 0,
+                "end": 351
+              },
+              {
+                "page": 2,
+                "start": 351,
+                "end": 761
+              },
+              {
+                "page": 3,
+                "start": 761,
+                "end": 1146
+              },
+              {
+                "page": 4,
+                "start": 1146,
+                "end": 1591
+              },
+              {
+                "page": 5,
+                "start": 1591,
+                "end": 2012
+              },
+              {
+                "page": 6,
+                "start": 2012,
+                "end": 2410
+              },
+              {
+                "page": 7,
+                "start": 2410,
+                "end": 2770
+              },
+              {
+                "page": 8,
+                "start": 2770,
+                "end": 3204
+              },
+              {
+                "page": 9,
+                "start": 3204,
+                "end": 3671
+              },
+              {
+                "page": 10,
+                "start": 3671,
+                "end": 4100
+              },
+              {
+                "page": 11,
+                "start": 4100,
+                "end": 4509
+              },
+              {
+                "page": 12,
+                "start": 4509,
+                "end": 4929
+              },
+              {
+                "page": 13,
+                "start": 4929,
+                "end": 5317
+              },
+              {
+                "page": 14,
+                "start": 5317,
+                "end": 5729
+              },
+              {
+                "page": 15,
+                "start": 5729,
+                "end": 6175
+              },
+              {
+                "page": 16,
+                "start": 6175,
+                "end": 6562
+              },
+              {
+                "page": 17,
+                "start": 6562,
+                "end": 6946
+              },
+              {
+                "page": 18,
+                "start": 6946,
+                "end": 7320
+              },
+              {
+                "page": 19,
+                "start": 7320,
+                "end": 7711
+              },
+              {
+                "page": 20,
+                "start": 7711,
+                "end": 8107
+              },
+              {
+                "page": 21,
+                "start": 8107,
+                "end": 8267
+              }
+            ]
+          },
+          "evidenceId": "cn-university-fire-rule",
+          "documentId": "cn-university-fire-rule",
+          "chunkId": "172ee9f673dcec8e411e45ae2a3cc1dffd4ea228f9da2fa48bda825270a9fd60",
+          "excerpt": "### 第八条 学校法定代表人是学校消防安全责任人，全面负责\n学校消防安全工作，履行下列消防安全职责：\n（一）贯彻落实消防法律、法规和规章，批准实施学校消防\n安全责任制、学校消防安全管理制度；\n\n\n（二）批准消防安全年度工作计划、年度经费预算，定期召\n开学校消防安全工作会议；\n（三）提供消防安全经费保障和组织保障；\n（四）督促开展消防安全检查和重大火灾隐患整改，及时处\n理涉及消防安全的重大问题；\n（五）依法建立志愿消防队等多种形式的消防组织，开展群\n众性自防自救工作；\n（六）与学校二级单位负责人签订消防安全责任书；\n（七）组织制定灭火和应急疏散预案；\n（八）促进消防科学研究和技术创新；\n（九）法律、法规规定的其他消防安全职责。\n### 第九条 分管学校消防安全的校领导是学校消防安全管理\n人，协助学校法定代表人负责消防安全工作，履行下列消防安全\n职责：\n（一）组织制定学校消防安全管理制度，组织、实施和协调\n校内各单位的消防安全工作；\n（二）组织制定消防安全年度工作计划；\n（三）审核消防安全工作年度经费预算；\n（四）组织实施消防安全检查和火灾隐患整改；\n\n\n（五）督促落实消防设施、器材的维护、维修及检测,确保\n其完好有效，确保疏散通道、安全出口、消防车通道畅通；\n（六）组织管理志愿消防队等消防组织；\n（七）组织开展师生员工消防知识、技能的宣传教育和培训，\n组织灭火和应急疏散预案的实施和演练；\n（八）协助学校消防安全责任人做好其他消防安全工作。\n其他校领导在分管工作范围内对消防工作负有领导、监督、\n检查、教育和管理职责。\n### 第十条 学校必须设立或者明确负责日常消防安全工作的\n机",
+          "excerptStart": 662,
+          "excerptEnd": 1362,
+          "pageOrSection": "第八条",
+          "retrievalScore": 0.456522,
+          "pdfPages": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "sourceId": "cn-meteorological-disaster-regulations",
+          "title": "气象灾害防御条例",
+          "issuingOrganization": "国务院",
+          "sourceType": "administrative_regulation",
+          "jurisdiction": "CN",
+          "publishedAt": "2010-01-27",
+          "originalUrl": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+          "filePath": "documents/cn-meteorological-disaster-regulations.md",
+          "sha256": "05edfc3f1e15a1c900871119dc9e8baf79bdc2f144fc46a6c5da3531dc7c0fb3",
+          "contentKind": "original_text",
+          "reviewStatus": "verified",
+          "reviewedBy": "Codex：PDF页面核对、官方副本或全文比对（非外部人工签名）",
+          "reviewedAt": "2026-11-28",
+          "metadata": {
+            "country": "China",
+            "region": null,
+            "issuingAuthority": "国务院",
+            "documentNumber": "国务院令第570号（2017年修订）",
+            "legalStatus": "in_force",
+            "legalForce": "binding",
+            "effectiveAt": "2010-04-01",
+            "expiresAt": null,
+            "lastVerifiedAt": "2026-11-28",
+            "applicability": "directly_applicable",
+            "applicableEventTypes": [
+              "campus_welcome"
+            ],
+            "scenarioTags": [
+              "校园安全",
+              "应急管理",
+              "暴雨"
+            ],
+            "sourceCategory": "china_primary",
+            "originalUrl": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+            "linkStatus": "verified",
+            "linkCheckedAt": "2026-11-28",
+            "scopeNote": "中华人民共和国领域及管辖海域的气象灾害防御；学校教育、防范与响应职责须按对应条款和主体核实。衍生、次生灾害另依相关法律法规。",
+            "applicabilityReason": "地域和主体范围需与本次引用条款核对，全文可检索不等于每一条都直接适用。"
+          },
+          "provenance": {
+            "originalFile": "originals/气象灾害防御条例.pdf",
+            "originalSha256": "55edc42541d382935715867c393edfbfa562d3754433df0ffa95a98ba22791ad",
+            "originalSize": 454356,
+            "pageCount": 15,
+            "revisionDate": "2017-10-07",
+            "verificationStatus": "SOURCE_VERIFIED",
+            "extractionStatus": "CONTENT_VERIFIED",
+            "versionStatus": "CURRENT",
+            "extractionMethod": "pdf_text",
+            "originalSourceStatus": "VERIFIED",
+            "pages": [
+              {
+                "page": 1,
+                "start": 0,
+                "end": 344
+              },
+              {
+                "page": 2,
+                "start": 344,
+                "end": 764
+              },
+              {
+                "page": 3,
+                "start": 764,
+                "end": 1191
+              },
+              {
+                "page": 4,
+                "start": 1191,
+                "end": 1663
+              },
+              {
+                "page": 5,
+                "start": 1663,
+                "end": 2145
+              },
+              {
+                "page": 6,
+                "start": 2145,
+                "end": 2628
+              },
+              {
+                "page": 7,
+                "start": 2628,
+                "end": 3053
+              },
+              {
+                "page": 8,
+                "start": 3053,
+                "end": 3479
+              },
+              {
+                "page": 9,
+                "start": 3479,
+                "end": 3944
+              },
+              {
+                "page": 10,
+                "start": 3944,
+                "end": 4369
+              },
+              {
+                "page": 11,
+                "start": 4369,
+                "end": 4877
+              },
+              {
+                "page": 12,
+                "start": 4877,
+                "end": 5276
+              },
+              {
+                "page": 13,
+                "start": 5276,
+                "end": 5703
+              },
+              {
+                "page": 14,
+                "start": 5703,
+                "end": 6131
+              },
+              {
+                "page": 15,
+                "start": 6131,
+                "end": 6521
+              }
+            ]
+          },
+          "evidenceId": "cn-meteorological-disaster-regulations",
+          "documentId": "cn-meteorological-disaster-regulations",
+          "chunkId": "5d2f5db618775c957f34fb984668b5edcc055dd8b8fe1c6dec5debf5f329de7d",
+          "excerpt": "### 第三十二条 县级以上地方人民政府应当建立和完善气象\n\n\n灾害预警信息发布系统，并根据气象灾害防御的需要，在交通枢\n纽、公共活动场所等人口密集区域和气象灾害易发区域建立灾害\n性天气警报、气象灾害预警信号接收和播发设施，并保证设施的\n正常运转。\n乡(镇)人民政府、街道办事处应当确定人员，协助气象主管\n机构、民政部门开展气象灾害防御知识宣传、应急联络、信息传\n递、灾害报告和灾情调查等工作。\n### 第三十三条 各级气象主管机构应当做好太阳风暴、地球空\n间暴等空间天气灾害的监测、预报和预警工作。\n## 第四章 应急处置\n### 第三十四条 各级气象主管机构所属的气象台站应当及时\n向本级人民政府和有关部门报告灾害性天气预报、警报情况和气\n象灾害预警信息。\n县级以上地方人民政府、有关部门应当根据灾害性天气警报、\n气象灾害预警信号和气象灾害应急预案启动标准，及时作出启动\n相应应急预案的决定，向社会公布，并报告上一级人民政府；必\n要时，可以越级上报，并向当地驻军和可能受到危害的毗邻地区\n的人民政府通报。\n\n\n发生跨省、自治区、直辖市大范围的气象灾害，并造成较大\n危害时，由国务院决定启动国家气象灾害应急预案。\n### 第三十五条 县级以上地方人民政府应当根据灾害性天气\n影响范围、强度，将可能造成人员伤亡或者重大财产损失的区域\n临时确定为气象灾害危险区，并及时予以公告。\n### 第三十六条 县级以上地方人民政府、有关部门应当根据气\n象灾害发生情况，依照《中华人民共和国突发事件应对法》的规\n定及时采取应急处置措施；情况紧急时，及时动员、组织受到灾\n害威胁的人员转移、疏散，开展自救互救。\n对当",
+          "excerptStart": 3912,
+          "excerptEnd": 4612,
+          "pageOrSection": "第三十二条",
+          "retrievalScore": 0.442029,
+          "pdfPages": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "sourceId": "cn-national-emergency-plan-2025",
+          "title": "国家突发事件总体应急预案（2025年）",
+          "issuingOrganization": "中共中央、国务院",
+          "sourceType": "official_guidance",
+          "jurisdiction": "CN",
+          "publishedAt": "2025-02-25",
+          "originalUrl": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+          "filePath": "documents/cn-national-emergency-plan-2025.md",
+          "sha256": "628e14806a6ac5cd0143c300b6213c3657165e6c1fe74b57412201bf48e9668e",
+          "contentKind": "verified_transcription",
+          "reviewStatus": "verified",
+          "reviewedBy": "Codex：保留既有原文；官方公报字节复核及官方政策库效力审查（非法律专家签名）",
+          "reviewedAt": "2026-11-29",
+          "metadata": {
+            "country": "China",
+            "region": null,
+            "issuingAuthority": "中共中央、国务院",
+            "documentNumber": null,
+            "legalStatus": "in_force",
+            "legalForce": "administrative_guidance",
+            "effectiveAt": null,
+            "expiresAt": null,
+            "lastVerifiedAt": "2026-11-29",
+            "applicability": "indirect_reference",
+            "applicableEventTypes": [
+              "campus_welcome"
+            ],
+            "scenarioTags": [
+              "校园安全",
+              "应急管理",
+              "暴雨"
+            ],
+            "sourceCategory": "china_primary",
+            "originalUrl": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+            "linkStatus": "verified",
+            "linkCheckedAt": "2026-11-29",
+            "scopeNote": "适用于党中央、国务院应对特别重大突发事件工作，指导全国突发事件应对。对二百人校园迎新仅作组织协调与资源保障间接参考，不将国家层面的职责直接套用给活动负责人。",
+            "applicabilityReason": "中国政府网正式发布、国务院公报原件一致；北京市政府政策库列为现行有效。仅作国家层面组织协调的间接参考。"
+          },
+          "provenance": {
+            "originalFile": "originals/gwygb202508.pdf",
+            "originalSha256": "ae9f0fbe88af0b4a36c56058cc3efc16d265d0afabda8be9b196bbe47b9d96b7",
+            "originalSize": 38465577,
+            "pageCount": 45,
+            "revisionDate": null,
+            "verificationStatus": "SOURCE_VERIFIED",
+            "extractionStatus": "CONTENT_VERIFIED",
+            "versionStatus": "CURRENT",
+            "extractionMethod": "windows_ocr",
+            "originalSourceStatus": "VERIFIED",
+            "pages": [
+              {
+                "page": 5,
+                "start": 0,
+                "end": 1073
+              },
+              {
+                "page": 6,
+                "start": 1073,
+                "end": 2368
+              },
+              {
+                "page": 7,
+                "start": 2368,
+                "end": 3734
+              },
+              {
+                "page": 8,
+                "start": 3734,
+                "end": 5080
+              },
+              {
+                "page": 9,
+                "start": 5080,
+                "end": 6435
+              },
+              {
+                "page": 10,
+                "start": 6435,
+                "end": 7805
+              },
+              {
+                "page": 11,
+                "start": 7805,
+                "end": 8728
+              }
+            ]
+          },
+          "evidenceId": "cn-national-emergency-plan-2025",
+          "documentId": "cn-national-emergency-plan-2025",
+          "chunkId": "895aae66744fee95600cad6d79141adaf32a66ffec4fe3f81b9657d79042f4a2",
+          "excerpt": "# 中共中央 国务院印发\n# 国家突发事件总体应急预案\n\n近日，中共中央、国务院印发了《国家突发\n事件总体应急预案》，并发出通知，要求各地区\n各部门结合实际认真贯彻落实。《国务院关于实\n施国家突发公共事件总体应急预案的决定》（国\n发〔2005〕11号）同时废止\n。《国家突发事件总体应急预案》主要内容如\n下。\n为有效防范化解重大安全风险、应对突发事\n件，保护人民群众生命财产安全，维护国家安全\n和社会稳定，制定本预案。\n## 1 总则\n## 1．1总体要求\n坚持以习近平新时代中国特色社会主义思想\n为指导，坚持和加强党的全面领导，坚持人民至\n上、生命至上，坚持底线思维、极限思维，坚持\n预防为主、预防与应急相结合，全面贯彻总体国\n家安全观，统筹发展和安全，建立健全统一指\n挥、专常兼备、反应灵敏、上下联动的应急管理\n体制和综合协调、分类管理、分级负责、属地管\n理为主的工作体系，完善应急预案体系，压实各\n方责任，完善大安全大应急框架下应急指挥机\n制，深入推进应急管理体系和能力现代化。\n## 1．2适用范围\n本预案适用于党中央、国务院应对特别重大\n突发事件工作，指导全国突发事件应对工作。\n## 1．3突发事件分类分级\n本预案所称突发事件是指突然发生，造成或\n者可能造成严重社会危害，需要采取应急处置措\n施予以应对的自然灾害、事故灾难、公共卫生事\n件和社会安全事件。\n（1）自然灾害。主要包括水旱、气象、地\n震、地质、海洋、生物灾害和森林草原火灾等。\n（2）事故灾难。主要包括工矿商贸等生产经营\n单位的各类生产安全事故，交通运输、海上溢油、\n公共设施和设备、核事故，火灾和生态环境、网络\n安全、网络数",
+          "excerptStart": 0,
+          "excerptEnd": 700,
+          "pageOrSection": "中共中央 国务院印发",
+          "retrievalScore": 0.507246,
+          "pdfPages": [
+            5
+          ]
+        }
+      ],
+      "admission": [
+        {
+          "sourceId": "cn-weather-warning-rule",
+          "title": "气象灾害预警信号发布与传播管理办法（含防御指南附件）",
+          "status": "VERSION_UNVERIFIED",
+          "reason": "版本或现行有效状态尚未完全确认，仅可在资料库查看，不能冒充现行依据。"
+        },
+        {
+          "sourceId": "cn-university-fire-rule",
+          "title": "高等学校消防安全管理规定",
+          "status": "VERIFIED",
+          "reason": "通过现有来源、正文、哈希和版本检查；适用范围仍需逐条审查。"
+        },
+        {
+          "sourceId": "cn-meteorological-disaster-regulations",
+          "title": "气象灾害防御条例",
+          "status": "VERIFIED",
+          "reason": "通过现有来源、正文、哈希和版本检查；适用范围仍需逐条审查。"
+        },
+        {
+          "sourceId": "cn-emergency-law-amendment-2026",
+          "title": "全国人民代表大会常务委员会关于修改《中华人民共和国突发事件应对法》等十五部法律的决定",
+          "status": "VERSION_UNVERIFIED",
+          "reason": "版本或现行有效状态尚未完全确认，仅可在资料库查看，不能冒充现行依据。"
+        },
+        {
+          "sourceId": "hb-meteorological-information-2024",
+          "title": "河北省气象信息服务办法",
+          "status": "VERSION_UNVERIFIED",
+          "reason": "版本或现行有效状态尚未完全确认，仅可在资料库查看，不能冒充现行依据。"
+        },
+        {
+          "sourceId": "cn-national-emergency-plan-2025",
+          "title": "国家突发事件总体应急预案（2025年）",
+          "status": "VERIFIED",
+          "reason": "通过现有来源、正文、哈希和版本检查；适用范围仍需逐条审查。"
+        }
+      ],
+      "knowledgeInventory": {
+        "status": "needs_review",
+        "indexOnlyCount": 9,
+        "listedDocuments": 7,
+        "readableDocuments": 7,
+        "usableDocuments": 6,
+        "revision": "dffff833f454f5522e5ec8c803db862668f1e7cf7a84c1b7724300e930798c08",
+        "issues": [
+          {
+            "sourceId": "cn-emergency-law-2024",
+            "reason": "原件审核尚未通过：SOURCE_VERIFIED / CONTENT_VERIFIED / SUPERSEDED；不作为可信正文。"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "country": "China",
+          "region": null,
+          "issuingAuthority": "国务院",
+          "documentNumber": "国务院令第570号（2017年修订）",
+          "legalStatus": "in_force",
+          "legalForce": "binding",
+          "effectiveAt": "2010-04-01",
+          "expiresAt": null,
+          "lastVerifiedAt": "2026-11-28",
+          "applicability": "directly_applicable",
+          "applicableEventTypes": [
+            "campus_welcome"
+          ],
+          "scenarioTags": [
+            "校园安全",
+            "应急管理",
+            "暴雨"
+          ],
+          "sourceCategory": "china_primary",
+          "originalUrl": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+          "linkStatus": "verified",
+          "linkCheckedAt": "2026-11-28",
+          "scopeNote": "中华人民共和国领域及管辖海域的气象灾害防御；学校教育、防范与响应职责须按对应条款和主体核实。衍生、次生灾害另依相关法律法规。",
+          "applicabilityReason": "资料地域及活动范围匹配；具体义务仍须由负责人核实主体及条款。",
+          "evidenceId": "cn-meteorological-disaster-regulations",
+          "title": "气象灾害防御条例",
+          "publisher": "国务院",
+          "url": "https://xzfg.moj.gov.cn/law/download?LawID=305&type=pdf",
+          "publishedAt": "2010-01-27",
+          "retrievedAt": null,
+          "sourceType": "administrative_regulation",
+          "peerReviewStatus": "not_applicable",
+          "jurisdiction": "CN",
+          "relevantFinding": "### 第三十二条 县级以上地方人民政府应当建立和完善气象\n\n\n灾害预警信息发布系统，并根据气象灾害防御的需要，在交通枢\n纽、公共活动场所等人口密集区域和气象灾害易发区域建立灾害\n性天气警报、气象灾害预警信号接收和播发设施，并保证设施的\n正常运转。\n乡(镇)人民政府、街道办事处应当确定人员，协助气象主管\n机构、民政部门开展气象灾害防御知识宣传、应急联络、信息传\n递、灾害报告和灾情调查等工作。\n### 第三十三条 各级气象主管机构应当做好太阳风暴、地球空\n间暴等空间天气灾害的监测、预报和预警工作。\n## 第四章 应急处置\n### 第三十四条 各级气象主管机构所属的气象台站应当及时\n向本级人民政府和有关部门报告灾害性天气预报、警报情况和气\n象灾害预警信息。\n县级以上地方人民政府、有关部门应当根据灾害性天气警报、\n气象灾害预警信号和气象灾害应急预案启动标准，及时作出启动\n相应应急预案的决定，向社会公布，并报告上一级人民政府；必\n要时，可以越级上报，并向当地驻军和可能受到危害的毗邻地区\n的人民政府通报。\n\n\n发生跨省、自治区、直辖市大范围的气象灾害，并造成较大\n危害时，由国务院决定启动国家气象灾害应急预案。\n### 第三十五条 县级以上地方人民政府应当根据灾害性天气\n影响范围、强度，将可能造成人员伤亡或者重大财产损失的区域\n临时确定为气象灾害危险区，并及时予以公告。\n### 第三十六条 县级以上地方人民政府、有关部门应当根据气\n象灾害发生情况，依照《中华人民共和国突发事件应对法》的规\n定及时采取应急处置措施；情况紧急时，及时动员、组织受到灾\n害威胁的人员转移、疏散，开展自救互救。\n对当",
+          "relevanceToScenario": "本地已审核正文检索片段；适用范围、法律效力和现场执行条件仍需分别审核。",
+          "limitations": [
+            "本地资料，不是本次实时网页检索。",
+            "文件一致性与逐字引用通过不等于确认现行法律效力或现场安全容量。"
+          ],
+          "supportingClaims": [
+            {
+              "claimId": "cn-meteorological-disaster-regulations-excerpt",
+              "text": "### 第三十二条 县级以上地方人民政府应当建立和完善气象\n\n\n灾害预警信息发布系统，并根据气象灾害防御的需要，在交通枢\n纽、公共活动场所等人口密集区域和气象灾害易发区域建立灾害\n性天气警报、气象灾害预警信号接收和播发设施，并保证设施的\n正常运转。\n乡(镇)人民政府、街道办事处应当确定人员，协助气象主管\n机构、民政部门开展气象灾害防御知识宣传、应急联络、信息传\n递、灾害报告和灾情调查等工作。\n### 第三十三条 各级气象主管机构应当做好太阳风暴、地球空\n间暴等空间天气灾害的监测、预报和预警工作。\n## 第四章 应急处置\n### 第三十四条 各级气象主管机构所属的气象台站应当及时\n向本级人民政府和有关部门报告灾害性天气预报、警报情况和气\n象灾害预警信息。\n县级以上地方人民政府、有关部门应当根据灾害性天气警报、\n气象灾害预警信号和气象灾害应急预案启动标准，及时作出启动\n相应应急预案的决定，向社会公布，并报告上一级人民政府；必\n要时，可以越级上报，并向当地驻军和可能受到危害的毗邻地区\n的人民政府通报。\n\n\n发生跨省、自治区、直辖市大范围的气象灾害，并造成较大\n危害时，由国务院决定启动国家气象灾害应急预案。\n### 第三十五条 县级以上地方人民政府应当根据灾害性天气\n影响范围、强度，将可能造成人员伤亡或者重大财产损失的区域\n临时确定为气象灾害危险区，并及时予以公告。\n### 第三十六条 县级以上地方人民政府、有关部门应当根据气\n象灾害发生情况，依照《中华人民共和国突发事件应对法》的规\n定及时采取应急处置措施；情况紧急时，及时动员、组织受到灾\n害威胁的人员转移、疏散，开展自救互救。\n对当"
+            }
+          ]
+        },
+        {
+          "country": "China",
+          "region": null,
+          "issuingAuthority": "教育部、公安部",
+          "documentNumber": "教育部、公安部令第28号",
+          "legalStatus": "in_force",
+          "legalForce": "binding",
+          "effectiveAt": "2010-01-01",
+          "expiresAt": null,
+          "lastVerifiedAt": "2026-11-28",
+          "applicability": "directly_applicable",
+          "applicableEventTypes": [
+            "campus_welcome"
+          ],
+          "scenarioTags": [
+            "校园安全",
+            "应急管理",
+            "暴雨"
+          ],
+          "sourceCategory": "china_primary",
+          "originalUrl": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+          "linkStatus": "verified",
+          "linkCheckedAt": "2026-11-28",
+          "scopeNote": "普通高等学校和成人高等学校消防安全管理，驻校其他单位参照执行；消防疏散、通道要求不能代替完整暴雨应急预案。",
+          "applicabilityReason": "资料地域及活动范围匹配；具体义务仍须由负责人核实主体及条款。",
+          "evidenceId": "cn-university-fire-rule",
+          "title": "高等学校消防安全管理规定",
+          "publisher": "教育部、公安部",
+          "url": "https://www.moe.gov.cn/jyb_xxgk/xxgk/zhengce/guizhang/202112/P020211208562380319172.pdf",
+          "publishedAt": "2009-10-19",
+          "retrievedAt": null,
+          "sourceType": "departmental_policy",
+          "peerReviewStatus": "not_applicable",
+          "jurisdiction": "CN",
+          "relevantFinding": "### 第八条 学校法定代表人是学校消防安全责任人，全面负责\n学校消防安全工作，履行下列消防安全职责：\n（一）贯彻落实消防法律、法规和规章，批准实施学校消防\n安全责任制、学校消防安全管理制度；\n\n\n（二）批准消防安全年度工作计划、年度经费预算，定期召\n开学校消防安全工作会议；\n（三）提供消防安全经费保障和组织保障；\n（四）督促开展消防安全检查和重大火灾隐患整改，及时处\n理涉及消防安全的重大问题；\n（五）依法建立志愿消防队等多种形式的消防组织，开展群\n众性自防自救工作；\n（六）与学校二级单位负责人签订消防安全责任书；\n（七）组织制定灭火和应急疏散预案；\n（八）促进消防科学研究和技术创新；\n（九）法律、法规规定的其他消防安全职责。\n### 第九条 分管学校消防安全的校领导是学校消防安全管理\n人，协助学校法定代表人负责消防安全工作，履行下列消防安全\n职责：\n（一）组织制定学校消防安全管理制度，组织、实施和协调\n校内各单位的消防安全工作；\n（二）组织制定消防安全年度工作计划；\n（三）审核消防安全工作年度经费预算；\n（四）组织实施消防安全检查和火灾隐患整改；\n\n\n（五）督促落实消防设施、器材的维护、维修及检测,确保\n其完好有效，确保疏散通道、安全出口、消防车通道畅通；\n（六）组织管理志愿消防队等消防组织；\n（七）组织开展师生员工消防知识、技能的宣传教育和培训，\n组织灭火和应急疏散预案的实施和演练；\n（八）协助学校消防安全责任人做好其他消防安全工作。\n其他校领导在分管工作范围内对消防工作负有领导、监督、\n检查、教育和管理职责。\n### 第十条 学校必须设立或者明确负责日常消防安全工作的\n机",
+          "relevanceToScenario": "本地已审核正文检索片段；适用范围、法律效力和现场执行条件仍需分别审核。",
+          "limitations": [
+            "本地资料，不是本次实时网页检索。",
+            "文件一致性与逐字引用通过不等于确认现行法律效力或现场安全容量。"
+          ],
+          "supportingClaims": [
+            {
+              "claimId": "cn-university-fire-rule-excerpt",
+              "text": "### 第八条 学校法定代表人是学校消防安全责任人，全面负责\n学校消防安全工作，履行下列消防安全职责：\n（一）贯彻落实消防法律、法规和规章，批准实施学校消防\n安全责任制、学校消防安全管理制度；\n\n\n（二）批准消防安全年度工作计划、年度经费预算，定期召\n开学校消防安全工作会议；\n（三）提供消防安全经费保障和组织保障；\n（四）督促开展消防安全检查和重大火灾隐患整改，及时处\n理涉及消防安全的重大问题；\n（五）依法建立志愿消防队等多种形式的消防组织，开展群\n众性自防自救工作；\n（六）与学校二级单位负责人签订消防安全责任书；\n（七）组织制定灭火和应急疏散预案；\n（八）促进消防科学研究和技术创新；\n（九）法律、法规规定的其他消防安全职责。\n### 第九条 分管学校消防安全的校领导是学校消防安全管理\n人，协助学校法定代表人负责消防安全工作，履行下列消防安全\n职责：\n（一）组织制定学校消防安全管理制度，组织、实施和协调\n校内各单位的消防安全工作；\n（二）组织制定消防安全年度工作计划；\n（三）审核消防安全工作年度经费预算；\n（四）组织实施消防安全检查和火灾隐患整改；\n\n\n（五）督促落实消防设施、器材的维护、维修及检测,确保\n其完好有效，确保疏散通道、安全出口、消防车通道畅通；\n（六）组织管理志愿消防队等消防组织；\n（七）组织开展师生员工消防知识、技能的宣传教育和培训，\n组织灭火和应急疏散预案的实施和演练；\n（八）协助学校消防安全责任人做好其他消防安全工作。\n其他校领导在分管工作范围内对消防工作负有领导、监督、\n检查、教育和管理职责。\n### 第十条 学校必须设立或者明确负责日常消防安全工作的\n机"
+            }
+          ]
+        },
+        {
+          "country": "China",
+          "region": null,
+          "issuingAuthority": "中共中央、国务院",
+          "documentNumber": null,
+          "legalStatus": "in_force",
+          "legalForce": "administrative_guidance",
+          "effectiveAt": null,
+          "expiresAt": null,
+          "lastVerifiedAt": "2026-11-29",
+          "applicability": "indirect_reference",
+          "applicableEventTypes": [
+            "campus_welcome"
+          ],
+          "scenarioTags": [
+            "校园安全",
+            "应急管理",
+            "暴雨"
+          ],
+          "sourceCategory": "china_primary",
+          "originalUrl": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+          "linkStatus": "verified",
+          "linkCheckedAt": "2026-11-29",
+          "scopeNote": "适用于党中央、国务院应对特别重大突发事件工作，指导全国突发事件应对。对二百人校园迎新仅作组织协调与资源保障间接参考，不将国家层面的职责直接套用给活动负责人。",
+          "applicabilityReason": "政策指导、预案或指南仅作管理参考，不自动形成全国统一的法定义务。",
+          "evidenceId": "cn-national-emergency-plan-2025",
+          "title": "国家突发事件总体应急预案（2025年）",
+          "publisher": "中共中央、国务院",
+          "url": "https://www.gov.cn/gongbao/2025/issue_11926/material/gwygb202508.pdf",
+          "publishedAt": "2025-02-25",
+          "retrievedAt": null,
+          "sourceType": "official_guidance",
+          "peerReviewStatus": "not_applicable",
+          "jurisdiction": "CN",
+          "relevantFinding": "# 中共中央 国务院印发\n# 国家突发事件总体应急预案\n\n近日，中共中央、国务院印发了《国家突发\n事件总体应急预案》，并发出通知，要求各地区\n各部门结合实际认真贯彻落实。《国务院关于实\n施国家突发公共事件总体应急预案的决定》（国\n发〔2005〕11号）同时废止\n。《国家突发事件总体应急预案》主要内容如\n下。\n为有效防范化解重大安全风险、应对突发事\n件，保护人民群众生命财产安全，维护国家安全\n和社会稳定，制定本预案。\n## 1 总则\n## 1．1总体要求\n坚持以习近平新时代中国特色社会主义思想\n为指导，坚持和加强党的全面领导，坚持人民至\n上、生命至上，坚持底线思维、极限思维，坚持\n预防为主、预防与应急相结合，全面贯彻总体国\n家安全观，统筹发展和安全，建立健全统一指\n挥、专常兼备、反应灵敏、上下联动的应急管理\n体制和综合协调、分类管理、分级负责、属地管\n理为主的工作体系，完善应急预案体系，压实各\n方责任，完善大安全大应急框架下应急指挥机\n制，深入推进应急管理体系和能力现代化。\n## 1．2适用范围\n本预案适用于党中央、国务院应对特别重大\n突发事件工作，指导全国突发事件应对工作。\n## 1．3突发事件分类分级\n本预案所称突发事件是指突然发生，造成或\n者可能造成严重社会危害，需要采取应急处置措\n施予以应对的自然灾害、事故灾难、公共卫生事\n件和社会安全事件。\n（1）自然灾害。主要包括水旱、气象、地\n震、地质、海洋、生物灾害和森林草原火灾等。\n（2）事故灾难。主要包括工矿商贸等生产经营\n单位的各类生产安全事故，交通运输、海上溢油、\n公共设施和设备、核事故，火灾和生态环境、网络\n安全、网络数",
+          "relevanceToScenario": "本地已审核正文检索片段；适用范围、法律效力和现场执行条件仍需分别审核。",
+          "limitations": [
+            "本地资料，不是本次实时网页检索。",
+            "文件一致性与逐字引用通过不等于确认现行法律效力或现场安全容量。"
+          ],
+          "supportingClaims": [
+            {
+              "claimId": "cn-national-emergency-plan-2025-excerpt",
+              "text": "# 中共中央 国务院印发\n# 国家突发事件总体应急预案\n\n近日，中共中央、国务院印发了《国家突发\n事件总体应急预案》，并发出通知，要求各地区\n各部门结合实际认真贯彻落实。《国务院关于实\n施国家突发公共事件总体应急预案的决定》（国\n发〔2005〕11号）同时废止\n。《国家突发事件总体应急预案》主要内容如\n下。\n为有效防范化解重大安全风险、应对突发事\n件，保护人民群众生命财产安全，维护国家安全\n和社会稳定，制定本预案。\n## 1 总则\n## 1．1总体要求\n坚持以习近平新时代中国特色社会主义思想\n为指导，坚持和加强党的全面领导，坚持人民至\n上、生命至上，坚持底线思维、极限思维，坚持\n预防为主、预防与应急相结合，全面贯彻总体国\n家安全观，统筹发展和安全，建立健全统一指\n挥、专常兼备、反应灵敏、上下联动的应急管理\n体制和综合协调、分类管理、分级负责、属地管\n理为主的工作体系，完善应急预案体系，压实各\n方责任，完善大安全大应急框架下应急指挥机\n制，深入推进应急管理体系和能力现代化。\n## 1．2适用范围\n本预案适用于党中央、国务院应对特别重大\n突发事件工作，指导全国突发事件应对工作。\n## 1．3突发事件分类分级\n本预案所称突发事件是指突然发生，造成或\n者可能造成严重社会危害，需要采取应急处置措\n施予以应对的自然灾害、事故灾难、公共卫生事\n件和社会安全事件。\n（1）自然灾害。主要包括水旱、气象、地\n震、地质、海洋、生物灾害和森林草原火灾等。\n（2）事故灾难。主要包括工矿商贸等生产经营\n单位的各类生产安全事故，交通运输、海上溢油、\n公共设施和设备、核事故，火灾和生态环境、网络\n安全、网络数"
+            }
+          ]
+        }
+      ],
+      "citations": [],
+      "researchText": "原文见 localEvidence[].excerpt；不重复发送。",
+      "status": "ready",
+      "queryFingerprint": "ffcb1f5c0813a337f7fdd85c881b0f67d6a09dbf944cd9ca01c656b862375483",
+      "queries": [
+        "中国现行法律法规 突发事件应对法 二百人校园活动 适用范围 暴雨室外签到关闭",
+        "国务院安委办 公共场所人员聚集安全管理 应急预案 人流监测 排队拥堵",
+        "中国气象局 暴雨预警信号 防御指南 教育部 高校消防 通道 工作人员 可调配",
+        "国家标准 体育赛事安全评估 适用范围 推荐性 不直接套用迎新 签到台 1",
+        "河北省邯郸市 官方 人群聚集 气象灾害防御 应急预案 地方规定",
+        "中国原始研究论文 官方事故调查 人员聚集管理；国内证据不足时明确标记国际补充经验",
+        "当前排队 25；可用岗位 3；暴雨 预警 疏散 通道"
+      ],
+      "missingCategories": [],
+      "retrievedAt": null,
+      "cacheStatus": "fresh"
+    },
+    "verifiedCitationCandidates": [
+      {
+        "citationId": "citation-1",
+        "sourceId": "cn-university-fire-rule",
+        "documentId": "cn-university-fire-rule",
+        "chunkId": "172ee9f673dcec8e411e45ae2a3cc1dffd4ea228f9da2fa48bda825270a9fd60",
+        "quote": "### 第八条 学校法定代表人是学校消防安全责任人，全面负责\n学校消防安全工作，履行下列消防安全职责：\n（一）贯彻落实消防法律、法规和规章，批准实施学校消防\n安全责任制、学校消防安全管理制度；\n\n\n",
+        "pageNumber": 2,
+        "clause": "第八条",
+        "sha256": "c4af9bef224d299245590b1aa40999139bd948ac9dc33a2cdda85d0dfcb14996",
+        "evidenceType": "departmental_policy"
+      },
+      {
+        "citationId": "citation-2",
+        "sourceId": "cn-meteorological-disaster-regulations",
+        "documentId": "cn-meteorological-disaster-regulations",
+        "chunkId": "5d2f5db618775c957f34fb984668b5edcc055dd8b8fe1c6dec5debf5f329de7d",
+        "quote": "### 第三十二条 县级以上地方人民政府应当建立和完善气象\n\n\n",
+        "pageNumber": 9,
+        "clause": "第三十二条",
+        "sha256": "05edfc3f1e15a1c900871119dc9e8baf79bdc2f144fc46a6c5da3531dc7c0fb3",
+        "evidenceType": "administrative_regulation"
+      },
+      {
+        "citationId": "citation-3",
+        "sourceId": "cn-national-emergency-plan-2025",
+        "documentId": "cn-national-emergency-plan-2025",
+        "chunkId": "895aae66744fee95600cad6d79141adaf32a66ffec4fe3f81b9657d79042f4a2",
+        "quote": "# 中共中央 国务院印发\n# 国家突发事件总体应急预案\n\n近日，中共中央、国务院印发了《国家突发\n事件总体应急预案》，并发出通知，要求各地区\n各部门结合实际认真贯彻落实。《国务院关于实\n施国家突发公共事件总体应急预案的决定》（国\n发〔200",
+        "pageNumber": 5,
+        "clause": "中共中央 国务院印发",
+        "sha256": "628e14806a6ac5cd0143c300b6213c3657165e6c1fe74b57412201bf48e9668e",
+        "evidenceType": "official_guidance"
+      }
+    ],
+    "objective": "兼顾签到效率、入口通行及人员岗位覆盖",
+    "registeredActions": {
+      "add-lane": {
+        "description": "启用已安装的备用签到台"
+      },
+      "stagger": {
+        "description": "调整尚未到场人员的释放时间"
+      },
+      "reassign": {
+        "description": "调配原主会场工作人员至入口引导"
+      },
+      "reorder": {
+        "description": "调整活动流程顺序"
+      }
+    },
+    "constraints": [
+      "固定网格用于简化演练，每格按一平方米建模，非实地测绘。",
+      "资格及设备可用性来自当前场景配置，实际活动需要现场复核。",
+      "室外签到服务关闭不等于整个室外区域禁止通行。",
+      "中国大陆场景先审查中国资料。地方文件须匹配行政区；HSE、国际研究、政策指导及推荐性标准不是中国全国法定义务。二百人不认定大型活动条例必然适用；体育标准不直接用于普通迎新。legalStatus为unknown的文件不能称现行有效。",
+      "本次证据仅来自本地已审核正文，不使用网页搜索。sourceId 为本次 localEvidence.sourceId；evidenceIds 使用这些 sourceId，每个被引用 sourceId 都须在 evidenceCitations 中提供 excerpt 内逐字可找到的 quote，不添加 URL 或伪造来源。",
+      "mainRisks 解释主要风险；monitoringIndicators 指明持续监测内容；chainEvents 给出尚未验证的潜在连锁事件；confidence 说明推理可信度。每个方案均解释预期作用、人员设备前提、替代方案取舍与潜在负面影响。有条件时至少给出一个可行备选；条件不足须明确说明，不得编造可行性。"
+    ],
+    "unknowns": [
+      {
+        "field": "localJurisdiction",
+        "label": "省市及地方规定",
+        "value": null,
+        "reason": "已指定河北省邯郸市，地方文件仍须逐项核实现行效力和适用范围。"
+      },
+      {
+        "field": "verifiedVenueCapacity",
+        "label": "认证场地容量",
+        "value": null,
+        "reason": "没有经过安全认证的实际场地容量。"
+      },
+      {
+        "field": "weatherForecast",
+        "label": "实时天气预报",
+        "value": null,
+        "reason": "天气来自本地演练脚本，不是实时预报。"
+      },
+      {
+        "field": "closedZones",
+        "label": "整个区域关闭状态",
+        "value": null,
+        "reason": "引擎提供服务点开闭状态，未建模整个区域关闭。"
+      }
+    ]
+  },
+  "text": "{\n  \"assumptions\": [\n    \"资格、设备及路线检查仅代表当前演练配置，现实应用前须复核。\",\n    \"岗位目标改变后，人员仍需实际到岗才能形成服务能力。\"\n  ],\n  \"causalHypotheses\": [\n    \"雨后改道可能使入口与室内签到需求叠加。\",\n    \"增开签到台可能缓解服务瓶颈，也可能增加分流交叉。\",\n    \"错峰可能减轻后续到达压力，但不能直接消化已到场需求。\"\n  ],\n  \"chainEvents\": [\n    \"推测：增开备用台后，若人员尚未到岗就开始分流，可能形成新的等待聚集。\",\n    \"推测：延后未到场人员后，若集中释放，可能出现后续到达波峰。\"\n  ],\n  \"confidence\": \"medium\",\n  \"decisionOptions\": [\n    {\n      \"actionParameters\": {},\n      \"actionType\": \"add-lane\",\n      \"decisionId\": \"option-add-lane\",\n      \"description\": \"仅使用注册的备用签到台启用操作，不附加调配或流程调整。\",\n      \"details\": {\n        \"assumptions\": [\n          \"引擎选定人员仍可调配，设备与路线条件未变化。\"\n        ],\n        \"chainEvents\": [\n          {\n            \"affectedEntities\": [\"extra\", \"S6\", \"Check-in\"],\n            \"citationIds\": [],\n            \"classification\": \"hypothesis\",\n            \"confidence\": \"medium\",\n            \"expectedChange\": \"可能增加并行服务，但收益取决于到岗和实际开始服务。\",\n            \"monitoringIndicators\": [\"人员实际到岗\", \"备用台就绪与服务状态\", \"分流交叉及排队回溢\"],\n            \"possibleEvent\": \"人员行进期间分流先行，备用台附近出现等待聚集。\",\n            \"rationale\": \"备用台当前未就绪，启用标志与人员到岗不能等同；已到场未签到需求仍存在。\",\n            \"risks\": [\"改道造成队列下降的假象\", \"新旧队列交叉\"],\n            \"snapshotFields\": [\"people.arrivedNotCheckedIn\", \"people.queued\", \"people.moving\"],\n            \"triggerAction\": \"add-lane\"\n          }\n        ],\n        \"claims\": [\n          {\n            \"citationIds\": [\"citation-fire-access\"],\n            \"kind\": \"inference\",\n            \"rationale\": \"引用支持高校消防通行管理职责，不证明增开签到台有效，也不证明当前出口安全。\",\n            \"snapshotFields\": [],\n            \"text\": \"若学校属于该规定适用主体，应由负责人结合通行要求复核出口异常；备用台不占保留通道不能替代整体出口检查。\"\n          }\n        ],\n        \"dependencies\": [\"当前快照有效\", \"注册操作前提复核通过\", \"人员实际到岗与服务就绪核实\"],\n        \"executionOrder\": [\"add-lane\"],\n        \"fallback\": \"若无法就绪，线下建议停止向备用台分流并交负责人重新评估；此建议不可由当前操作自动执行。\",\n        \"monitoringIndicators\": [\"签到完成变化\", \"已到场未签到需求\", \"实际排队与移动状态\", \"原室外岗位覆盖\", \"出口可通行状态\"],\n        \"resourceRequirements\": [\"已安装备用台及可用设备\", \"引擎指定的合格可调配人员\", \"预算与通行路线复核\"],\n        \"reversibility\": \"目录未提供撤销操作；关闭备用台或恢复岗位需另行人工处理。\"\n      },\n      \"evidenceIds\": [\"cn-university-fire-rule\"],\n      \"executable\": true,\n      \"expectedEffects\": [\"人员到岗且设备就绪后，可能增加签到服务并行度。\"],\n      \"failureConditions\": [\"快照变化或前提失效\", \"人员未到岗\", \"备用台未就绪\", \"分流路线出现阻塞\"],\n      \"objective\": \"改善已到场人员的签到服务供给。\",\n      \"prerequisites\": [\"执行前重新检查目录全部条件\", \"人工确认\", \"出口异常由负责人复核\"],\n      \"rationale\": \"较错峰更直接作用于已到场需求，但增加服务供给不等于入口通行必然改善。\",\n      \"risks\": [\"出口异常未解决\", \"分流交叉\", \"原岗位覆盖减弱\"],\n      \"sideEffects\": [\"消耗预算及可调配人员\", \"改变既有排队路径\"],\n      \"title\": \"备用签到台增容\"\n    },\n    {\n      \"actionParameters\": {},\n      \"actionType\": \"stagger\",\n      \"decisionId\": \"option-stagger\",\n      \"description\": \"仅调整尚未到场人员释放时间，不改变已到场人员签到安排。\",\n      \"details\": {\n        \"assumptions\": [\n          \"尚未到场人员仍受演练释放机制控制。\"\n        ],\n        \"chainEvents\": [\n          {\n            \"affectedEntities\": [\"Outdoor\", \"Check-in\"],\n            \"citationIds\": [],\n            \"classification\": \"hypothesis\",\n            \"confidence\": \"medium\",\n            \"expectedChange\": \"可能减轻近期新增压力，不增加现有签到服务能力。\",\n            \"monitoringIndicators\": [\"未到场状态变化\", \"到达节奏\", \"后续集中到达\", \"已到场未签到需求\"],\n            \"possibleEvent\": \"延期释放后出现集中到达，形成新的入口压力。\",\n            \"rationale\": \"仍有未到场人员，因此可影响后续输入；已到场需求不受释放时间调整直接消除。\",\n            \"risks\": [\"压力后移\", \"既有队列持续\"],\n            \"snapshotFields\": [\"people.notArrived\", \"people.arrivedNotCheckedIn\", \"people.queued\"],\n            \"triggerAction\": \"stagger\"\n          }\n        ],\n        \"claims\": [\n          {\n            \"citationIds\": [],\n            \"kind\": \"inference\",\n            \"rationale\": \"注册操作仅作用于未到场人员释放时间。\",\n            \"snapshotFields\": [\"people.notArrived\", \"people.arrivedNotCheckedIn\"],\n            \"text\": \"错峰适合控制后续输入，不能作为当前队列或出口异常已经改善的依据。\"\n          }\n        ],\n        \"dependencies\": [\"仍有未到场人员\", \"当前快照有效\", \"人工确认\"],\n        \"executionOrder\": [\"stagger\"],\n        \"fallback\": \"若既有需求仍持续积压，重新比较服务供给方案；当前分析不串联执行其他动作。\",\n        \"monitoringIndicators\": [\"到达节奏\", \"已到场未签到需求\", \"签到完成变化\", \"入口回溢\", \"出口可通行状态\"],\n        \"resourceRequirements\": [\"有效的演练释放机制\", \"负责人核对活动安排影响\"],\n        \"reversibility\": \"目录未提供恢复原释放时间的操作；不得假定可自动撤销。\"\n      },\n      \"evidenceIds\": [],\n      \"executable\": true,\n      \"expectedEffects\": [\"可能减少近期新增到达压力，为现有服务留出消化空间。\"],\n      \"failureConditions\": [\"人员均已到场\", \"快照变化或操作已应用\", \"延后形成新的到达波峰\"],\n      \"objective\": \"控制后续输入，避免继续叠加入口压力。\",\n      \"prerequisites\": [\"执行前复核未到场状态\", \"人工确认\", \"明确不替代出口安全处置\"],\n      \"rationale\": \"不新增岗位和设备负担，但对已到场需求的作用间接。\",\n      \"risks\": [\"积压不能及时消化\", \"后续压力集中\", \"活动安排延后\"],\n      \"sideEffects\": [\"改变后续人员到达节奏\", \"可能加剧流程衔接困难\"],\n      \"title\": \"未到场人员错峰\"\n    }\n  ],\n  \"decisionReasoning\": {\n    \"comparison\": [\n      {\n        \"capacity\": \"可能增加服务供给，须等人员到岗与台位就绪。\",\n        \"difficulty\": \"需核实人员、设备及分流路线。\",\n        \"fallback\": \"无法就绪时由负责人停止分流并重评。\",\n        \"flowEffects\": \"可能分散签到流量，也可能产生交叉。\",\n        \"optionId\": \"option-add-lane\",\n        \"queueEffects\": \"可能消化既有需求；队列减少不单独证明等待改善。\",\n        \"resourceDemand\": \"占用合格人员、备用设备和预算。\",\n        \"reversibility\": \"无注册撤销操作。\",\n        \"riskControl\": \"分别核实到岗、就绪、服务和出口状态。\",\n        \"safety\": \"目录局部路线检查不替代整体出口核验。\",\n        \"secondaryRisks\": \"原岗位覆盖下降及分流聚集。\"\n      },\n      {\n        \"capacity\": \"不增加签到服务供给。\",\n        \"difficulty\": \"操作前提较少，但需核对后续安排。\",\n        \"fallback\": \"积压持续时重新评估服务供给。\",\n        \"flowEffects\": \"可能减轻近期输入，也可能将压力后移。\",\n        \"optionId\": \"option-stagger\",\n        \"queueEffects\": \"对已到场队列仅有间接作用。\",\n        \"resourceDemand\": \"不新增签到台与岗位占用。\",\n        \"reversibility\": \"无注册恢复操作。\",\n        \"riskControl\": \"持续观察到达波峰与既有积压。\",\n        \"safety\": \"不能解决现有出口异常。\",\n        \"secondaryRisks\": \"活动延后与集中到达。\"\n      }\n    ],\n    \"facts\": [\n      {\"field\": \"simulationTime\", \"value\": 42},\n      {\"field\": \"people.total\", \"value\": 200},\n      {\"field\": \"people.arrived\", \"value\": 93},\n      {\"field\": \"people.notArrived\", \"value\": 107},\n      {\"field\": \"people.checkedIn\", \"value\": 1},\n      {\"field\": \"people.arrivedNotCheckedIn\", \"value\": 92},\n      {\"field\": \"people.queued\", \"value\": 25},\n      {\"field\": \"people.moving\", \"value\": 67},\n      {\"field\": \"people.staff\", \"value\": 10}\n    ],\n    \"rejectedAlternatives\": [\n      {\n        \"optionId\": \"option-add-lane\",\n        \"reason\": \"暂不推荐：虽满足目录前提，但出口不可通行异常未核实，新增分流的整体安全条件不足。\"\n      },\n      {\n        \"optionId\": \"option-stagger\",\n        \"reason\": \"暂不推荐：不能处理现有出口异常，也不能直接缓解已到场服务积压。\"\n      }\n    ],\n    \"revisitConditions\": [\n      \"负责人核实模型出口异常与现实出口状况。\",\n      \"取得实地通行及容量核验结果。\",\n      \"备用台人员到岗、设备就绪或到达节奏发生变化。\",\n      \"快照、岗位占用或操作条件发生变化。\",\n      \"餐饮延迟开始影响人员流向或活动衔接。\"\n    ]\n  },\n  \"evidenceCitations\": [\n    {\n      \"chunkId\": \"172ee9f673dcec8e411e45ae2a3cc1dffd4ea228f9da2fa48bda825270a9fd60\",\n      \"citationId\": \"citation-fire-access\",\n      \"clause\": \"第九条第五项\",\n      \"documentId\": \"cn-university-fire-rule\",\n      \"evidenceType\": \"departmental_policy\",\n      \"pageNumber\": 4,\n      \"quote\": \"（五）督促落实消防设施、器材的维护、维修及检测,确保\\n其完好有效，确保疏散通道、安全出口、消防车通道畅通；\",\n      \"sha256\": \"c4af9bef224d299245590b1aa40999139bd948ac9dc33a2cdda85d0dfcb14996\",\n      \"sourceId\": \"cn-university-fire-rule\"\n    }\n  ],\n  \"evidenceIds\": [\"cn-university-fire-rule\"],\n  \"humanReviewRequired\": true,\n  \"limitations\": [\n    \"可执行仅表示目录存在且当前模型前提满足，不表示已批准或现实安全。\",\n    \"未运行方案对比，不能给出等待改善或事故概率预测。\",\n    \"引擎出口不可通行是模型状态，不直接认定现实出口堵塞。\",\n    \"区域人口包含工作人员；服务队列名单不等于实际处于排队状态的人群。\",\n    \"餐饮延迟程度及流程替换细节不足，不将流程调整作为本次主要备选。\",\n    \"引用仅支持通行管理审查，不证明任一方案的效果。\"\n  ],\n  \"mainRisks\": [\n    \"出口不可通行异常尚未核实，不能以保留通道无人替代出口检查。\",\n    \"雨后改道与签到需求可能叠加，排队变化可能只是移动或改道。\",\n    \"备用台启用后人员未到岗，可能出现服务空档。\",\n    \"餐饮延迟可能影响后续流程，但不能据此推定人员已转向餐饮区。\"\n  ],\n  \"monitoringIndicators\": [\n    \"出口与疏散路线可通行状态\",\n    \"已到场未签到需求及签到完成变化\",\n    \"实际排队、移动与入口回溢\",\n    \"人员实际到岗、备用台就绪及开始服务\",\n    \"原岗位覆盖与后续到达波峰\",\n    \"餐饮恢复进展与人员流向\"\n  ],\n  \"observedFacts\": [],\n  \"recommendationRationale\": \"增开台位更直接作用于既有需求，错峰更侧重后续输入；但二者都不能解决出口异常。当前缺少整体通行安全核验，暂不推荐可执行方案，先交人工复核。出口核实仅为不可执行的线下建议，不构成批准或操作。\",\n  \"recommendedOptionId\": null,\n  \"situationSummary\": \"当前演练叠加入口瓶颈、降雨改道和餐饮延迟。分析重点是既有签到需求与后续输入的取舍，同时优先审查出口不可通行异常。\",\n  \"status\": \"human_review_required\",\n  \"unknowns\": [\n    \"学校身份及消防规定具体主体适用范围待核实。\",\n    \"认证场地容量与现实出口状况不可用。\",\n    \"学校应急预案、官方预警接收、工作人员收悉及信息延迟保持 unavailable。\",\n    \"实时天气与真实等待时间不可用。\",\n    \"整体区域开闭未建模，不能从服务点关闭推断区域关闭。\",\n    \"邯郸地方文件现行效力与适用范围尚未核实。\"\n  ]\n}"
+}

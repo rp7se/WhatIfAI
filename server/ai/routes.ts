@@ -53,7 +53,7 @@ export function createAIRouter(service=new DecisionIntelligenceService()){
   });
   const failure=(error:unknown,res:import('express').Response)=>{
     const e=error instanceof z.ZodError?new AIServiceError('invalid_context','请求结构无效，请重新读取当前场景。',400):classifyError(error);
-    res.status(e.status).json({mode:'LOCAL_DEMO',error:{code:e.code,message:e.message,retryable:e.retryable},...(e.transportDiagnostic?{transportDiagnostic:publicTransportDiagnostic(e.transportDiagnostic)}:{}),...(e.cachedEvidence?{cachedEvidence:e.cachedEvidence}:{}),...(e.executionFailure?{executionFailure:e.executionFailure}:{})});
+    res.status(e.status).json({mode:'LOCAL_DEMO',error:{code:e.code,message:e.message,retryable:e.retryable},...(e.requestDiagnostic?{requestDiagnostic:e.requestDiagnostic}:{}),...(e.transportDiagnostic?{transportDiagnostic:publicTransportDiagnostic(e.transportDiagnostic)}:{}),...(e.cachedEvidence?{cachedEvidence:e.cachedEvidence}:{}),...(e.executionFailure?{executionFailure:e.executionFailure}:{})});
   };
   router.get('/requests/:requestId',(req,res)=>{const id=z.string().uuid().safeParse(req.params.requestId);if(!id.success){res.status(400).json({error:'请求标识无效。'});return;}const record=service.progress(id.data);if(!record){res.status(404).json({error:'分析任务尚未创建或已过期。'});return;}res.json(record);});
   router.post('/requests/:requestId/cancel',(req,res)=>{const id=z.string().uuid().safeParse(req.params.requestId);if(!id.success){res.status(400).json({error:'请求标识无效。'});return;}service.cancel(id.data);res.json({status:'CANCELLED'});});
