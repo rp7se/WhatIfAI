@@ -12,7 +12,7 @@ import { localDecisionAnalysis } from './localDemo';
 import {attachLocalDemoEvidence} from './LocalDemoEvidence';
 import { AIServiceError,usageRecord,type ResponseClient,type ResponseEnvelope } from './OpenAIGateway';
 import { productionGPTClient, resolveGPTApiBaseURL } from './OpenAICompatibleProvider';
-import { aiConfig } from './config';
+import { gptConfig } from './config';
 import type { EvidenceRegion } from '../../src/types/evidence';
 import { LocalKnowledgeService } from './LocalKnowledgeService';
 import {buildDecisionContext,type CaptureMetadata} from './DecisionContext';
@@ -97,7 +97,7 @@ export class DecisionIntelligenceService{
     const {engine,context:baseContext}=await this.world(input);
     this.recordSnapshot(input,engine);
     this.lifecycle.step(input.requestId,'snapshot','completed');this.lifecycle.step(input.requestId,'event','running');
-    const config=aiConfig(),live=!!config.apiKey&&!localDemo;
+    const config=gptConfig(),live=!!config.apiKey&&!localDemo;
     if(input.requireLive&&!config.apiKey&&!localDemo)throw new AIServiceError('missing_key','未配置模型服务端密钥；不会用本地预设建议冒充真实 AI 分析。',503);
     const mode=input.evidenceMode??this.options.evidenceMode??'local',corpus=mode==='local'?await this.localKnowledge.load():undefined;
     const context=buildDecisionContext(engine,baseContext,corpus?.inventory.revision??(live?'native_search':'local_demo'),input);

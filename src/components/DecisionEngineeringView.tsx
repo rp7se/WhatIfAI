@@ -2,7 +2,7 @@ import {useState} from 'react';
 import type {AnalysisProgress,DecisionAnalysis,AIApplyReceipt,ExecutionFailureReceipt} from '../types/intelligence';
 import {aiText as t} from '../i18n/intelligence';
 
-export function DecisionProgress({progress,localDemo=false,modelLabel}:{progress:AnalysisProgress|null|undefined;localDemo?:boolean;modelLabel?:string}){
+export function DecisionProgress({progress,localDemo=false,modelLabel='Claude 分析'}:{progress:AnalysisProgress|null|undefined;localDemo?:boolean;modelLabel?:string}){
   if(!progress)return null;
   return <section aria-label={t.engineering.progress}><strong>{t.engineering.lifecycle[progress.state]}</strong><ol>{(Object.keys(t.engineering.steps) as AnalysisProgress['steps'][number]['step'][]).map(step=>{
     const status=progress.steps.find(s=>s.step===step)?.status;

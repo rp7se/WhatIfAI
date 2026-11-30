@@ -3,7 +3,7 @@ import OpenAI from 'openai';
 import type { ResponseClient, ProviderRequest, ResponseEnvelope, ProviderStatus } from './AIProvider';
 import { AIServiceError } from './AIProvider';
 import { observedFetch, traceTransport } from './TransportDiagnostic';
-import { aiConfig, aiRequestTimeoutMs } from './config';
+import { gptConfig, aiRequestTimeoutMs } from './config';
 import { DEFAULT_GPT_API_BASE_URL, DEFAULT_GPT_PROVIDER } from '../../src/config/ai';
 
 export const GPT_MODEL = 'gpt-6.1-sol';
@@ -23,7 +23,7 @@ export type GPTConfiguration = {
 };
 
 export function resolveGPTApiBaseURL() {
-  const configured = process.env.AI_API_BASE_URL || process.env.AI_BASE_URL || DEFAULT_GPT_API_BASE_URL;
+  const configured = process.env.AI_API_BASE_URL || DEFAULT_GPT_API_BASE_URL;
   const normalized = configured.trim().replace(/\/+$/, '');
   return normalized.endsWith('/v1') ? normalized : `${normalized}/v1`;
 }
@@ -37,7 +37,7 @@ type GPTRuntimeState = {
 let runtimeState: GPTRuntimeState | null = null;
 
 function currentFingerprint() {
-  const config = aiConfig();
+  const config = gptConfig();
   return createHash('sha256')
     .update(JSON.stringify([config.apiKey, config.provider, config.model, resolveGPTApiBaseURL()]))
     .digest('hex');
@@ -71,7 +71,7 @@ export function gptProviderStatus(): ProviderStatus & {
   configurationValid: boolean;
   lastLatencyMs: number | null;
 } {
-  const config = aiConfig();
+  const config = gptConfig();
   const baseURL = resolveGPTApiBaseURL();
   const state = currentState();
   let modelValid = false;
@@ -232,7 +232,7 @@ export class OpenAICompatibleProvider implements ResponseClient {
 }
 
 export function productionGPTClient(): ResponseClient {
-  const config = aiConfig();
+  const config = gptConfig();
   const model = canonicalGPTModel(config.model);
   const provider = config.provider;
   const baseURL = resolveGPTApiBaseURL();

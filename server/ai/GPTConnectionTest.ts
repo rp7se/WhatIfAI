@@ -1,6 +1,7 @@
 import { AIServiceError, readResponse, responseCall } from './OpenAIGateway';
 import type { ResponseClient } from './AIProvider';
 import { productionGPTClient, GPT_MODEL } from './OpenAICompatibleProvider';
+import { aiRequestTimeoutMs } from './config';
 
 const connectionSchema = {
   type: 'object',
@@ -14,7 +15,7 @@ const connectionSchema = {
 
 export async function runGPTConnectionTest(
   clientFactory: () => ResponseClient = productionGPTClient,
-  timeoutMs = 20000,
+  timeoutMs = aiRequestTimeoutMs(),
 ) {
   const began = Date.now();
   const response = await responseCall(

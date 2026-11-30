@@ -2,7 +2,7 @@ import { Router } from "express";
 import { z } from "zod";
 import { zh } from "../src/i18n/zh";
 import { clearEvidenceCache } from "./providers/evidence";
-import { aiConfig } from './ai/config';
+import { gptConfig } from './ai/config';
 import { gptProviderStatus, canonicalGPTModel } from './ai/OpenAICompatibleProvider';
 
 const input = z.object({
@@ -15,12 +15,12 @@ const input = z.object({
 
 const state = () => ({
   ...gptProviderStatus(),
-  aiConfigured: Boolean(aiConfig().apiKey),
+  aiConfigured: Boolean(gptConfig().apiKey),
   searchConfigured: Boolean(process.env.TAVILY_API_KEY),
   legacySearchProvider: 'Tavily',
   nativeSearchConfigured: false,
-  model: aiConfig().model,
-  reasoningEffort: aiConfig().effort,
+  model: gptConfig().model,
+  reasoningEffort: gptConfig().effort,
   runtimeOnly: true,
 });
 

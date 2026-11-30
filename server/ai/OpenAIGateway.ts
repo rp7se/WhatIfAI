@@ -1,6 +1,6 @@
 import type { ResponseCreateParamsNonStreaming } from 'openai/resources/responses/responses';
 import type { UsageRecord } from '../../src/types/intelligence';
-import { aiConfig } from './config';
+import { gptConfig } from './config';
 import { OpenAINextAnthropicProvider } from './OpenAINextAnthropicProvider';
 import { AIServiceError,type ResponseClient,type ResponseEnvelope } from './AIProvider';
 export { AIServiceError,type ResponseClient,type ResponseEnvelope } from './AIProvider';
@@ -15,7 +15,7 @@ export function classifyError(error:unknown):AIServiceError {
   const e=error as {status?:number;name?:string;searchDiagnostics?:AIServiceError['searchDiagnostics'];transportDiagnostic?:AIServiceError['transportDiagnostic']};
   const attach=(result:AIServiceError)=>{result.searchDiagnostics=e?.searchDiagnostics;result.transportDiagnostic=e?.transportDiagnostic;return result;};
   if(e?.status===401)return attach(new AIServiceError('invalid_key','OpenAI Next 密钥无效或已失效，请在服务端更新配置。',502));
-  if(e?.status===403||e?.status===404)return attach(new AIServiceError('model_unavailable',`当前账户无权访问模型 ${aiConfig().model}，或该模型不存在，请检查 OpenAI Next 账户权限。`,502));
+  if(e?.status===403||e?.status===404)return attach(new AIServiceError('model_unavailable',`当前账户无权访问模型 ${gptConfig().model}，或该模型不存在，请检查 OpenAI Next 账户权限。`,502));
   if(e?.status===429)return attach(new AIServiceError('rate_limit','OpenAI Next 请求受到速率或额度限制，请稍后重试。',429,true));
   if(e?.transportDiagnostic?.abortKind==='DEADLINE'||e?.transportDiagnostic?.failureKind==='SIGNAL_TIMEOUT'||e?.transportDiagnostic?.failureKind==='SDK_TIMEOUT'||(e?.transportDiagnostic?.networkAbortObserved&&!e?.transportDiagnostic?.callerAborted))return attach(new AIServiceError('timeout','AI 请求在客户端超时，未应用决策；上游是否完成及是否计费未知。',504,true));
   if(e?.transportDiagnostic?.callerAborted&&e.transportDiagnostic.fetchAttempts>0)return attach(new AIServiceError('cancelled','AI 请求已取消，未接受迟到响应，未应用任何决策。',499));
@@ -39,7 +39,7 @@ export function readResponse(response:ResponseEnvelope){
   return {text,annotations};
 }
 export async function responseCall(client:ResponseClient,params:Omit<ResponseCreateParamsNonStreaming,'model'>,signal:AbortSignal){
-  const config=aiConfig();
+  const config=gptConfig();
   try{return await client.create({...params,model:config.model}, {signal});}
   catch(error){throw classifyError(error);}
 }

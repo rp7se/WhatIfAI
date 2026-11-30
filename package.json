@@ -15,7 +15,8 @@
     "assets:audit": "node scripts/audit-assets.mjs",
     "test:ai:smoke:basic": "tsx scripts/smoke-gpt.ts",
     "test:ai:decision:smoke": "tsx scripts/smoke-decision.ts",
-    "test:ai:legacy-anthropic:smoke:search": "tsx scripts/smoke-provider.ts search"
+    "test:ai:legacy-anthropic:smoke:search": "tsx scripts/smoke-provider.ts search",
+    "test:baseline:update:gpt": "tsx scripts/update-gpt-test-baseline.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

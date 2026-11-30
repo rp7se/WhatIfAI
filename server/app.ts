@@ -1,6 +1,6 @@
 import {productionGPTClient} from './ai/OpenAICompatibleProvider';
 import express from "express";
-import { aiConfig } from './ai/config';
+import { gptConfig } from './ai/config';
 import path from "node:path";
 import { ContextSchema } from "../src/types/decision";
 import { localAnalysis } from "../src/services/decision/localAnalysis";
@@ -19,7 +19,7 @@ app.use(express.json({ limit: "64kb" }));
 app.get("/api/health", (_req, res) =>
   res.json({
     ok: true,
-    aiConfigured: Boolean(aiConfig().apiKey),
+    aiConfigured: Boolean(gptConfig().apiKey),
     searchConfigured: Boolean(process.env.TAVILY_API_KEY),
   }),
 );
