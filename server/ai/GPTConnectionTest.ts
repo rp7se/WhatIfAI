@@ -23,7 +23,7 @@ export async function runGPTConnectionTest(
       instructions:
         '这是一次最小连接验收。只返回符合 JSON Schema 的 JSON：connected 必须为 true，model 必须严格等于 gpt-6.1-sol。不要提供其他文字。',
       input: '请确认 GPT API 已收到请求并能按指定 JSON Schema 返回结果。',
-      max_output_tokens: 48,
+      max_output_tokens: 192,
       text: {
         format: {
           type: 'json_schema',
