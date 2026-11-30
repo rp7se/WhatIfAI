@@ -10,7 +10,8 @@ import { DecisionValidator } from './DecisionValidator';
 import { SimulationCommandAdapter } from './SimulationCommandAdapter';
 import { localDecisionAnalysis } from './localDemo';
 import {attachLocalDemoEvidence} from './LocalDemoEvidence';
-import { AIServiceError,officialClient,usageRecord,type ResponseClient,type ResponseEnvelope } from './OpenAIGateway';
+import { AIServiceError,usageRecord,type ResponseClient,type ResponseEnvelope } from './OpenAIGateway';
+import { productionGPTClient, resolveGPTApiBaseURL } from './OpenAICompatibleProvider';
 import { aiConfig } from './config';
 import type { EvidenceRegion } from '../../src/types/evidence';
 import { LocalKnowledgeService } from './LocalKnowledgeService';
@@ -37,7 +38,7 @@ export class DecisionIntelligenceService{
   private inFlight=new Map<string,Promise<DecisionAnalysis>>();
   readonly usageLog:DecisionAnalysis['usage'][]=[];
   readonly localKnowledge:LocalKnowledgeService;
-  constructor(private clientFactory:()=>ResponseClient=officialClient,private options:{evidenceMode?:'local'|'native_search';localKnowledge?:LocalKnowledgeService;timeoutMs?:number;commandAdapter?:Pick<SimulationCommandAdapter,'apply'>}={}){
+  constructor(private clientFactory:()=>ResponseClient=productionGPTClient,private options:{evidenceMode?:'local'|'native_search';localKnowledge?:LocalKnowledgeService;timeoutMs?:number;commandAdapter?:Pick<SimulationCommandAdapter,'apply'>}={}){
     this.localKnowledge=options.localKnowledge??new LocalKnowledgeService();this.research=new EvidenceResearchService(this.localKnowledge);
   }
   async world(input:SnapshotInput){
