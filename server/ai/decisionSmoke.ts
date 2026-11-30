@@ -1,9 +1,9 @@
 import {randomUUID} from 'node:crypto';
 import type {TransportDiagnostic} from './TransportDiagnostic';
 import {DecisionIntelligenceService,type SnapshotInput} from './DecisionIntelligenceService';
-import {OpenAINextAnthropicProvider} from './OpenAINextAnthropicProvider';
+import { productionGPTClient } from './OpenAICompatibleProvider';
 import {classifyError,type ResponseClient} from './OpenAIGateway';
-import {aiConfig} from './config';
+import {gptConfig} from './config';
 import type {LocalKnowledgeService} from './LocalKnowledgeService';
 import {usageRecord,type ResponseEnvelope} from './OpenAIGateway';
 import type {DecisionAnalysis} from '../../src/types/intelligence';
@@ -12,11 +12,11 @@ export async function runDecisionSmoke(input:SnapshotInput,factory?:()=>Response
   const began=Date.now();let received:ResponseEnvelope|null=null;
   const requestId=randomUUID(),report={status:'BLOCKED',REAL_API_VALIDATION:factory?'MOCK':'PENDING',realAPI:false,logicalCalls:0,webSearchCalls:0,
     MODEL_REQUEST_SUCCEEDED:false,MODEL_RESPONSE_COMPLETE:false,STRUCTURED_OUTPUT_VALID:false,EVIDENCE_VALIDATED:false,OPTIONS_VALIDATED:false,RECOMMENDATION_VALIDATED:false,EXECUTION_READINESS:'NOT_READY',
-    approved:false,executed:false,provider:'openai-next-anthropic',model:'claude-sonnet-5-5',evidenceSourceIds:[] as string[],excludedEvidence:[] as {sourceId:string;status:string}[],code:null as string|null};
+    approved:false,executed:false,provider:'openai-compatible',model:gptConfig().model,evidenceSourceIds:[] as string[],excludedEvidence:[] as {sourceId:string;status:string}[],code:null as string|null};
   let transportDiagnostic:TransportDiagnostic|null=null;
   let upstreamStatus:number|null=null,upstreamErrorType:string|null=null,failureMessage:string|null=null;
   const service=new DecisionIntelligenceService(()=>{
-    const transport=factory?factory():new OpenAINextAnthropicProvider(aiConfig(),undefined,0,{},0);
+    const transport=factory?factory():productionGPTClient();
     return {create:async(params,options)=>{
       if(params.tools?.length)throw new Error('Search tools forbidden');
       if(report.logicalCalls>=1)throw new Error('Single-call smoke budget exhausted');

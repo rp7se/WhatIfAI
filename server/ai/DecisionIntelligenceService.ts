@@ -10,8 +10,9 @@ import { DecisionValidator } from './DecisionValidator';
 import { SimulationCommandAdapter } from './SimulationCommandAdapter';
 import { localDecisionAnalysis } from './localDemo';
 import {attachLocalDemoEvidence} from './LocalDemoEvidence';
-import { AIServiceError,officialClient,usageRecord,type ResponseClient,type ResponseEnvelope } from './OpenAIGateway';
-import { aiConfig } from './config';
+import { AIServiceError,usageRecord,type ResponseClient,type ResponseEnvelope } from './OpenAIGateway';
+import { productionGPTClient, resolveGPTApiBaseURL } from './OpenAICompatibleProvider';
+import { gptConfig } from './config';
 import type { EvidenceRegion } from '../../src/types/evidence';
 import { LocalKnowledgeService } from './LocalKnowledgeService';
 import {buildDecisionContext,type CaptureMetadata} from './DecisionContext';
@@ -37,7 +38,7 @@ export class DecisionIntelligenceService{
   private inFlight=new Map<string,Promise<DecisionAnalysis>>();
   readonly usageLog:DecisionAnalysis['usage'][]=[];
   readonly localKnowledge:LocalKnowledgeService;
-  constructor(private clientFactory:()=>ResponseClient=officialClient,private options:{evidenceMode?:'local'|'native_search';localKnowledge?:LocalKnowledgeService;timeoutMs?:number;commandAdapter?:Pick<SimulationCommandAdapter,'apply'>}={}){
+  constructor(private clientFactory:()=>ResponseClient=productionGPTClient,private options:{evidenceMode?:'local'|'native_search';localKnowledge?:LocalKnowledgeService;timeoutMs?:number;commandAdapter?:Pick<SimulationCommandAdapter,'apply'>}={}){
     this.localKnowledge=options.localKnowledge??new LocalKnowledgeService();this.research=new EvidenceResearchService(this.localKnowledge);
   }
   async world(input:SnapshotInput){
@@ -96,14 +97,14 @@ export class DecisionIntelligenceService{
     const {engine,context:baseContext}=await this.world(input);
     this.recordSnapshot(input,engine);
     this.lifecycle.step(input.requestId,'snapshot','completed');this.lifecycle.step(input.requestId,'event','running');
-    const config=aiConfig(),live=!!config.apiKey&&!localDemo;
+    const config=gptConfig(),live=!!config.apiKey&&!localDemo;
     if(input.requireLive&&!config.apiKey&&!localDemo)throw new AIServiceError('missing_key','未配置模型服务端密钥；不会用本地预设建议冒充真实 AI 分析。',503);
     const mode=input.evidenceMode??this.options.evidenceMode??'local',corpus=mode==='local'?await this.localKnowledge.load():undefined;
     const context=buildDecisionContext(engine,baseContext,corpus?.inventory.revision??(live?'native_search':'local_demo'),input);
     if(!context.currentEvent)throw new AIServiceError('invalid_context','请先开始演练并等待实际事件发生，再分析当前事件。',409);
     this.lifecycle.step(input.requestId,'event','completed');
     if(this.lifecycle.get(input.requestId)?.state==='CANCELLED')throw new AIServiceError('cancelled','分析请求已取消。',499);
-    const namespace=createHash('sha256').update(JSON.stringify([config.apiKey,config.provider,config.baseURL,config.model,live])).digest('hex');
+    const namespace=createHash('sha256').update(JSON.stringify([config.apiKey,config.provider,resolveGPTApiBaseURL(),config.model,live])).digest('hex');
     const key=`${namespace}:${mode}:${corpus?.inventory.revision??''}:${context.simulationId}:${context.scenarioId}:${context.snapshotVersion}:${canonicalJSON(context.region)}:${objective}:${context.userEventDescription}`;
     const complete=(result:DecisionAnalysis)=>{
       if(this.lifecycle.get(input.requestId)?.state==='CANCELLED')throw new AIServiceError('cancelled','分析请求已取消，未接收结果。',499);
