@@ -14,8 +14,8 @@
     "demo": "tsx scripts/local-demo.ts start",
     "assets:audit": "node scripts/audit-assets.mjs",
     "test:ai:smoke:basic": "tsx scripts/smoke-provider.ts basic",
-    "test:ai:smoke:search": "tsx scripts/smoke-provider.ts search",
-    "test:ai:decision:smoke": "tsx scripts/smoke-decision.ts"
+    "test:ai:decision:smoke": "tsx scripts/smoke-decision.ts",
+    "test:ai:legacy-anthropic:smoke:search": "tsx scripts/smoke-provider.ts search"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",

@@ -17,7 +17,7 @@ export function classifyError(error:unknown):AIServiceError {
   if(e?.status===401)return attach(new AIServiceError('invalid_key','OpenAI Next 密钥无效或已失效，请在服务端更新配置。',502));
   if(e?.status===403||e?.status===404)return attach(new AIServiceError('model_unavailable',`当前账户无权访问模型 ${aiConfig().model}，或该模型不存在，请检查 OpenAI Next 账户权限。`,502));
   if(e?.status===429)return attach(new AIServiceError('rate_limit','OpenAI Next 请求受到速率或额度限制，请稍后重试。',429,true));
-  if(e?.transportDiagnostic?.abortKind==='DEADLINE')return attach(new AIServiceError('timeout','AI 请求已达到本地总期限，未应用决策；上游完成与计费状态未知。',504,true));
+  if(e?.transportDiagnostic?.abortKind==='DEADLINE'||e?.transportDiagnostic?.failureKind==='SIGNAL_TIMEOUT'||e?.transportDiagnostic?.failureKind==='SDK_TIMEOUT'||(e?.transportDiagnostic?.networkAbortObserved&&!e?.transportDiagnostic?.callerAborted))return attach(new AIServiceError('timeout','AI 请求在客户端超时，未应用决策；上游是否完成及是否计费未知。',504,true));
   if(e?.transportDiagnostic?.callerAborted&&e.transportDiagnostic.fetchAttempts>0)return attach(new AIServiceError('cancelled','AI 请求已取消，未接受迟到响应，未应用任何决策。',499));
   if(e?.status===408||e?.status===504)return attach(new AIServiceError('timeout',`AI 服务返回 HTTP ${e.status}，未应用任何决策；上游完成和计费状态未知。`,504,true));
   if(e?.name?.includes('Timeout')||e?.name?.includes('Abort'))return attach(new AIServiceError('timeout','AI 分析超时，未应用任何决策，可稍后重试。',504,true));

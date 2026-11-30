@@ -103,7 +103,7 @@ export class DecisionIntelligenceService{
     if(!context.currentEvent)throw new AIServiceError('invalid_context','请先开始演练并等待实际事件发生，再分析当前事件。',409);
     this.lifecycle.step(input.requestId,'event','completed');
     if(this.lifecycle.get(input.requestId)?.state==='CANCELLED')throw new AIServiceError('cancelled','分析请求已取消。',499);
-    const namespace=createHash('sha256').update(JSON.stringify([config.apiKey,config.provider,config.baseURL,config.model,live])).digest('hex');
+    const namespace=createHash('sha256').update(JSON.stringify([config.apiKey,config.provider,resolveGPTApiBaseURL(),config.model,live])).digest('hex');
     const key=`${namespace}:${mode}:${corpus?.inventory.revision??''}:${context.simulationId}:${context.scenarioId}:${context.snapshotVersion}:${canonicalJSON(context.region)}:${objective}:${context.userEventDescription}`;
     const complete=(result:DecisionAnalysis)=>{
       if(this.lifecycle.get(input.requestId)?.state==='CANCELLED')throw new AIServiceError('cancelled','分析请求已取消，未接收结果。',499);
